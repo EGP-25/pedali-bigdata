@@ -15,6 +15,7 @@ const modules = [
   ['Villes', 'Comparer l’usage des vélos et des trottinettes.', 'villes'],
   ['Graphe', 'Repérer les stations centrales et les corridors.', 'graphe'],
   ['Rééquilibrage', 'Voir où les véhicules manquent et les transferts proposés.', 'reequilibrage'],
+  ['Qualité et flux', 'Contrôler la complétude, la latence et le débit du pipeline.', 'qualite'],
   ['Lakehouse', 'Consulter l’état des couches Bronze, Silver et Gold.', 'lakehouse'],
 ]
 
@@ -35,7 +36,7 @@ export default function HomePage({ data }: { data: PedaliData }) {
         <div className="relative z-[1] flex flex-col justify-center bg-acid px-5 pt-7 pb-8 sm:px-10 lg:min-h-[570px] lg:border-r lg:border-[#18241c] lg:pt-10 lg:pb-13 xl:px-13">
           <p className={`${mono} mb-5 flex items-center gap-2`}><span className="size-2 rounded-full bg-[#274531]"/> De la rue à la donnée / Maroc</p>
           <h1 className="font-poster text-[clamp(3.8rem,8.15vw,9rem)] leading-[.9] font-black tracking-[-.035em] uppercase motion-safe:animate-reveal">Le Maroc<br/><span className="block text-[.73em] italic">en mouvement.</span></h1>
-          <p className="mt-6 max-w-[28rem] text-base font-medium leading-relaxed lg:text-lg">Des vélos dans la rue, des données dans le cockpit. Pedali relie les trajets du quotidien aux décisions des équipes qui font tourner le réseau.</p>
+          <p className="mt-6 max-w-[28rem] text-base font-medium leading-relaxed lg:text-lg">Des vélos et des trottinettes dans la rue, des données dans le cockpit. Pedali relie les trajets du quotidien aux décisions des équipes qui font tourner le réseau.</p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <Link className={`${blackButton} !min-h-13`} href="/cockpit">Explorer le cockpit <Arrow diagonal/></Link>
             <a className="inline-flex min-h-12 items-center gap-2 px-3 text-sm font-bold underline decoration-1 underline-offset-4" href="#atlas">Voir les villes <span aria-hidden="true">↓</span></a>
@@ -65,7 +66,7 @@ export default function HomePage({ data }: { data: PedaliData }) {
       </section>
       <section id="exploitation" className="bg-[#19281f] text-paper">
         <div className="mx-auto grid max-w-[1660px] gap-8 px-5 py-14 md:px-10 lg:grid-cols-[1.02fr_1fr] lg:gap-14 lg:py-20">
-          <div><p className={`${mono} text-acid`}>02 / Exploitation</p><h2 className="mt-3 font-poster text-[clamp(3.5rem,7.5vw,7rem)] leading-[.92] font-black uppercase">Ce que la rue<br/><span className="text-acid italic">nous raconte.</span></h2><p className="mt-5 max-w-md text-base leading-relaxed">Cinq vues pour passer du trajet individuel à la lecture du réseau. Le cockpit présente les indicateurs calculés par Spark et enregistrés dans le lac de données.</p><Link href="/cockpit" className="mt-6 inline-flex min-h-12 items-center gap-3 bg-acid px-4 font-bold text-ink hover:bg-white">Ouvrir mon espace <Arrow diagonal/></Link></div>
+          <div><p className={`${mono} text-acid`}>02 / Exploitation</p><h2 className="mt-3 font-poster text-[clamp(3.5rem,7.5vw,7rem)] leading-[.92] font-black uppercase">Ce que la rue<br/><span className="text-acid italic">nous raconte.</span></h2><p className="mt-5 max-w-md text-base leading-relaxed">Six vues pour passer du trajet individuel à la lecture du réseau. Le cockpit présente les indicateurs calculés par Spark et enregistrés dans le lac de données.</p><Link href="/cockpit" className="mt-6 inline-flex min-h-12 items-center gap-3 bg-acid px-4 font-bold text-ink hover:bg-white">Ouvrir mon espace <Arrow diagonal/></Link></div>
           <ol className="border-t border-paper/35">
             {modules.map(([name, copy, id], i) => <li key={id} className="border-b border-paper/35"><Link href={`/cockpit#${id}`} className="group grid min-h-[72px] grid-cols-[auto_1fr_auto] items-center gap-3 px-2 py-2 transition hover:bg-paper/10"><span className="font-coordinate text-xs text-acid">0{i + 1}</span><span><span className="block font-poster text-2xl leading-tight font-bold uppercase">{name}</span><span className="text-sm text-paper">{copy}</span></span><Arrow diagonal className="text-acid transition group-hover:-translate-y-0.5"/></Link></li>)}
           </ol>

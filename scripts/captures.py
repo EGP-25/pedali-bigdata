@@ -136,9 +136,12 @@ def capture_ui(browser: Browser) -> None:
 
 
 def capture_dashboard(browser: Browser) -> None:
-    for view in ("overview", "cities", "graph", "rebalance", "quality", "lake"):
-        browser.shoot(f"http://localhost:8050/#{view}", f"dashboard_{view}.png", 1440,
-                      ready="document.body.innerText.includes('Données du')", settle=2)
+    views = {"reseau": "overview", "villes": "cities", "graphe": "graph",
+             "reequilibrage": "rebalance", "qualite": "quality", "lakehouse": "lake"}
+    for view, name in views.items():
+        loaded = "objets au total" if view == "lakehouse" else "Snapshot Gold ·"
+        browser.shoot(f"http://localhost:8050/cockpit#{view}", f"dashboard_{name}.png", 1440,
+                      ready=f"document.body.innerText.includes('{loaded}')", settle=2, viewport=900)
 
 
 def section(name: str, start: str, end: str | None = None, limit: int = 200) -> str:
