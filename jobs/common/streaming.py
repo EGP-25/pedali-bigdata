@@ -64,12 +64,30 @@ class ProgressRecorder(StreamingQueryListener):
 
 
 def stop_gracefully(queries: list, timeout_s: int = 120) -> None:
-    """Arrête chaque requête entre deux micro-batches pour ne pas interrompre un commit."""
-    for query in queries:
-        deadline = time.monotonic() + timeout_s
-        while query.isActive and query.status["isTriggerActive"] and time.monotonic() < deadline:
+    """Arrête chaque requête dès que son micro-batch en cours est validé.
+
+    Sur une machine chargée, les micro-batches s'enchaînent sans pause : attendre une
+    requête inactive peut durer indéfiniment. Un nouveau batchId dans lastProgress suffit,
+    car il est publié après le commit ; le batch suivant, à peine commencé, sera rejoué.
+    """
+
+    def last_batch(query) -> int | None:
+        progress = query.lastProgress
+        return progress["batchId"] if progress else None
+
+    pending = [(query, last_batch(query)) for query in queries]
+    deadline = time.monotonic() + timeout_s
+    while pending:
+        waiting = []
+        for query, seen in pending:
+            busy = query.isActive and query.status["isTriggerActive"] and last_batch(query) == seen
+            if busy and time.monotonic() < deadline:
+                waiting.append((query, seen))
+            else:
+                query.stop()
+        pending = waiting
+        if pending:
             time.sleep(0.1)
-        query.stop()
 
 
 def raise_on_failure(queries: list) -> None:

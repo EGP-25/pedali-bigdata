@@ -297,7 +297,11 @@ def publish_kafka(stations: list[dict], args: argparse.Namespace) -> None:
         key_serializer=lambda v: v.encode("utf-8"),
         acks="all",
         linger_ms=20,
-        retries=10,
+        # Un broker saturé peut perdre son leader plusieurs secondes : on insiste deux minutes
+        # avant d'abandonner un message (10 essais à 100 ms ne couvraient qu'une seconde).
+        retries=240,
+        retry_backoff_ms=500,
+        request_timeout_ms=120_000,
         # Une seule requête en vol : l'ordre par clé survit aux nouvelles tentatives.
         max_in_flight_requests_per_connection=1,
     )

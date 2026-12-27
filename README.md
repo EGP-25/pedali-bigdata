@@ -142,7 +142,7 @@ Le script tue le driver par `kill -9`, audite, laisse le producteur seul deux mi
 
 ```bash
 pytest tests/test_producer.py tests/test_rebalancing.py       # sur l'hôte
-docker exec pedali-spark-master bash -c 'cd /opt/pedali && PYTHONPATH=/opt/spark/python:$(ls /opt/spark/python/lib/py4j-*.zip) python3 -m pytest tests/test_transforms.py -p no:cacheprovider'
+docker exec pedali-spark-master bash -c 'cd /opt/pedali && PYTHONPATH=/opt/spark/python:$(ls /opt/spark/python/lib/py4j-*.zip) python3 -m pytest tests/test_transforms.py tests/test_streaming.py -p no:cacheprovider'
 ```
 
 La CI GitHub (`.github/workflows/ci.yml`) lance les tests, valide Docker Compose et compile le tableau de bord.
