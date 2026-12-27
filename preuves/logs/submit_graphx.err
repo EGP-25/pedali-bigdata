@@ -1,0 +1,47 @@
+26/12/26 21:03:48 INFO SparkContext: Running Spark version 3.5.3
+26/12/26 21:03:48 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/12/26 21:03:48 INFO SparkContext: Java version 17.0.12
+26/12/26 21:03:48 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/26 21:03:49 INFO ResourceUtils: ==============================================================
+26/12/26 21:03:49 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/26 21:03:49 INFO ResourceUtils: ==============================================================
+26/12/26 21:03:49 INFO SparkContext: Submitted application: pedali-partie6-graphx
+26/12/26 21:03:49 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/26 21:03:49 INFO ResourceProfile: Limiting resource is cpu
+26/12/26 21:03:49 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/26 21:03:49 INFO SecurityManager: Changing view acls to: root
+26/12/26 21:03:49 INFO SecurityManager: Changing modify acls to: root
+26/12/26 21:03:49 INFO SecurityManager: Changing view acls groups to: 
+26/12/26 21:03:49 INFO SecurityManager: Changing modify acls groups to: 
+26/12/26 21:03:49 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/12/26 21:03:50 INFO Utils: Successfully started service 'sparkDriver' on port 36689.
+26/12/26 21:03:50 INFO SparkEnv: Registering MapOutputTracker
+26/12/26 21:03:50 INFO SparkEnv: Registering BlockManagerMaster
+26/12/26 21:03:50 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/26 21:03:50 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/26 21:03:50 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/26 21:03:50 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-34bf366f-691d-4329-bf73-781201f43b09
+26/12/26 21:03:51 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/26 21:03:51 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/26 21:03:51 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/26 21:03:52 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/26 21:03:52 INFO SparkContext: Added JAR file:/opt/pedali/jobs/scala/target/pedali-graphx-1.0.0.jar at spark://spark-master:36689/jars/pedali-graphx-1.0.0.jar with timestamp 1798319028009
+26/12/26 21:03:53 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/26 21:03:53 INFO TransportClientFactory: Successfully created connection to spark-master/192.168.16.4:7077 after 160 ms (0 ms spent in bootstraps)
+26/12/26 21:03:54 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261226210353-0031
+26/12/26 21:03:54 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261226210353-0031/0 on worker-20261226165915-spark-worker-2-36047 (spark-worker-2:36047) with 2 core(s)
+26/12/26 21:03:54 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 36493.
+26/12/26 21:03:54 INFO NettyBlockTransferService: Server created on spark-master 0.0.0.0:36493
+26/12/26 21:03:54 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/26 21:03:54 INFO StandaloneSchedulerBackend: Granted executor ID app-20261226210353-0031/0 on hostPort spark-worker-2:36047 with 2 core(s), 1024.0 MiB RAM
+26/12/26 21:03:54 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261226210353-0031/1 on worker-20261226165916-spark-worker-1-38339 (spark-worker-1:38339) with 2 core(s)
+26/12/26 21:03:54 INFO StandaloneSchedulerBackend: Granted executor ID app-20261226210353-0031/1 on hostPort spark-worker-1:38339 with 2 core(s), 1024.0 MiB RAM
+26/12/26 21:03:54 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, spark-master, 36493, None)
+26/12/26 21:03:54 INFO BlockManagerMasterEndpoint: Registering block manager spark-master:36493 with 434.4 MiB RAM, BlockManagerId(driver, spark-master, 36493, None)
+26/12/26 21:03:54 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, spark-master, 36493, None)
+26/12/26 21:03:54 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, spark-master, 36493, None)
+26/12/26 21:03:54 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261226210353-0031/0 is now RUNNING
+26/12/26 21:03:54 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261226210353-0031/1 is now RUNNING
+26/12/26 21:03:56 INFO SingleEventLogFileWriter: Logging events to file:/opt/spark/events/app-20261226210353-0031.inprogress
+26/12/26 21:03:58 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+26/12/26 21:04:10 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties

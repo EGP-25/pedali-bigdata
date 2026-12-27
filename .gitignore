@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Spark / streaming state
+spark-events/
+checkpoints/
+metastore_db/
+derby.log
+*.crc
+
+# Generated lake extracts and local dumps
+data/trips_history.jsonl
+docker/spark/jars/*.jar
+data/out/
+lake-local/
+
+# Scala build
+jobs/scala/target/
+jobs/scala/project/target/
+jobs/scala/project/project/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# LaTeX
+rapport/*.aux
+rapport/*.log
+rapport/*.out
+rapport/*.toc
+rapport/*.synctex.gz
+rapport/*.fls
+rapport/*.fdb_latexmk
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Secrets locaux
+.env
+
+node_modules/
+
+# Fichiers exclus de la publication
+code (4)/
+Design sans titre.pptx
+Projet Pedali.pdf

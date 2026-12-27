@@ -1,0 +1,7 @@
+(2) PythonRDD[6] at RDD at PythonRDD.scala:53 []
+ |  MapPartitionsRDD[5] at mapPartitions at PythonRDD.scala:160 []
+ |  ShuffledRDD[4] at partitionBy at NativeMethodAccessorImpl.java:0 []
+ +-(2) PairwiseRDD[3] at reduceByKey at /opt/pedali/jobs/02_rdd_batch.py:39 []
+    |  PythonRDD[2] at reduceByKey at /opt/pedali/jobs/02_rdd_batch.py:39 []
+    |  s3a://lake/bronze/history/trips_history.jsonl MapPartitionsRDD[1] at textFile at NativeMethodAccessorImpl.java:0 []
+    |  s3a://lake/bronze/history/trips_history.jsonl HadoopRDD[0] at textFile at NativeMethodAccessorImpl.java:0 []

@@ -1,0 +1,4002 @@
+[
+  {
+    "station_id": "S-CAS-001",
+    "name": "Casa-Voyageurs",
+    "city": "Casablanca",
+    "quartier": "Belvédère",
+    "zone_type": "gare",
+    "capacity": 36,
+    "lat": 33.585648,
+    "lon": -7.632549
+  },
+  {
+    "station_id": "S-CAS-002",
+    "name": "Sidi Maarouf 002",
+    "city": "Casablanca",
+    "quartier": "Sidi Maarouf",
+    "zone_type": "centre_affaires",
+    "capacity": 16,
+    "lat": 33.594382,
+    "lon": -7.573897
+  },
+  {
+    "station_id": "S-CAS-003",
+    "name": "Habous 003",
+    "city": "Casablanca",
+    "quartier": "Habous",
+    "zone_type": "tourisme",
+    "capacity": 24,
+    "lat": 33.566073,
+    "lon": -7.632118
+  },
+  {
+    "station_id": "S-CAS-004",
+    "name": "Ain Diab 004",
+    "city": "Casablanca",
+    "quartier": "Ain Diab",
+    "zone_type": "plage",
+    "capacity": 24,
+    "lat": 33.530488,
+    "lon": -7.616905
+  },
+  {
+    "station_id": "S-CAS-005",
+    "name": "Belvédère 005",
+    "city": "Casablanca",
+    "quartier": "Belvédère",
+    "zone_type": "residentiel",
+    "capacity": 20,
+    "lat": 33.54794,
+    "lon": -7.581766
+  },
+  {
+    "station_id": "S-CAS-006",
+    "name": "Oulfa 006",
+    "city": "Casablanca",
+    "quartier": "Oulfa",
+    "zone_type": "hopital",
+    "capacity": 32,
+    "lat": 33.600624,
+    "lon": -7.571967
+  },
+  {
+    "station_id": "S-CAS-007",
+    "name": "Bourgogne 007",
+    "city": "Casablanca",
+    "quartier": "Bourgogne",
+    "zone_type": "plage",
+    "capacity": 16,
+    "lat": 33.614249,
+    "lon": -7.604506
+  },
+  {
+    "station_id": "S-CAS-008",
+    "name": "Casa-Marina Drain",
+    "city": "Casablanca",
+    "quartier": "Ain Diab",
+    "zone_type": "plage",
+    "capacity": 28,
+    "lat": 33.536447,
+    "lon": -7.626096
+  },
+  {
+    "station_id": "S-CAS-009",
+    "name": "Sidi Bernoussi 009",
+    "city": "Casablanca",
+    "quartier": "Sidi Bernoussi",
+    "zone_type": "centre_affaires",
+    "capacity": 18,
+    "lat": 33.600742,
+    "lon": -7.569124
+  },
+  {
+    "station_id": "S-CAS-010",
+    "name": "Anfa 010",
+    "city": "Casablanca",
+    "quartier": "Anfa",
+    "zone_type": "universite",
+    "capacity": 20,
+    "lat": 33.535192,
+    "lon": -7.608414
+  },
+  {
+    "station_id": "S-CAS-011",
+    "name": "Belvédère 011",
+    "city": "Casablanca",
+    "quartier": "Belvédère",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 33.560647,
+    "lon": -7.617494
+  },
+  {
+    "station_id": "S-CAS-012",
+    "name": "Gauthier 012",
+    "city": "Casablanca",
+    "quartier": "Gauthier",
+    "zone_type": "gare",
+    "capacity": 16,
+    "lat": 33.597676,
+    "lon": -7.54613
+  },
+  {
+    "station_id": "S-CAS-013",
+    "name": "Sidi Bernoussi 013",
+    "city": "Casablanca",
+    "quartier": "Sidi Bernoussi",
+    "zone_type": "universite",
+    "capacity": 12,
+    "lat": 33.562311,
+    "lon": -7.593993
+  },
+  {
+    "station_id": "S-CAS-014",
+    "name": "Sidi Bernoussi 014",
+    "city": "Casablanca",
+    "quartier": "Sidi Bernoussi",
+    "zone_type": "centre_affaires",
+    "capacity": 18,
+    "lat": 33.560074,
+    "lon": -7.574484
+  },
+  {
+    "station_id": "S-CAS-015",
+    "name": "Californie 015",
+    "city": "Casablanca",
+    "quartier": "Californie",
+    "zone_type": "hopital",
+    "capacity": 28,
+    "lat": 33.534526,
+    "lon": -7.577652
+  },
+  {
+    "station_id": "S-CAS-016",
+    "name": "Anfa 016",
+    "city": "Casablanca",
+    "quartier": "Anfa",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 33.569703,
+    "lon": -7.610505
+  },
+  {
+    "station_id": "S-CAS-017",
+    "name": "Habous 017",
+    "city": "Casablanca",
+    "quartier": "Habous",
+    "zone_type": "tourisme",
+    "capacity": 24,
+    "lat": 33.547865,
+    "lon": -7.605615
+  },
+  {
+    "station_id": "S-CAS-018",
+    "name": "Oulfa 018",
+    "city": "Casablanca",
+    "quartier": "Oulfa",
+    "zone_type": "tourisme",
+    "capacity": 16,
+    "lat": 33.602062,
+    "lon": -7.562346
+  },
+  {
+    "station_id": "S-CAS-019",
+    "name": "Oasis 019",
+    "city": "Casablanca",
+    "quartier": "Oasis",
+    "zone_type": "plage",
+    "capacity": 16,
+    "lat": 33.610282,
+    "lon": -7.583754
+  },
+  {
+    "station_id": "S-CAS-020",
+    "name": "Californie 020",
+    "city": "Casablanca",
+    "quartier": "Californie",
+    "zone_type": "centre_affaires",
+    "capacity": 28,
+    "lat": 33.573031,
+    "lon": -7.555179
+  },
+  {
+    "station_id": "S-CAS-021",
+    "name": "Belvédère 021",
+    "city": "Casablanca",
+    "quartier": "Belvédère",
+    "zone_type": "centre_affaires",
+    "capacity": 18,
+    "lat": 33.540667,
+    "lon": -7.567751
+  },
+  {
+    "station_id": "S-CAS-022",
+    "name": "Anfa 022",
+    "city": "Casablanca",
+    "quartier": "Anfa",
+    "zone_type": "plage",
+    "capacity": 24,
+    "lat": 33.566659,
+    "lon": -7.582282
+  },
+  {
+    "station_id": "S-CAS-023",
+    "name": "Bourgogne 023",
+    "city": "Casablanca",
+    "quartier": "Bourgogne",
+    "zone_type": "universite",
+    "capacity": 16,
+    "lat": 33.573957,
+    "lon": -7.626618
+  },
+  {
+    "station_id": "S-CAS-024",
+    "name": "Maarif 024",
+    "city": "Casablanca",
+    "quartier": "Maarif",
+    "zone_type": "hopital",
+    "capacity": 16,
+    "lat": 33.58457,
+    "lon": -7.563513
+  },
+  {
+    "station_id": "S-CAS-025",
+    "name": "Oasis 025",
+    "city": "Casablanca",
+    "quartier": "Oasis",
+    "zone_type": "residentiel",
+    "capacity": 20,
+    "lat": 33.562446,
+    "lon": -7.545149
+  },
+  {
+    "station_id": "S-CAS-026",
+    "name": "Anfa 026",
+    "city": "Casablanca",
+    "quartier": "Anfa",
+    "zone_type": "plage",
+    "capacity": 24,
+    "lat": 33.60557,
+    "lon": -7.633767
+  },
+  {
+    "station_id": "S-CAS-027",
+    "name": "Californie 027",
+    "city": "Casablanca",
+    "quartier": "Californie",
+    "zone_type": "universite",
+    "capacity": 24,
+    "lat": 33.595679,
+    "lon": -7.565626
+  },
+  {
+    "station_id": "S-CAS-028",
+    "name": "Bourgogne 028",
+    "city": "Casablanca",
+    "quartier": "Bourgogne",
+    "zone_type": "universite",
+    "capacity": 20,
+    "lat": 33.542334,
+    "lon": -7.634508
+  },
+  {
+    "station_id": "S-CAS-029",
+    "name": "Californie 029",
+    "city": "Casablanca",
+    "quartier": "Californie",
+    "zone_type": "hopital",
+    "capacity": 18,
+    "lat": 33.61557,
+    "lon": -7.566223
+  },
+  {
+    "station_id": "S-CAS-030",
+    "name": "Anfa 030",
+    "city": "Casablanca",
+    "quartier": "Anfa",
+    "zone_type": "hopital",
+    "capacity": 32,
+    "lat": 33.584377,
+    "lon": -7.55905
+  },
+  {
+    "station_id": "S-CAS-031",
+    "name": "Anfa 031",
+    "city": "Casablanca",
+    "quartier": "Anfa",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 33.561752,
+    "lon": -7.620261
+  },
+  {
+    "station_id": "S-CAS-032",
+    "name": "Oulfa 032",
+    "city": "Casablanca",
+    "quartier": "Oulfa",
+    "zone_type": "hopital",
+    "capacity": 12,
+    "lat": 33.582005,
+    "lon": -7.590825
+  },
+  {
+    "station_id": "S-CAS-033",
+    "name": "Gauthier 033",
+    "city": "Casablanca",
+    "quartier": "Gauthier",
+    "zone_type": "hopital",
+    "capacity": 32,
+    "lat": 33.60071,
+    "lon": -7.613249
+  },
+  {
+    "station_id": "S-CAS-034",
+    "name": "Ain Diab 034",
+    "city": "Casablanca",
+    "quartier": "Ain Diab",
+    "zone_type": "tourisme",
+    "capacity": 12,
+    "lat": 33.535809,
+    "lon": -7.591061
+  },
+  {
+    "station_id": "S-CAS-035",
+    "name": "Gauthier 035",
+    "city": "Casablanca",
+    "quartier": "Gauthier",
+    "zone_type": "stade",
+    "capacity": 24,
+    "lat": 33.597025,
+    "lon": -7.623245
+  },
+  {
+    "station_id": "S-CAS-036",
+    "name": "Hay Hassani 036",
+    "city": "Casablanca",
+    "quartier": "Hay Hassani",
+    "zone_type": "stade",
+    "capacity": 16,
+    "lat": 33.551955,
+    "lon": -7.556281
+  },
+  {
+    "station_id": "S-CAS-037",
+    "name": "Oasis 037",
+    "city": "Casablanca",
+    "quartier": "Oasis",
+    "zone_type": "stade",
+    "capacity": 24,
+    "lat": 33.596074,
+    "lon": -7.572712
+  },
+  {
+    "station_id": "S-CAS-038",
+    "name": "Californie 038",
+    "city": "Casablanca",
+    "quartier": "Californie",
+    "zone_type": "centre_affaires",
+    "capacity": 28,
+    "lat": 33.586589,
+    "lon": -7.595371
+  },
+  {
+    "station_id": "S-CAS-039",
+    "name": "Anfa 039",
+    "city": "Casablanca",
+    "quartier": "Anfa",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 33.548323,
+    "lon": -7.604372
+  },
+  {
+    "station_id": "S-CAS-040",
+    "name": "Derb Sultan 040",
+    "city": "Casablanca",
+    "quartier": "Derb Sultan",
+    "zone_type": "residentiel",
+    "capacity": 24,
+    "lat": 33.54792,
+    "lon": -7.628411
+  },
+  {
+    "station_id": "S-CAS-041",
+    "name": "Belvédère 041",
+    "city": "Casablanca",
+    "quartier": "Belvédère",
+    "zone_type": "gare",
+    "capacity": 12,
+    "lat": 33.609588,
+    "lon": -7.557433
+  },
+  {
+    "station_id": "S-CAS-042",
+    "name": "Gauthier 042",
+    "city": "Casablanca",
+    "quartier": "Gauthier",
+    "zone_type": "residentiel",
+    "capacity": 18,
+    "lat": 33.588308,
+    "lon": -7.615519
+  },
+  {
+    "station_id": "S-CAS-043",
+    "name": "Racine 043",
+    "city": "Casablanca",
+    "quartier": "Racine",
+    "zone_type": "residentiel",
+    "capacity": 24,
+    "lat": 33.579959,
+    "lon": -7.61293
+  },
+  {
+    "station_id": "S-CAS-044",
+    "name": "Hay Hassani 044",
+    "city": "Casablanca",
+    "quartier": "Hay Hassani",
+    "zone_type": "tourisme",
+    "capacity": 16,
+    "lat": 33.536589,
+    "lon": -7.575492
+  },
+  {
+    "station_id": "S-CAS-045",
+    "name": "Bourgogne 045",
+    "city": "Casablanca",
+    "quartier": "Bourgogne",
+    "zone_type": "residentiel",
+    "capacity": 20,
+    "lat": 33.605845,
+    "lon": -7.629925
+  },
+  {
+    "station_id": "S-CAS-046",
+    "name": "Belvédère 046",
+    "city": "Casablanca",
+    "quartier": "Belvédère",
+    "zone_type": "stade",
+    "capacity": 12,
+    "lat": 33.533555,
+    "lon": -7.569261
+  },
+  {
+    "station_id": "S-CAS-047",
+    "name": "Oulfa 047",
+    "city": "Casablanca",
+    "quartier": "Oulfa",
+    "zone_type": "hopital",
+    "capacity": 16,
+    "lat": 33.545343,
+    "lon": -7.586534
+  },
+  {
+    "station_id": "S-CAS-048",
+    "name": "Racine 048",
+    "city": "Casablanca",
+    "quartier": "Racine",
+    "zone_type": "residentiel",
+    "capacity": 18,
+    "lat": 33.569737,
+    "lon": -7.556096
+  },
+  {
+    "station_id": "S-CAS-049",
+    "name": "Gauthier 049",
+    "city": "Casablanca",
+    "quartier": "Gauthier",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 33.605137,
+    "lon": -7.625988
+  },
+  {
+    "station_id": "S-CAS-050",
+    "name": "Belvédère 050",
+    "city": "Casablanca",
+    "quartier": "Belvédère",
+    "zone_type": "stade",
+    "capacity": 32,
+    "lat": 33.529428,
+    "lon": -7.626406
+  },
+  {
+    "station_id": "S-CAS-051",
+    "name": "Oulfa 051",
+    "city": "Casablanca",
+    "quartier": "Oulfa",
+    "zone_type": "tourisme",
+    "capacity": 16,
+    "lat": 33.564677,
+    "lon": -7.591478
+  },
+  {
+    "station_id": "S-CAS-052",
+    "name": "Sidi Bernoussi 052",
+    "city": "Casablanca",
+    "quartier": "Sidi Bernoussi",
+    "zone_type": "centre_affaires",
+    "capacity": 12,
+    "lat": 33.542917,
+    "lon": -7.634606
+  },
+  {
+    "station_id": "S-CAS-053",
+    "name": "Oasis 053",
+    "city": "Casablanca",
+    "quartier": "Oasis",
+    "zone_type": "plage",
+    "capacity": 32,
+    "lat": 33.598762,
+    "lon": -7.609128
+  },
+  {
+    "station_id": "S-CAS-054",
+    "name": "Californie 054",
+    "city": "Casablanca",
+    "quartier": "Californie",
+    "zone_type": "stade",
+    "capacity": 32,
+    "lat": 33.578119,
+    "lon": -7.570143
+  },
+  {
+    "station_id": "S-CAS-055",
+    "name": "Racine 055",
+    "city": "Casablanca",
+    "quartier": "Racine",
+    "zone_type": "universite",
+    "capacity": 16,
+    "lat": 33.615284,
+    "lon": -7.582674
+  },
+  {
+    "station_id": "S-CAS-056",
+    "name": "Anfa 056",
+    "city": "Casablanca",
+    "quartier": "Anfa",
+    "zone_type": "gare",
+    "capacity": 18,
+    "lat": 33.533245,
+    "lon": -7.582224
+  },
+  {
+    "station_id": "S-CAS-057",
+    "name": "Anfa 057",
+    "city": "Casablanca",
+    "quartier": "Anfa",
+    "zone_type": "hopital",
+    "capacity": 24,
+    "lat": 33.542269,
+    "lon": -7.54833
+  },
+  {
+    "station_id": "S-CAS-058",
+    "name": "Gauthier 058",
+    "city": "Casablanca",
+    "quartier": "Gauthier",
+    "zone_type": "tourisme",
+    "capacity": 12,
+    "lat": 33.581653,
+    "lon": -7.574031
+  },
+  {
+    "station_id": "S-CAS-059",
+    "name": "Ain Diab 059",
+    "city": "Casablanca",
+    "quartier": "Ain Diab",
+    "zone_type": "plage",
+    "capacity": 24,
+    "lat": 33.550259,
+    "lon": -7.581293
+  },
+  {
+    "station_id": "S-CAS-060",
+    "name": "Derb Sultan 060",
+    "city": "Casablanca",
+    "quartier": "Derb Sultan",
+    "zone_type": "universite",
+    "capacity": 28,
+    "lat": 33.580631,
+    "lon": -7.58775
+  },
+  {
+    "station_id": "S-CAS-061",
+    "name": "Habous 061",
+    "city": "Casablanca",
+    "quartier": "Habous",
+    "zone_type": "residentiel",
+    "capacity": 28,
+    "lat": 33.592557,
+    "lon": -7.613318
+  },
+  {
+    "station_id": "S-CAS-062",
+    "name": "Oasis 062",
+    "city": "Casablanca",
+    "quartier": "Oasis",
+    "zone_type": "universite",
+    "capacity": 28,
+    "lat": 33.5551,
+    "lon": -7.606344
+  },
+  {
+    "station_id": "S-CAS-063",
+    "name": "Oulfa 063",
+    "city": "Casablanca",
+    "quartier": "Oulfa",
+    "zone_type": "hopital",
+    "capacity": 12,
+    "lat": 33.569346,
+    "lon": -7.544939
+  },
+  {
+    "station_id": "S-CAS-064",
+    "name": "Gauthier 064",
+    "city": "Casablanca",
+    "quartier": "Gauthier",
+    "zone_type": "gare",
+    "capacity": 16,
+    "lat": 33.57363,
+    "lon": -7.622879
+  },
+  {
+    "station_id": "S-CAS-065",
+    "name": "Bourgogne 065",
+    "city": "Casablanca",
+    "quartier": "Bourgogne",
+    "zone_type": "hopital",
+    "capacity": 16,
+    "lat": 33.561357,
+    "lon": -7.620603
+  },
+  {
+    "station_id": "S-CAS-066",
+    "name": "Sidi Bernoussi 066",
+    "city": "Casablanca",
+    "quartier": "Sidi Bernoussi",
+    "zone_type": "residentiel",
+    "capacity": 18,
+    "lat": 33.583151,
+    "lon": -7.545949
+  },
+  {
+    "station_id": "S-CAS-067",
+    "name": "Belvédère 067",
+    "city": "Casablanca",
+    "quartier": "Belvédère",
+    "zone_type": "centre_affaires",
+    "capacity": 28,
+    "lat": 33.601639,
+    "lon": -7.607856
+  },
+  {
+    "station_id": "S-CAS-068",
+    "name": "Belvédère 068",
+    "city": "Casablanca",
+    "quartier": "Belvédère",
+    "zone_type": "gare",
+    "capacity": 16,
+    "lat": 33.551902,
+    "lon": -7.554726
+  },
+  {
+    "station_id": "S-CAS-069",
+    "name": "Californie 069",
+    "city": "Casablanca",
+    "quartier": "Californie",
+    "zone_type": "residentiel",
+    "capacity": 18,
+    "lat": 33.553458,
+    "lon": -7.615843
+  },
+  {
+    "station_id": "S-CAS-070",
+    "name": "Bourgogne 070",
+    "city": "Casablanca",
+    "quartier": "Bourgogne",
+    "zone_type": "universite",
+    "capacity": 28,
+    "lat": 33.604862,
+    "lon": -7.589313
+  },
+  {
+    "station_id": "S-CAS-071",
+    "name": "Sidi Maarouf 071",
+    "city": "Casablanca",
+    "quartier": "Sidi Maarouf",
+    "zone_type": "hopital",
+    "capacity": 32,
+    "lat": 33.532672,
+    "lon": -7.577714
+  },
+  {
+    "station_id": "S-CAS-072",
+    "name": "Sidi Bernoussi 072",
+    "city": "Casablanca",
+    "quartier": "Sidi Bernoussi",
+    "zone_type": "plage",
+    "capacity": 12,
+    "lat": 33.55812,
+    "lon": -7.623026
+  },
+  {
+    "station_id": "S-CAS-073",
+    "name": "Sidi Maarouf 073",
+    "city": "Casablanca",
+    "quartier": "Sidi Maarouf",
+    "zone_type": "plage",
+    "capacity": 20,
+    "lat": 33.577751,
+    "lon": -7.596308
+  },
+  {
+    "station_id": "S-CAS-074",
+    "name": "Maarif 074",
+    "city": "Casablanca",
+    "quartier": "Maarif",
+    "zone_type": "universite",
+    "capacity": 28,
+    "lat": 33.609454,
+    "lon": -7.585697
+  },
+  {
+    "station_id": "S-CAS-075",
+    "name": "Sidi Bernoussi 075",
+    "city": "Casablanca",
+    "quartier": "Sidi Bernoussi",
+    "zone_type": "centre_affaires",
+    "capacity": 24,
+    "lat": 33.541428,
+    "lon": -7.62333
+  },
+  {
+    "station_id": "S-CAS-076",
+    "name": "Sidi Maarouf 076",
+    "city": "Casablanca",
+    "quartier": "Sidi Maarouf",
+    "zone_type": "centre_affaires",
+    "capacity": 32,
+    "lat": 33.615598,
+    "lon": -7.631209
+  },
+  {
+    "station_id": "S-CAS-077",
+    "name": "Bourgogne 077",
+    "city": "Casablanca",
+    "quartier": "Bourgogne",
+    "zone_type": "universite",
+    "capacity": 16,
+    "lat": 33.588124,
+    "lon": -7.602969
+  },
+  {
+    "station_id": "S-CAS-078",
+    "name": "Anfa 078",
+    "city": "Casablanca",
+    "quartier": "Anfa",
+    "zone_type": "hopital",
+    "capacity": 20,
+    "lat": 33.615745,
+    "lon": -7.567347
+  },
+  {
+    "station_id": "S-CAS-079",
+    "name": "Habous 079",
+    "city": "Casablanca",
+    "quartier": "Habous",
+    "zone_type": "stade",
+    "capacity": 32,
+    "lat": 33.542725,
+    "lon": -7.56281
+  },
+  {
+    "station_id": "S-CAS-080",
+    "name": "Racine 080",
+    "city": "Casablanca",
+    "quartier": "Racine",
+    "zone_type": "hopital",
+    "capacity": 12,
+    "lat": 33.544242,
+    "lon": -7.551596
+  },
+  {
+    "station_id": "S-CAS-081",
+    "name": "Oulfa 081",
+    "city": "Casablanca",
+    "quartier": "Oulfa",
+    "zone_type": "hopital",
+    "capacity": 32,
+    "lat": 33.588392,
+    "lon": -7.568645
+  },
+  {
+    "station_id": "S-CAS-082",
+    "name": "Ain Diab 082",
+    "city": "Casablanca",
+    "quartier": "Ain Diab",
+    "zone_type": "plage",
+    "capacity": 32,
+    "lat": 33.591215,
+    "lon": -7.600371
+  },
+  {
+    "station_id": "S-CAS-083",
+    "name": "Maarif 083",
+    "city": "Casablanca",
+    "quartier": "Maarif",
+    "zone_type": "hopital",
+    "capacity": 16,
+    "lat": 33.546062,
+    "lon": -7.552139
+  },
+  {
+    "station_id": "S-CAS-084",
+    "name": "Bourgogne 084",
+    "city": "Casablanca",
+    "quartier": "Bourgogne",
+    "zone_type": "centre_affaires",
+    "capacity": 32,
+    "lat": 33.606519,
+    "lon": -7.614737
+  },
+  {
+    "station_id": "S-CAS-085",
+    "name": "Belvédère 085",
+    "city": "Casablanca",
+    "quartier": "Belvédère",
+    "zone_type": "universite",
+    "capacity": 18,
+    "lat": 33.553174,
+    "lon": -7.628552
+  },
+  {
+    "station_id": "S-CAS-086",
+    "name": "Oulfa 086",
+    "city": "Casablanca",
+    "quartier": "Oulfa",
+    "zone_type": "plage",
+    "capacity": 28,
+    "lat": 33.573947,
+    "lon": -7.573643
+  },
+  {
+    "station_id": "S-CAS-087",
+    "name": "Sidi Bernoussi 087",
+    "city": "Casablanca",
+    "quartier": "Sidi Bernoussi",
+    "zone_type": "residentiel",
+    "capacity": 12,
+    "lat": 33.538481,
+    "lon": -7.547464
+  },
+  {
+    "station_id": "S-CAS-088",
+    "name": "Racine 088",
+    "city": "Casablanca",
+    "quartier": "Racine",
+    "zone_type": "residentiel",
+    "capacity": 18,
+    "lat": 33.531543,
+    "lon": -7.581109
+  },
+  {
+    "station_id": "S-CAS-089",
+    "name": "Bourgogne 089",
+    "city": "Casablanca",
+    "quartier": "Bourgogne",
+    "zone_type": "residentiel",
+    "capacity": 18,
+    "lat": 33.567375,
+    "lon": -7.546219
+  },
+  {
+    "station_id": "S-CAS-090",
+    "name": "Gauthier 090",
+    "city": "Casablanca",
+    "quartier": "Gauthier",
+    "zone_type": "centre_affaires",
+    "capacity": 24,
+    "lat": 33.545207,
+    "lon": -7.630805
+  },
+  {
+    "station_id": "S-CAS-091",
+    "name": "Oasis 091",
+    "city": "Casablanca",
+    "quartier": "Oasis",
+    "zone_type": "gare",
+    "capacity": 32,
+    "lat": 33.576561,
+    "lon": -7.570051
+  },
+  {
+    "station_id": "S-CAS-092",
+    "name": "Californie 092",
+    "city": "Casablanca",
+    "quartier": "Californie",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 33.56088,
+    "lon": -7.628502
+  },
+  {
+    "station_id": "S-CAS-093",
+    "name": "Belvédère 093",
+    "city": "Casablanca",
+    "quartier": "Belvédère",
+    "zone_type": "stade",
+    "capacity": 24,
+    "lat": 33.556352,
+    "lon": -7.558479
+  },
+  {
+    "station_id": "S-CAS-094",
+    "name": "Californie 094",
+    "city": "Casablanca",
+    "quartier": "Californie",
+    "zone_type": "hopital",
+    "capacity": 24,
+    "lat": 33.555936,
+    "lon": -7.598045
+  },
+  {
+    "station_id": "S-CAS-095",
+    "name": "Oasis 095",
+    "city": "Casablanca",
+    "quartier": "Oasis",
+    "zone_type": "residentiel",
+    "capacity": 24,
+    "lat": 33.539556,
+    "lon": -7.59696
+  },
+  {
+    "station_id": "S-CAS-096",
+    "name": "Oasis 096",
+    "city": "Casablanca",
+    "quartier": "Oasis",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 33.583496,
+    "lon": -7.607715
+  },
+  {
+    "station_id": "S-CAS-097",
+    "name": "Anfa 097",
+    "city": "Casablanca",
+    "quartier": "Anfa",
+    "zone_type": "tourisme",
+    "capacity": 18,
+    "lat": 33.553922,
+    "lon": -7.59611
+  },
+  {
+    "station_id": "S-CAS-098",
+    "name": "Derb Sultan 098",
+    "city": "Casablanca",
+    "quartier": "Derb Sultan",
+    "zone_type": "residentiel",
+    "capacity": 18,
+    "lat": 33.569949,
+    "lon": -7.595006
+  },
+  {
+    "station_id": "S-CAS-099",
+    "name": "Ain Diab 099",
+    "city": "Casablanca",
+    "quartier": "Ain Diab",
+    "zone_type": "centre_affaires",
+    "capacity": 32,
+    "lat": 33.609206,
+    "lon": -7.563158
+  },
+  {
+    "station_id": "S-CAS-100",
+    "name": "Racine 100",
+    "city": "Casablanca",
+    "quartier": "Racine",
+    "zone_type": "residentiel",
+    "capacity": 18,
+    "lat": 33.574491,
+    "lon": -7.577835
+  },
+  {
+    "station_id": "S-CAS-101",
+    "name": "Bourgogne 101",
+    "city": "Casablanca",
+    "quartier": "Bourgogne",
+    "zone_type": "universite",
+    "capacity": 32,
+    "lat": 33.549238,
+    "lon": -7.606862
+  },
+  {
+    "station_id": "S-CAS-102",
+    "name": "Oulfa 102",
+    "city": "Casablanca",
+    "quartier": "Oulfa",
+    "zone_type": "universite",
+    "capacity": 12,
+    "lat": 33.532259,
+    "lon": -7.546246
+  },
+  {
+    "station_id": "S-CAS-103",
+    "name": "Derb Sultan 103",
+    "city": "Casablanca",
+    "quartier": "Derb Sultan",
+    "zone_type": "tourisme",
+    "capacity": 12,
+    "lat": 33.569087,
+    "lon": -7.555048
+  },
+  {
+    "station_id": "S-CAS-104",
+    "name": "Derb Sultan 104",
+    "city": "Casablanca",
+    "quartier": "Derb Sultan",
+    "zone_type": "universite",
+    "capacity": 28,
+    "lat": 33.562658,
+    "lon": -7.598831
+  },
+  {
+    "station_id": "S-CAS-105",
+    "name": "Racine 105",
+    "city": "Casablanca",
+    "quartier": "Racine",
+    "zone_type": "residentiel",
+    "capacity": 12,
+    "lat": 33.608439,
+    "lon": -7.55736
+  },
+  {
+    "station_id": "S-CAS-106",
+    "name": "Habous 106",
+    "city": "Casablanca",
+    "quartier": "Habous",
+    "zone_type": "plage",
+    "capacity": 20,
+    "lat": 33.547796,
+    "lon": -7.56243
+  },
+  {
+    "station_id": "S-CAS-107",
+    "name": "Californie 107",
+    "city": "Casablanca",
+    "quartier": "Californie",
+    "zone_type": "residentiel",
+    "capacity": 12,
+    "lat": 33.578267,
+    "lon": -7.552228
+  },
+  {
+    "station_id": "S-CAS-108",
+    "name": "Gauthier 108",
+    "city": "Casablanca",
+    "quartier": "Gauthier",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 33.569918,
+    "lon": -7.586998
+  },
+  {
+    "station_id": "S-CAS-109",
+    "name": "Anfa 109",
+    "city": "Casablanca",
+    "quartier": "Anfa",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 33.608328,
+    "lon": -7.579661
+  },
+  {
+    "station_id": "S-CAS-110",
+    "name": "Californie 110",
+    "city": "Casablanca",
+    "quartier": "Californie",
+    "zone_type": "hopital",
+    "capacity": 20,
+    "lat": 33.602851,
+    "lon": -7.585492
+  },
+  {
+    "station_id": "S-CAS-111",
+    "name": "Habous 111",
+    "city": "Casablanca",
+    "quartier": "Habous",
+    "zone_type": "centre_affaires",
+    "capacity": 32,
+    "lat": 33.570821,
+    "lon": -7.611473
+  },
+  {
+    "station_id": "S-CAS-112",
+    "name": "Ain Diab 112",
+    "city": "Casablanca",
+    "quartier": "Ain Diab",
+    "zone_type": "tourisme",
+    "capacity": 18,
+    "lat": 33.597023,
+    "lon": -7.587883
+  },
+  {
+    "station_id": "S-CAS-113",
+    "name": "Belvédère 113",
+    "city": "Casablanca",
+    "quartier": "Belvédère",
+    "zone_type": "universite",
+    "capacity": 20,
+    "lat": 33.535074,
+    "lon": -7.609084
+  },
+  {
+    "station_id": "S-CAS-114",
+    "name": "Sidi Maarouf 114",
+    "city": "Casablanca",
+    "quartier": "Sidi Maarouf",
+    "zone_type": "centre_affaires",
+    "capacity": 24,
+    "lat": 33.535352,
+    "lon": -7.621225
+  },
+  {
+    "station_id": "S-CAS-115",
+    "name": "Oasis 115",
+    "city": "Casablanca",
+    "quartier": "Oasis",
+    "zone_type": "residentiel",
+    "capacity": 28,
+    "lat": 33.547356,
+    "lon": -7.597462
+  },
+  {
+    "station_id": "S-CAS-116",
+    "name": "Bourgogne 116",
+    "city": "Casablanca",
+    "quartier": "Bourgogne",
+    "zone_type": "residentiel",
+    "capacity": 20,
+    "lat": 33.533704,
+    "lon": -7.55984
+  },
+  {
+    "station_id": "S-CAS-117",
+    "name": "Oasis 117",
+    "city": "Casablanca",
+    "quartier": "Oasis",
+    "zone_type": "hopital",
+    "capacity": 24,
+    "lat": 33.613246,
+    "lon": -7.633042
+  },
+  {
+    "station_id": "S-CAS-118",
+    "name": "Habous 118",
+    "city": "Casablanca",
+    "quartier": "Habous",
+    "zone_type": "tourisme",
+    "capacity": 20,
+    "lat": 33.571028,
+    "lon": -7.549953
+  },
+  {
+    "station_id": "S-CAS-119",
+    "name": "Sidi Maarouf 119",
+    "city": "Casablanca",
+    "quartier": "Sidi Maarouf",
+    "zone_type": "tourisme",
+    "capacity": 32,
+    "lat": 33.608348,
+    "lon": -7.559584
+  },
+  {
+    "station_id": "S-CAS-120",
+    "name": "Anfa 120",
+    "city": "Casablanca",
+    "quartier": "Anfa",
+    "zone_type": "residentiel",
+    "capacity": 24,
+    "lat": 33.600088,
+    "lon": -7.553997
+  },
+  {
+    "station_id": "S-CAS-121",
+    "name": "Hay Hassani 121",
+    "city": "Casablanca",
+    "quartier": "Hay Hassani",
+    "zone_type": "universite",
+    "capacity": 20,
+    "lat": 33.571808,
+    "lon": -7.599803
+  },
+  {
+    "station_id": "S-CAS-122",
+    "name": "Belvédère 122",
+    "city": "Casablanca",
+    "quartier": "Belvédère",
+    "zone_type": "residentiel",
+    "capacity": 20,
+    "lat": 33.593276,
+    "lon": -7.559154
+  },
+  {
+    "station_id": "S-CAS-123",
+    "name": "Habous 123",
+    "city": "Casablanca",
+    "quartier": "Habous",
+    "zone_type": "plage",
+    "capacity": 24,
+    "lat": 33.576171,
+    "lon": -7.553176
+  },
+  {
+    "station_id": "S-CAS-124",
+    "name": "Derb Sultan 124",
+    "city": "Casablanca",
+    "quartier": "Derb Sultan",
+    "zone_type": "residentiel",
+    "capacity": 12,
+    "lat": 33.535655,
+    "lon": -7.596225
+  },
+  {
+    "station_id": "S-CAS-125",
+    "name": "Sidi Bernoussi 125",
+    "city": "Casablanca",
+    "quartier": "Sidi Bernoussi",
+    "zone_type": "residentiel",
+    "capacity": 12,
+    "lat": 33.551514,
+    "lon": -7.605338
+  },
+  {
+    "station_id": "S-CAS-126",
+    "name": "Hay Hassani 126",
+    "city": "Casablanca",
+    "quartier": "Hay Hassani",
+    "zone_type": "centre_affaires",
+    "capacity": 32,
+    "lat": 33.607268,
+    "lon": -7.609757
+  },
+  {
+    "station_id": "S-CAS-127",
+    "name": "Sidi Bernoussi 127",
+    "city": "Casablanca",
+    "quartier": "Sidi Bernoussi",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 33.535472,
+    "lon": -7.633056
+  },
+  {
+    "station_id": "S-CAS-128",
+    "name": "Anfa 128",
+    "city": "Casablanca",
+    "quartier": "Anfa",
+    "zone_type": "gare",
+    "capacity": 18,
+    "lat": 33.54828,
+    "lon": -7.628624
+  },
+  {
+    "station_id": "S-CAS-129",
+    "name": "Belvédère 129",
+    "city": "Casablanca",
+    "quartier": "Belvédère",
+    "zone_type": "gare",
+    "capacity": 12,
+    "lat": 33.613565,
+    "lon": -7.616858
+  },
+  {
+    "station_id": "S-CAS-130",
+    "name": "Maarif 130",
+    "city": "Casablanca",
+    "quartier": "Maarif",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 33.53946,
+    "lon": -7.574549
+  },
+  {
+    "station_id": "S-CAS-131",
+    "name": "Derb Sultan 131",
+    "city": "Casablanca",
+    "quartier": "Derb Sultan",
+    "zone_type": "stade",
+    "capacity": 20,
+    "lat": 33.591052,
+    "lon": -7.565779
+  },
+  {
+    "station_id": "S-CAS-132",
+    "name": "Racine 132",
+    "city": "Casablanca",
+    "quartier": "Racine",
+    "zone_type": "residentiel",
+    "capacity": 28,
+    "lat": 33.592752,
+    "lon": -7.564799
+  },
+  {
+    "station_id": "S-CAS-133",
+    "name": "Racine 133",
+    "city": "Casablanca",
+    "quartier": "Racine",
+    "zone_type": "stade",
+    "capacity": 12,
+    "lat": 33.580182,
+    "lon": -7.5512
+  },
+  {
+    "station_id": "S-CAS-134",
+    "name": "Derb Sultan 134",
+    "city": "Casablanca",
+    "quartier": "Derb Sultan",
+    "zone_type": "residentiel",
+    "capacity": 20,
+    "lat": 33.563799,
+    "lon": -7.570449
+  },
+  {
+    "station_id": "S-CAS-135",
+    "name": "Gauthier 135",
+    "city": "Casablanca",
+    "quartier": "Gauthier",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 33.584552,
+    "lon": -7.625629
+  },
+  {
+    "station_id": "S-CAS-136",
+    "name": "Oulfa 136",
+    "city": "Casablanca",
+    "quartier": "Oulfa",
+    "zone_type": "centre_affaires",
+    "capacity": 28,
+    "lat": 33.582137,
+    "lon": -7.623905
+  },
+  {
+    "station_id": "S-CAS-137",
+    "name": "Derb Sultan 137",
+    "city": "Casablanca",
+    "quartier": "Derb Sultan",
+    "zone_type": "tourisme",
+    "capacity": 18,
+    "lat": 33.576047,
+    "lon": -7.575263
+  },
+  {
+    "station_id": "S-CAS-138",
+    "name": "Gauthier 138",
+    "city": "Casablanca",
+    "quartier": "Gauthier",
+    "zone_type": "residentiel",
+    "capacity": 18,
+    "lat": 33.529239,
+    "lon": -7.596995
+  },
+  {
+    "station_id": "S-CAS-139",
+    "name": "Hay Hassani 139",
+    "city": "Casablanca",
+    "quartier": "Hay Hassani",
+    "zone_type": "universite",
+    "capacity": 18,
+    "lat": 33.585303,
+    "lon": -7.560216
+  },
+  {
+    "station_id": "S-CAS-140",
+    "name": "Californie 140",
+    "city": "Casablanca",
+    "quartier": "Californie",
+    "zone_type": "universite",
+    "capacity": 16,
+    "lat": 33.594142,
+    "lon": -7.547907
+  },
+  {
+    "station_id": "S-CAS-141",
+    "name": "Sidi Maarouf 141",
+    "city": "Casablanca",
+    "quartier": "Sidi Maarouf",
+    "zone_type": "residentiel",
+    "capacity": 24,
+    "lat": 33.597818,
+    "lon": -7.592961
+  },
+  {
+    "station_id": "S-CAS-142",
+    "name": "Sidi Bernoussi 142",
+    "city": "Casablanca",
+    "quartier": "Sidi Bernoussi",
+    "zone_type": "residentiel",
+    "capacity": 18,
+    "lat": 33.557107,
+    "lon": -7.612705
+  },
+  {
+    "station_id": "S-CAS-143",
+    "name": "Habous 143",
+    "city": "Casablanca",
+    "quartier": "Habous",
+    "zone_type": "universite",
+    "capacity": 20,
+    "lat": 33.550048,
+    "lon": -7.592976
+  },
+  {
+    "station_id": "S-CAS-144",
+    "name": "Derb Sultan 144",
+    "city": "Casablanca",
+    "quartier": "Derb Sultan",
+    "zone_type": "residentiel",
+    "capacity": 18,
+    "lat": 33.530683,
+    "lon": -7.558214
+  },
+  {
+    "station_id": "S-CAS-145",
+    "name": "Racine 145",
+    "city": "Casablanca",
+    "quartier": "Racine",
+    "zone_type": "residentiel",
+    "capacity": 18,
+    "lat": 33.599905,
+    "lon": -7.60417
+  },
+  {
+    "station_id": "S-CAS-146",
+    "name": "Habous 146",
+    "city": "Casablanca",
+    "quartier": "Habous",
+    "zone_type": "tourisme",
+    "capacity": 18,
+    "lat": 33.578121,
+    "lon": -7.588304
+  },
+  {
+    "station_id": "S-CAS-147",
+    "name": "Ain Diab 147",
+    "city": "Casablanca",
+    "quartier": "Ain Diab",
+    "zone_type": "universite",
+    "capacity": 28,
+    "lat": 33.564679,
+    "lon": -7.584834
+  },
+  {
+    "station_id": "S-CAS-148",
+    "name": "Ain Diab 148",
+    "city": "Casablanca",
+    "quartier": "Ain Diab",
+    "zone_type": "tourisme",
+    "capacity": 28,
+    "lat": 33.592166,
+    "lon": -7.594464
+  },
+  {
+    "station_id": "S-CAS-149",
+    "name": "Maarif 149",
+    "city": "Casablanca",
+    "quartier": "Maarif",
+    "zone_type": "universite",
+    "capacity": 16,
+    "lat": 33.564496,
+    "lon": -7.612903
+  },
+  {
+    "station_id": "S-CAS-150",
+    "name": "Belvédère 150",
+    "city": "Casablanca",
+    "quartier": "Belvédère",
+    "zone_type": "residentiel",
+    "capacity": 20,
+    "lat": 33.577913,
+    "lon": -7.603862
+  },
+  {
+    "station_id": "S-CAS-151",
+    "name": "Californie 151",
+    "city": "Casablanca",
+    "quartier": "Californie",
+    "zone_type": "residentiel",
+    "capacity": 18,
+    "lat": 33.591357,
+    "lon": -7.610418
+  },
+  {
+    "station_id": "S-CAS-152",
+    "name": "Sidi Maarouf 152",
+    "city": "Casablanca",
+    "quartier": "Sidi Maarouf",
+    "zone_type": "centre_affaires",
+    "capacity": 28,
+    "lat": 33.545433,
+    "lon": -7.62404
+  },
+  {
+    "station_id": "S-CAS-153",
+    "name": "Anfa 153",
+    "city": "Casablanca",
+    "quartier": "Anfa",
+    "zone_type": "stade",
+    "capacity": 28,
+    "lat": 33.544763,
+    "lon": -7.615325
+  },
+  {
+    "station_id": "S-CAS-154",
+    "name": "Hay Hassani 154",
+    "city": "Casablanca",
+    "quartier": "Hay Hassani",
+    "zone_type": "plage",
+    "capacity": 24,
+    "lat": 33.615995,
+    "lon": -7.587583
+  },
+  {
+    "station_id": "S-CAS-155",
+    "name": "Sidi Maarouf 155",
+    "city": "Casablanca",
+    "quartier": "Sidi Maarouf",
+    "zone_type": "stade",
+    "capacity": 32,
+    "lat": 33.545571,
+    "lon": -7.614327
+  },
+  {
+    "station_id": "S-CAS-156",
+    "name": "Racine 156",
+    "city": "Casablanca",
+    "quartier": "Racine",
+    "zone_type": "centre_affaires",
+    "capacity": 28,
+    "lat": 33.576172,
+    "lon": -7.610112
+  },
+  {
+    "station_id": "S-CAS-157",
+    "name": "Maarif 157",
+    "city": "Casablanca",
+    "quartier": "Maarif",
+    "zone_type": "residentiel",
+    "capacity": 28,
+    "lat": 33.613068,
+    "lon": -7.577392
+  },
+  {
+    "station_id": "S-CAS-158",
+    "name": "Oulfa 158",
+    "city": "Casablanca",
+    "quartier": "Oulfa",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 33.529204,
+    "lon": -7.609209
+  },
+  {
+    "station_id": "S-CAS-159",
+    "name": "Hay Hassani 159",
+    "city": "Casablanca",
+    "quartier": "Hay Hassani",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 33.614995,
+    "lon": -7.612077
+  },
+  {
+    "station_id": "S-CAS-160",
+    "name": "Sidi Bernoussi 160",
+    "city": "Casablanca",
+    "quartier": "Sidi Bernoussi",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 33.533981,
+    "lon": -7.590543
+  },
+  {
+    "station_id": "S-RAB-001",
+    "name": "Rabat-Ville",
+    "city": "Rabat",
+    "quartier": "Hassan",
+    "zone_type": "gare",
+    "capacity": 32,
+    "lat": 34.027832,
+    "lon": -6.824819
+  },
+  {
+    "station_id": "S-RAB-002",
+    "name": "Hay Riad 002",
+    "city": "Rabat",
+    "quartier": "Hay Riad",
+    "zone_type": "universite",
+    "capacity": 24,
+    "lat": 34.061321,
+    "lon": -6.878934
+  },
+  {
+    "station_id": "S-RAB-003",
+    "name": "Océan 003",
+    "city": "Rabat",
+    "quartier": "Océan",
+    "zone_type": "plage",
+    "capacity": 32,
+    "lat": 34.013356,
+    "lon": -6.832949
+  },
+  {
+    "station_id": "S-RAB-004",
+    "name": "Akkari 004",
+    "city": "Rabat",
+    "quartier": "Akkari",
+    "zone_type": "universite",
+    "capacity": 24,
+    "lat": 34.010134,
+    "lon": -6.804835
+  },
+  {
+    "station_id": "S-RAB-005",
+    "name": "Souissi 005",
+    "city": "Rabat",
+    "quartier": "Souissi",
+    "zone_type": "hopital",
+    "capacity": 20,
+    "lat": 34.003384,
+    "lon": -6.830708
+  },
+  {
+    "station_id": "S-RAB-006",
+    "name": "Akkari 006",
+    "city": "Rabat",
+    "quartier": "Akkari",
+    "zone_type": "stade",
+    "capacity": 12,
+    "lat": 34.061183,
+    "lon": -6.867899
+  },
+  {
+    "station_id": "S-RAB-007",
+    "name": "Océan 007",
+    "city": "Rabat",
+    "quartier": "Océan",
+    "zone_type": "plage",
+    "capacity": 12,
+    "lat": 33.990035,
+    "lon": -6.870957
+  },
+  {
+    "station_id": "S-RAB-008",
+    "name": "Hassan 008",
+    "city": "Rabat",
+    "quartier": "Hassan",
+    "zone_type": "gare",
+    "capacity": 20,
+    "lat": 34.016445,
+    "lon": -6.833157
+  },
+  {
+    "station_id": "S-RAB-009",
+    "name": "Souissi 009",
+    "city": "Rabat",
+    "quartier": "Souissi",
+    "zone_type": "gare",
+    "capacity": 18,
+    "lat": 34.039526,
+    "lon": -6.823331
+  },
+  {
+    "station_id": "S-RAB-010",
+    "name": "Médina 010",
+    "city": "Rabat",
+    "quartier": "Médina",
+    "zone_type": "universite",
+    "capacity": 16,
+    "lat": 34.059052,
+    "lon": -6.815695
+  },
+  {
+    "station_id": "S-RAB-011",
+    "name": "Akkari 011",
+    "city": "Rabat",
+    "quartier": "Akkari",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 34.014163,
+    "lon": -6.837589
+  },
+  {
+    "station_id": "S-RAB-012",
+    "name": "Hay Riad 012",
+    "city": "Rabat",
+    "quartier": "Hay Riad",
+    "zone_type": "hopital",
+    "capacity": 32,
+    "lat": 33.988701,
+    "lon": -6.881233
+  },
+  {
+    "station_id": "S-RAB-013",
+    "name": "Souissi 013",
+    "city": "Rabat",
+    "quartier": "Souissi",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 34.027129,
+    "lon": -6.860625
+  },
+  {
+    "station_id": "S-RAB-014",
+    "name": "Hassan 014",
+    "city": "Rabat",
+    "quartier": "Hassan",
+    "zone_type": "centre_affaires",
+    "capacity": 18,
+    "lat": 34.038876,
+    "lon": -6.801759
+  },
+  {
+    "station_id": "S-RAB-015",
+    "name": "Les Orangers 015",
+    "city": "Rabat",
+    "quartier": "Les Orangers",
+    "zone_type": "residentiel",
+    "capacity": 20,
+    "lat": 33.98314,
+    "lon": -6.883013
+  },
+  {
+    "station_id": "S-RAB-016",
+    "name": "Aviation 016",
+    "city": "Rabat",
+    "quartier": "Aviation",
+    "zone_type": "residentiel",
+    "capacity": 24,
+    "lat": 33.998433,
+    "lon": -6.878381
+  },
+  {
+    "station_id": "S-RAB-017",
+    "name": "Akkari 017",
+    "city": "Rabat",
+    "quartier": "Akkari",
+    "zone_type": "residentiel",
+    "capacity": 12,
+    "lat": 34.065862,
+    "lon": -6.826095
+  },
+  {
+    "station_id": "S-RAB-018",
+    "name": "Souissi 018",
+    "city": "Rabat",
+    "quartier": "Souissi",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 34.043964,
+    "lon": -6.844255
+  },
+  {
+    "station_id": "S-RAB-019",
+    "name": "Médina 019",
+    "city": "Rabat",
+    "quartier": "Médina",
+    "zone_type": "stade",
+    "capacity": 16,
+    "lat": 34.065625,
+    "lon": -6.84737
+  },
+  {
+    "station_id": "S-RAB-020",
+    "name": "Médina 020",
+    "city": "Rabat",
+    "quartier": "Médina",
+    "zone_type": "stade",
+    "capacity": 20,
+    "lat": 34.007216,
+    "lon": -6.856602
+  },
+  {
+    "station_id": "S-RAB-021",
+    "name": "Hassan 021",
+    "city": "Rabat",
+    "quartier": "Hassan",
+    "zone_type": "hopital",
+    "capacity": 18,
+    "lat": 34.012948,
+    "lon": -6.842008
+  },
+  {
+    "station_id": "S-RAB-022",
+    "name": "Aviation 022",
+    "city": "Rabat",
+    "quartier": "Aviation",
+    "zone_type": "tourisme",
+    "capacity": 24,
+    "lat": 33.979203,
+    "lon": -6.878675
+  },
+  {
+    "station_id": "S-RAB-023",
+    "name": "Souissi 023",
+    "city": "Rabat",
+    "quartier": "Souissi",
+    "zone_type": "centre_affaires",
+    "capacity": 32,
+    "lat": 34.012276,
+    "lon": -6.840286
+  },
+  {
+    "station_id": "S-RAB-024",
+    "name": "Agdal 024",
+    "city": "Rabat",
+    "quartier": "Agdal",
+    "zone_type": "residentiel",
+    "capacity": 24,
+    "lat": 34.017478,
+    "lon": -6.881722
+  },
+  {
+    "station_id": "S-RAB-025",
+    "name": "Les Orangers 025",
+    "city": "Rabat",
+    "quartier": "Les Orangers",
+    "zone_type": "centre_affaires",
+    "capacity": 32,
+    "lat": 34.020764,
+    "lon": -6.846816
+  },
+  {
+    "station_id": "S-RAB-026",
+    "name": "Agdal 026",
+    "city": "Rabat",
+    "quartier": "Agdal",
+    "zone_type": "centre_affaires",
+    "capacity": 24,
+    "lat": 33.987691,
+    "lon": -6.860677
+  },
+  {
+    "station_id": "S-RAB-027",
+    "name": "Médina 027",
+    "city": "Rabat",
+    "quartier": "Médina",
+    "zone_type": "plage",
+    "capacity": 28,
+    "lat": 34.030698,
+    "lon": -6.865063
+  },
+  {
+    "station_id": "S-RAB-028",
+    "name": "Hay Riad 028",
+    "city": "Rabat",
+    "quartier": "Hay Riad",
+    "zone_type": "centre_affaires",
+    "capacity": 12,
+    "lat": 34.025603,
+    "lon": -6.878211
+  },
+  {
+    "station_id": "S-RAB-029",
+    "name": "Hassan 029",
+    "city": "Rabat",
+    "quartier": "Hassan",
+    "zone_type": "centre_affaires",
+    "capacity": 12,
+    "lat": 34.034194,
+    "lon": -6.872743
+  },
+  {
+    "station_id": "S-RAB-030",
+    "name": "Souissi 030",
+    "city": "Rabat",
+    "quartier": "Souissi",
+    "zone_type": "residentiel",
+    "capacity": 18,
+    "lat": 34.013294,
+    "lon": -6.843175
+  },
+  {
+    "station_id": "S-RAB-031",
+    "name": "Médina 031",
+    "city": "Rabat",
+    "quartier": "Médina",
+    "zone_type": "residentiel",
+    "capacity": 24,
+    "lat": 33.988918,
+    "lon": -6.869445
+  },
+  {
+    "station_id": "S-RAB-032",
+    "name": "Akkari 032",
+    "city": "Rabat",
+    "quartier": "Akkari",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 34.053662,
+    "lon": -6.861738
+  },
+  {
+    "station_id": "S-RAB-033",
+    "name": "Aviation 033",
+    "city": "Rabat",
+    "quartier": "Aviation",
+    "zone_type": "centre_affaires",
+    "capacity": 32,
+    "lat": 34.021596,
+    "lon": -6.812751
+  },
+  {
+    "station_id": "S-RAB-034",
+    "name": "Souissi 034",
+    "city": "Rabat",
+    "quartier": "Souissi",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 34.028724,
+    "lon": -6.796699
+  },
+  {
+    "station_id": "S-RAB-035",
+    "name": "Médina 035",
+    "city": "Rabat",
+    "quartier": "Médina",
+    "zone_type": "hopital",
+    "capacity": 20,
+    "lat": 34.024372,
+    "lon": -6.855539
+  },
+  {
+    "station_id": "S-RAB-036",
+    "name": "Les Orangers 036",
+    "city": "Rabat",
+    "quartier": "Les Orangers",
+    "zone_type": "tourisme",
+    "capacity": 20,
+    "lat": 34.016881,
+    "lon": -6.85764
+  },
+  {
+    "station_id": "S-RAB-037",
+    "name": "Océan 037",
+    "city": "Rabat",
+    "quartier": "Océan",
+    "zone_type": "stade",
+    "capacity": 16,
+    "lat": 34.027362,
+    "lon": -6.865579
+  },
+  {
+    "station_id": "S-RAB-038",
+    "name": "Aviation 038",
+    "city": "Rabat",
+    "quartier": "Aviation",
+    "zone_type": "gare",
+    "capacity": 28,
+    "lat": 34.018468,
+    "lon": -6.804391
+  },
+  {
+    "station_id": "S-RAB-039",
+    "name": "Aviation 039",
+    "city": "Rabat",
+    "quartier": "Aviation",
+    "zone_type": "centre_affaires",
+    "capacity": 28,
+    "lat": 34.047215,
+    "lon": -6.827918
+  },
+  {
+    "station_id": "S-RAB-040",
+    "name": "Hay Riad 040",
+    "city": "Rabat",
+    "quartier": "Hay Riad",
+    "zone_type": "centre_affaires",
+    "capacity": 12,
+    "lat": 33.987262,
+    "lon": -6.799718
+  },
+  {
+    "station_id": "S-RAB-041",
+    "name": "Yacoub El Mansour 041",
+    "city": "Rabat",
+    "quartier": "Yacoub El Mansour",
+    "zone_type": "hopital",
+    "capacity": 32,
+    "lat": 34.051954,
+    "lon": -6.877626
+  },
+  {
+    "station_id": "S-RAB-042",
+    "name": "Médina 042",
+    "city": "Rabat",
+    "quartier": "Médina",
+    "zone_type": "gare",
+    "capacity": 16,
+    "lat": 34.012798,
+    "lon": -6.82767
+  },
+  {
+    "station_id": "S-RAB-043",
+    "name": "Hay Riad 043",
+    "city": "Rabat",
+    "quartier": "Hay Riad",
+    "zone_type": "universite",
+    "capacity": 32,
+    "lat": 34.063128,
+    "lon": -6.856129
+  },
+  {
+    "station_id": "S-RAB-044",
+    "name": "Aviation 044",
+    "city": "Rabat",
+    "quartier": "Aviation",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 34.005471,
+    "lon": -6.825908
+  },
+  {
+    "station_id": "S-RAB-045",
+    "name": "Les Orangers 045",
+    "city": "Rabat",
+    "quartier": "Les Orangers",
+    "zone_type": "centre_affaires",
+    "capacity": 18,
+    "lat": 34.032312,
+    "lon": -6.806731
+  },
+  {
+    "station_id": "S-RAB-046",
+    "name": "Médina 046",
+    "city": "Rabat",
+    "quartier": "Médina",
+    "zone_type": "hopital",
+    "capacity": 12,
+    "lat": 34.031471,
+    "lon": -6.865471
+  },
+  {
+    "station_id": "S-RAB-047",
+    "name": "Souissi 047",
+    "city": "Rabat",
+    "quartier": "Souissi",
+    "zone_type": "stade",
+    "capacity": 28,
+    "lat": 33.984034,
+    "lon": -6.79855
+  },
+  {
+    "station_id": "S-RAB-048",
+    "name": "Hassan 048",
+    "city": "Rabat",
+    "quartier": "Hassan",
+    "zone_type": "centre_affaires",
+    "capacity": 28,
+    "lat": 34.002852,
+    "lon": -6.883995
+  },
+  {
+    "station_id": "S-RAB-049",
+    "name": "Yacoub El Mansour 049",
+    "city": "Rabat",
+    "quartier": "Yacoub El Mansour",
+    "zone_type": "tourisme",
+    "capacity": 18,
+    "lat": 34.008162,
+    "lon": -6.847838
+  },
+  {
+    "station_id": "S-RAB-050",
+    "name": "Océan 050",
+    "city": "Rabat",
+    "quartier": "Océan",
+    "zone_type": "residentiel",
+    "capacity": 24,
+    "lat": 34.037262,
+    "lon": -6.870395
+  },
+  {
+    "station_id": "S-RAB-051",
+    "name": "Hay Riad 051",
+    "city": "Rabat",
+    "quartier": "Hay Riad",
+    "zone_type": "universite",
+    "capacity": 32,
+    "lat": 34.010329,
+    "lon": -6.825118
+  },
+  {
+    "station_id": "S-RAB-052",
+    "name": "Médina 052",
+    "city": "Rabat",
+    "quartier": "Médina",
+    "zone_type": "stade",
+    "capacity": 16,
+    "lat": 33.996797,
+    "lon": -6.829189
+  },
+  {
+    "station_id": "S-RAB-053",
+    "name": "Médina 053",
+    "city": "Rabat",
+    "quartier": "Médina",
+    "zone_type": "residentiel",
+    "capacity": 12,
+    "lat": 34.056802,
+    "lon": -6.844727
+  },
+  {
+    "station_id": "S-RAB-054",
+    "name": "Souissi 054",
+    "city": "Rabat",
+    "quartier": "Souissi",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 33.982548,
+    "lon": -6.801529
+  },
+  {
+    "station_id": "S-RAB-055",
+    "name": "Akkari 055",
+    "city": "Rabat",
+    "quartier": "Akkari",
+    "zone_type": "plage",
+    "capacity": 20,
+    "lat": 34.038028,
+    "lon": -6.845485
+  },
+  {
+    "station_id": "S-RAB-056",
+    "name": "Souissi 056",
+    "city": "Rabat",
+    "quartier": "Souissi",
+    "zone_type": "universite",
+    "capacity": 20,
+    "lat": 34.0527,
+    "lon": -6.877001
+  },
+  {
+    "station_id": "S-RAB-057",
+    "name": "Aviation 057",
+    "city": "Rabat",
+    "quartier": "Aviation",
+    "zone_type": "residentiel",
+    "capacity": 24,
+    "lat": 34.002529,
+    "lon": -6.823665
+  },
+  {
+    "station_id": "S-RAB-058",
+    "name": "Agdal 058",
+    "city": "Rabat",
+    "quartier": "Agdal",
+    "zone_type": "stade",
+    "capacity": 28,
+    "lat": 34.011523,
+    "lon": -6.885871
+  },
+  {
+    "station_id": "S-RAB-059",
+    "name": "Agdal 059",
+    "city": "Rabat",
+    "quartier": "Agdal",
+    "zone_type": "hopital",
+    "capacity": 28,
+    "lat": 34.020605,
+    "lon": -6.805226
+  },
+  {
+    "station_id": "S-RAB-060",
+    "name": "Souissi 060",
+    "city": "Rabat",
+    "quartier": "Souissi",
+    "zone_type": "tourisme",
+    "capacity": 16,
+    "lat": 34.030536,
+    "lon": -6.854891
+  },
+  {
+    "station_id": "S-RAB-061",
+    "name": "Océan 061",
+    "city": "Rabat",
+    "quartier": "Océan",
+    "zone_type": "residentiel",
+    "capacity": 28,
+    "lat": 34.043902,
+    "lon": -6.817528
+  },
+  {
+    "station_id": "S-RAB-062",
+    "name": "Hay Riad 062",
+    "city": "Rabat",
+    "quartier": "Hay Riad",
+    "zone_type": "residentiel",
+    "capacity": 28,
+    "lat": 34.034071,
+    "lon": -6.858796
+  },
+  {
+    "station_id": "S-RAB-063",
+    "name": "Médina 063",
+    "city": "Rabat",
+    "quartier": "Médina",
+    "zone_type": "gare",
+    "capacity": 18,
+    "lat": 34.041812,
+    "lon": -6.878488
+  },
+  {
+    "station_id": "S-RAB-064",
+    "name": "Souissi 064",
+    "city": "Rabat",
+    "quartier": "Souissi",
+    "zone_type": "centre_affaires",
+    "capacity": 20,
+    "lat": 33.991708,
+    "lon": -6.874706
+  },
+  {
+    "station_id": "S-RAB-065",
+    "name": "Les Orangers 065",
+    "city": "Rabat",
+    "quartier": "Les Orangers",
+    "zone_type": "hopital",
+    "capacity": 18,
+    "lat": 34.023677,
+    "lon": -6.804386
+  },
+  {
+    "station_id": "S-RAB-066",
+    "name": "Hay Riad 066",
+    "city": "Rabat",
+    "quartier": "Hay Riad",
+    "zone_type": "centre_affaires",
+    "capacity": 32,
+    "lat": 34.060877,
+    "lon": -6.799535
+  },
+  {
+    "station_id": "S-RAB-067",
+    "name": "Souissi 067",
+    "city": "Rabat",
+    "quartier": "Souissi",
+    "zone_type": "residentiel",
+    "capacity": 18,
+    "lat": 34.048281,
+    "lon": -6.84445
+  },
+  {
+    "station_id": "S-RAB-068",
+    "name": "Hassan 068",
+    "city": "Rabat",
+    "quartier": "Hassan",
+    "zone_type": "gare",
+    "capacity": 16,
+    "lat": 34.053313,
+    "lon": -6.82142
+  },
+  {
+    "station_id": "S-RAB-069",
+    "name": "Aviation 069",
+    "city": "Rabat",
+    "quartier": "Aviation",
+    "zone_type": "stade",
+    "capacity": 32,
+    "lat": 34.026058,
+    "lon": -6.878473
+  },
+  {
+    "station_id": "S-RAB-070",
+    "name": "Aviation 070",
+    "city": "Rabat",
+    "quartier": "Aviation",
+    "zone_type": "gare",
+    "capacity": 24,
+    "lat": 33.987023,
+    "lon": -6.853427
+  },
+  {
+    "station_id": "S-RAB-071",
+    "name": "Souissi 071",
+    "city": "Rabat",
+    "quartier": "Souissi",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 34.033369,
+    "lon": -6.853167
+  },
+  {
+    "station_id": "S-RAB-072",
+    "name": "Océan 072",
+    "city": "Rabat",
+    "quartier": "Océan",
+    "zone_type": "centre_affaires",
+    "capacity": 24,
+    "lat": 34.055481,
+    "lon": -6.836073
+  },
+  {
+    "station_id": "S-RAB-073",
+    "name": "Akkari 073",
+    "city": "Rabat",
+    "quartier": "Akkari",
+    "zone_type": "universite",
+    "capacity": 12,
+    "lat": 34.033086,
+    "lon": -6.844816
+  },
+  {
+    "station_id": "S-RAB-074",
+    "name": "Souissi 074",
+    "city": "Rabat",
+    "quartier": "Souissi",
+    "zone_type": "residentiel",
+    "capacity": 12,
+    "lat": 33.98848,
+    "lon": -6.801436
+  },
+  {
+    "station_id": "S-RAB-075",
+    "name": "Souissi 075",
+    "city": "Rabat",
+    "quartier": "Souissi",
+    "zone_type": "stade",
+    "capacity": 12,
+    "lat": 33.984647,
+    "lon": -6.806747
+  },
+  {
+    "station_id": "S-RAB-076",
+    "name": "Hay Riad 076",
+    "city": "Rabat",
+    "quartier": "Hay Riad",
+    "zone_type": "centre_affaires",
+    "capacity": 18,
+    "lat": 34.036244,
+    "lon": -6.819717
+  },
+  {
+    "station_id": "S-RAB-077",
+    "name": "Les Orangers 077",
+    "city": "Rabat",
+    "quartier": "Les Orangers",
+    "zone_type": "centre_affaires",
+    "capacity": 28,
+    "lat": 34.041294,
+    "lon": -6.806913
+  },
+  {
+    "station_id": "S-RAB-078",
+    "name": "Hassan 078",
+    "city": "Rabat",
+    "quartier": "Hassan",
+    "zone_type": "tourisme",
+    "capacity": 24,
+    "lat": 34.01263,
+    "lon": -6.800963
+  },
+  {
+    "station_id": "S-RAB-079",
+    "name": "Agdal 079",
+    "city": "Rabat",
+    "quartier": "Agdal",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 34.015804,
+    "lon": -6.80105
+  },
+  {
+    "station_id": "S-RAB-080",
+    "name": "Yacoub El Mansour 080",
+    "city": "Rabat",
+    "quartier": "Yacoub El Mansour",
+    "zone_type": "universite",
+    "capacity": 28,
+    "lat": 34.00896,
+    "lon": -6.805447
+  },
+  {
+    "station_id": "S-RAB-081",
+    "name": "Yacoub El Mansour 081",
+    "city": "Rabat",
+    "quartier": "Yacoub El Mansour",
+    "zone_type": "gare",
+    "capacity": 18,
+    "lat": 33.992983,
+    "lon": -6.875606
+  },
+  {
+    "station_id": "S-RAB-082",
+    "name": "Médina 082",
+    "city": "Rabat",
+    "quartier": "Médina",
+    "zone_type": "universite",
+    "capacity": 16,
+    "lat": 34.033653,
+    "lon": -6.832857
+  },
+  {
+    "station_id": "S-RAB-083",
+    "name": "Agdal 083",
+    "city": "Rabat",
+    "quartier": "Agdal",
+    "zone_type": "gare",
+    "capacity": 18,
+    "lat": 33.997821,
+    "lon": -6.875267
+  },
+  {
+    "station_id": "S-RAB-084",
+    "name": "Akkari 084",
+    "city": "Rabat",
+    "quartier": "Akkari",
+    "zone_type": "universite",
+    "capacity": 32,
+    "lat": 34.044764,
+    "lon": -6.867956
+  },
+  {
+    "station_id": "S-RAB-085",
+    "name": "Océan 085",
+    "city": "Rabat",
+    "quartier": "Océan",
+    "zone_type": "tourisme",
+    "capacity": 16,
+    "lat": 34.00547,
+    "lon": -6.87332
+  },
+  {
+    "station_id": "S-RAB-086",
+    "name": "Akkari 086",
+    "city": "Rabat",
+    "quartier": "Akkari",
+    "zone_type": "gare",
+    "capacity": 32,
+    "lat": 34.064463,
+    "lon": -6.797723
+  },
+  {
+    "station_id": "S-RAB-087",
+    "name": "Les Orangers 087",
+    "city": "Rabat",
+    "quartier": "Les Orangers",
+    "zone_type": "plage",
+    "capacity": 16,
+    "lat": 33.985793,
+    "lon": -6.80862
+  },
+  {
+    "station_id": "S-RAB-088",
+    "name": "Hay Riad 088",
+    "city": "Rabat",
+    "quartier": "Hay Riad",
+    "zone_type": "gare",
+    "capacity": 32,
+    "lat": 34.046859,
+    "lon": -6.833603
+  },
+  {
+    "station_id": "S-RAB-089",
+    "name": "Agdal 089",
+    "city": "Rabat",
+    "quartier": "Agdal",
+    "zone_type": "plage",
+    "capacity": 12,
+    "lat": 33.987308,
+    "lon": -6.848714
+  },
+  {
+    "station_id": "S-RAB-090",
+    "name": "Hassan 090",
+    "city": "Rabat",
+    "quartier": "Hassan",
+    "zone_type": "tourisme",
+    "capacity": 20,
+    "lat": 34.016245,
+    "lon": -6.854016
+  },
+  {
+    "station_id": "S-MAR-001",
+    "name": "Jemaa el-Fna",
+    "city": "Marrakech",
+    "quartier": "Médina",
+    "zone_type": "tourisme",
+    "capacity": 30,
+    "lat": 31.63793,
+    "lon": -7.98542
+  },
+  {
+    "station_id": "S-MAR-002",
+    "name": "Koutoubia",
+    "city": "Marrakech",
+    "quartier": "Médina",
+    "zone_type": "tourisme",
+    "capacity": 24,
+    "lat": 31.604439,
+    "lon": -7.97074
+  },
+  {
+    "station_id": "S-MAR-003",
+    "name": "Jardin Majorelle",
+    "city": "Marrakech",
+    "quartier": "Majorelle",
+    "zone_type": "tourisme",
+    "capacity": 22,
+    "lat": 31.649952,
+    "lon": -7.944312
+  },
+  {
+    "station_id": "S-MAR-004",
+    "name": "Targa 004",
+    "city": "Marrakech",
+    "quartier": "Targa",
+    "zone_type": "centre_affaires",
+    "capacity": 28,
+    "lat": 31.671262,
+    "lon": -8.020626
+  },
+  {
+    "station_id": "S-MAR-005",
+    "name": "Majorelle 005",
+    "city": "Marrakech",
+    "quartier": "Majorelle",
+    "zone_type": "hopital",
+    "capacity": 20,
+    "lat": 31.646249,
+    "lon": -7.981976
+  },
+  {
+    "station_id": "S-MAR-006",
+    "name": "Majorelle 006",
+    "city": "Marrakech",
+    "quartier": "Majorelle",
+    "zone_type": "universite",
+    "capacity": 12,
+    "lat": 31.61349,
+    "lon": -8.01275
+  },
+  {
+    "station_id": "S-MAR-007",
+    "name": "Hivernage 007",
+    "city": "Marrakech",
+    "quartier": "Hivernage",
+    "zone_type": "plage",
+    "capacity": 28,
+    "lat": 31.637183,
+    "lon": -7.962006
+  },
+  {
+    "station_id": "S-MAR-008",
+    "name": "Daoudiate 008",
+    "city": "Marrakech",
+    "quartier": "Daoudiate",
+    "zone_type": "stade",
+    "capacity": 24,
+    "lat": 31.611041,
+    "lon": -7.9806
+  },
+  {
+    "station_id": "S-MAR-009",
+    "name": "Daoudiate 009",
+    "city": "Marrakech",
+    "quartier": "Daoudiate",
+    "zone_type": "universite",
+    "capacity": 28,
+    "lat": 31.594797,
+    "lon": -7.967176
+  },
+  {
+    "station_id": "S-MAR-010",
+    "name": "Marrakech-Gare",
+    "city": "Marrakech",
+    "quartier": "Guéliz",
+    "zone_type": "gare",
+    "capacity": 34,
+    "lat": 31.663494,
+    "lon": -7.97648
+  },
+  {
+    "station_id": "S-MAR-011",
+    "name": "Palmeraie 011",
+    "city": "Marrakech",
+    "quartier": "Palmeraie",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 31.621743,
+    "lon": -7.951632
+  },
+  {
+    "station_id": "S-MAR-012",
+    "name": "Daoudiate 012",
+    "city": "Marrakech",
+    "quartier": "Daoudiate",
+    "zone_type": "centre_affaires",
+    "capacity": 12,
+    "lat": 31.612629,
+    "lon": -7.997973
+  },
+  {
+    "station_id": "S-MAR-013",
+    "name": "Sidi Youssef 013",
+    "city": "Marrakech",
+    "quartier": "Sidi Youssef",
+    "zone_type": "centre_affaires",
+    "capacity": 16,
+    "lat": 31.646314,
+    "lon": -7.983416
+  },
+  {
+    "station_id": "S-MAR-014",
+    "name": "Guéliz 014",
+    "city": "Marrakech",
+    "quartier": "Guéliz",
+    "zone_type": "tourisme",
+    "capacity": 12,
+    "lat": 31.623369,
+    "lon": -7.959087
+  },
+  {
+    "station_id": "S-MAR-015",
+    "name": "M'hamid 015",
+    "city": "Marrakech",
+    "quartier": "M'hamid",
+    "zone_type": "tourisme",
+    "capacity": 24,
+    "lat": 31.589898,
+    "lon": -7.940004
+  },
+  {
+    "station_id": "S-MAR-016",
+    "name": "Targa 016",
+    "city": "Marrakech",
+    "quartier": "Targa",
+    "zone_type": "centre_affaires",
+    "capacity": 12,
+    "lat": 31.621473,
+    "lon": -7.947475
+  },
+  {
+    "station_id": "S-MAR-017",
+    "name": "Daoudiate 017",
+    "city": "Marrakech",
+    "quartier": "Daoudiate",
+    "zone_type": "hopital",
+    "capacity": 28,
+    "lat": 31.58913,
+    "lon": -8.000213
+  },
+  {
+    "station_id": "S-MAR-018",
+    "name": "Sidi Youssef 018",
+    "city": "Marrakech",
+    "quartier": "Sidi Youssef",
+    "zone_type": "centre_affaires",
+    "capacity": 24,
+    "lat": 31.630167,
+    "lon": -8.012174
+  },
+  {
+    "station_id": "S-MAR-019",
+    "name": "Majorelle 019",
+    "city": "Marrakech",
+    "quartier": "Majorelle",
+    "zone_type": "centre_affaires",
+    "capacity": 12,
+    "lat": 31.61601,
+    "lon": -7.976036
+  },
+  {
+    "station_id": "S-MAR-020",
+    "name": "Guéliz 020",
+    "city": "Marrakech",
+    "quartier": "Guéliz",
+    "zone_type": "tourisme",
+    "capacity": 24,
+    "lat": 31.604854,
+    "lon": -7.98748
+  },
+  {
+    "station_id": "S-MAR-021",
+    "name": "Targa 021",
+    "city": "Marrakech",
+    "quartier": "Targa",
+    "zone_type": "stade",
+    "capacity": 32,
+    "lat": 31.640455,
+    "lon": -7.965352
+  },
+  {
+    "station_id": "S-MAR-022",
+    "name": "Targa 022",
+    "city": "Marrakech",
+    "quartier": "Targa",
+    "zone_type": "gare",
+    "capacity": 28,
+    "lat": 31.659151,
+    "lon": -8.00203
+  },
+  {
+    "station_id": "S-MAR-023",
+    "name": "Hivernage 023",
+    "city": "Marrakech",
+    "quartier": "Hivernage",
+    "zone_type": "plage",
+    "capacity": 32,
+    "lat": 31.612309,
+    "lon": -7.995516
+  },
+  {
+    "station_id": "S-MAR-024",
+    "name": "Médina 024",
+    "city": "Marrakech",
+    "quartier": "Médina",
+    "zone_type": "centre_affaires",
+    "capacity": 16,
+    "lat": 31.635469,
+    "lon": -7.990029
+  },
+  {
+    "station_id": "S-MAR-025",
+    "name": "Hivernage 025",
+    "city": "Marrakech",
+    "quartier": "Hivernage",
+    "zone_type": "residentiel",
+    "capacity": 12,
+    "lat": 31.592758,
+    "lon": -7.978357
+  },
+  {
+    "station_id": "S-MAR-026",
+    "name": "Daoudiate 026",
+    "city": "Marrakech",
+    "quartier": "Daoudiate",
+    "zone_type": "centre_affaires",
+    "capacity": 18,
+    "lat": 31.598667,
+    "lon": -7.998053
+  },
+  {
+    "station_id": "S-MAR-027",
+    "name": "M'hamid 027",
+    "city": "Marrakech",
+    "quartier": "M'hamid",
+    "zone_type": "tourisme",
+    "capacity": 24,
+    "lat": 31.63816,
+    "lon": -7.946599
+  },
+  {
+    "station_id": "S-MAR-028",
+    "name": "Hivernage 028",
+    "city": "Marrakech",
+    "quartier": "Hivernage",
+    "zone_type": "universite",
+    "capacity": 24,
+    "lat": 31.588979,
+    "lon": -8.018758
+  },
+  {
+    "station_id": "S-MAR-029",
+    "name": "Majorelle 029",
+    "city": "Marrakech",
+    "quartier": "Majorelle",
+    "zone_type": "tourisme",
+    "capacity": 20,
+    "lat": 31.639137,
+    "lon": -7.988823
+  },
+  {
+    "station_id": "S-MAR-030",
+    "name": "Palmeraie 030",
+    "city": "Marrakech",
+    "quartier": "Palmeraie",
+    "zone_type": "residentiel",
+    "capacity": 12,
+    "lat": 31.615566,
+    "lon": -8.01612
+  },
+  {
+    "station_id": "S-MAR-031",
+    "name": "Amelkis 031",
+    "city": "Marrakech",
+    "quartier": "Amelkis",
+    "zone_type": "residentiel",
+    "capacity": 28,
+    "lat": 31.612258,
+    "lon": -8.006253
+  },
+  {
+    "station_id": "S-MAR-032",
+    "name": "Amelkis 032",
+    "city": "Marrakech",
+    "quartier": "Amelkis",
+    "zone_type": "gare",
+    "capacity": 16,
+    "lat": 31.611628,
+    "lon": -8.007089
+  },
+  {
+    "station_id": "S-MAR-033",
+    "name": "Hivernage 033",
+    "city": "Marrakech",
+    "quartier": "Hivernage",
+    "zone_type": "tourisme",
+    "capacity": 18,
+    "lat": 31.614031,
+    "lon": -8.025404
+  },
+  {
+    "station_id": "S-MAR-034",
+    "name": "Daoudiate 034",
+    "city": "Marrakech",
+    "quartier": "Daoudiate",
+    "zone_type": "universite",
+    "capacity": 20,
+    "lat": 31.632432,
+    "lon": -8.00539
+  },
+  {
+    "station_id": "S-MAR-035",
+    "name": "Targa 035",
+    "city": "Marrakech",
+    "quartier": "Targa",
+    "zone_type": "tourisme",
+    "capacity": 32,
+    "lat": 31.616375,
+    "lon": -7.990364
+  },
+  {
+    "station_id": "S-MAR-036",
+    "name": "Médina 036",
+    "city": "Marrakech",
+    "quartier": "Médina",
+    "zone_type": "tourisme",
+    "capacity": 20,
+    "lat": 31.667405,
+    "lon": -7.94851
+  },
+  {
+    "station_id": "S-MAR-037",
+    "name": "Amelkis 037",
+    "city": "Marrakech",
+    "quartier": "Amelkis",
+    "zone_type": "residentiel",
+    "capacity": 20,
+    "lat": 31.648355,
+    "lon": -7.988508
+  },
+  {
+    "station_id": "S-MAR-038",
+    "name": "Guéliz 038",
+    "city": "Marrakech",
+    "quartier": "Guéliz",
+    "zone_type": "centre_affaires",
+    "capacity": 18,
+    "lat": 31.599969,
+    "lon": -7.940815
+  },
+  {
+    "station_id": "S-MAR-039",
+    "name": "Majorelle 039",
+    "city": "Marrakech",
+    "quartier": "Majorelle",
+    "zone_type": "hopital",
+    "capacity": 18,
+    "lat": 31.592432,
+    "lon": -7.950096
+  },
+  {
+    "station_id": "S-MAR-040",
+    "name": "Palmeraie 040",
+    "city": "Marrakech",
+    "quartier": "Palmeraie",
+    "zone_type": "residentiel",
+    "capacity": 20,
+    "lat": 31.631657,
+    "lon": -7.990481
+  },
+  {
+    "station_id": "S-MAR-041",
+    "name": "Sidi Youssef 041",
+    "city": "Marrakech",
+    "quartier": "Sidi Youssef",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 31.614476,
+    "lon": -8.010968
+  },
+  {
+    "station_id": "S-MAR-042",
+    "name": "Targa 042",
+    "city": "Marrakech",
+    "quartier": "Targa",
+    "zone_type": "residentiel",
+    "capacity": 24,
+    "lat": 31.630396,
+    "lon": -7.944567
+  },
+  {
+    "station_id": "S-MAR-043",
+    "name": "M'hamid 043",
+    "city": "Marrakech",
+    "quartier": "M'hamid",
+    "zone_type": "centre_affaires",
+    "capacity": 32,
+    "lat": 31.64259,
+    "lon": -8.012808
+  },
+  {
+    "station_id": "S-MAR-044",
+    "name": "Guéliz 044",
+    "city": "Marrakech",
+    "quartier": "Guéliz",
+    "zone_type": "gare",
+    "capacity": 16,
+    "lat": 31.600115,
+    "lon": -8.012342
+  },
+  {
+    "station_id": "S-MAR-045",
+    "name": "Guéliz 045",
+    "city": "Marrakech",
+    "quartier": "Guéliz",
+    "zone_type": "gare",
+    "capacity": 32,
+    "lat": 31.641015,
+    "lon": -7.984344
+  },
+  {
+    "station_id": "S-MAR-046",
+    "name": "Amelkis 046",
+    "city": "Marrakech",
+    "quartier": "Amelkis",
+    "zone_type": "residentiel",
+    "capacity": 20,
+    "lat": 31.645802,
+    "lon": -7.946716
+  },
+  {
+    "station_id": "S-MAR-047",
+    "name": "Amelkis 047",
+    "city": "Marrakech",
+    "quartier": "Amelkis",
+    "zone_type": "centre_affaires",
+    "capacity": 28,
+    "lat": 31.612953,
+    "lon": -7.986521
+  },
+  {
+    "station_id": "S-MAR-048",
+    "name": "Majorelle 048",
+    "city": "Marrakech",
+    "quartier": "Majorelle",
+    "zone_type": "tourisme",
+    "capacity": 18,
+    "lat": 31.65617,
+    "lon": -7.972872
+  },
+  {
+    "station_id": "S-MAR-049",
+    "name": "M'hamid 049",
+    "city": "Marrakech",
+    "quartier": "M'hamid",
+    "zone_type": "residentiel",
+    "capacity": 18,
+    "lat": 31.626057,
+    "lon": -8.022715
+  },
+  {
+    "station_id": "S-MAR-050",
+    "name": "M'hamid 050",
+    "city": "Marrakech",
+    "quartier": "M'hamid",
+    "zone_type": "tourisme",
+    "capacity": 12,
+    "lat": 31.64252,
+    "lon": -7.938137
+  },
+  {
+    "station_id": "S-MAR-051",
+    "name": "Guéliz 051",
+    "city": "Marrakech",
+    "quartier": "Guéliz",
+    "zone_type": "residentiel",
+    "capacity": 24,
+    "lat": 31.619103,
+    "lon": -7.97387
+  },
+  {
+    "station_id": "S-MAR-052",
+    "name": "Médina 052",
+    "city": "Marrakech",
+    "quartier": "Médina",
+    "zone_type": "tourisme",
+    "capacity": 32,
+    "lat": 31.635949,
+    "lon": -8.009158
+  },
+  {
+    "station_id": "S-MAR-053",
+    "name": "Amelkis 053",
+    "city": "Marrakech",
+    "quartier": "Amelkis",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 31.670695,
+    "lon": -7.985553
+  },
+  {
+    "station_id": "S-MAR-054",
+    "name": "M'hamid 054",
+    "city": "Marrakech",
+    "quartier": "M'hamid",
+    "zone_type": "stade",
+    "capacity": 12,
+    "lat": 31.629909,
+    "lon": -8.01057
+  },
+  {
+    "station_id": "S-MAR-055",
+    "name": "Palmeraie 055",
+    "city": "Marrakech",
+    "quartier": "Palmeraie",
+    "zone_type": "residentiel",
+    "capacity": 20,
+    "lat": 31.631666,
+    "lon": -7.971218
+  },
+  {
+    "station_id": "S-MAR-056",
+    "name": "M'hamid 056",
+    "city": "Marrakech",
+    "quartier": "M'hamid",
+    "zone_type": "centre_affaires",
+    "capacity": 18,
+    "lat": 31.619367,
+    "lon": -7.956398
+  },
+  {
+    "station_id": "S-MAR-057",
+    "name": "Amelkis 057",
+    "city": "Marrakech",
+    "quartier": "Amelkis",
+    "zone_type": "gare",
+    "capacity": 28,
+    "lat": 31.642757,
+    "lon": -8.020168
+  },
+  {
+    "station_id": "S-MAR-058",
+    "name": "Guéliz 058",
+    "city": "Marrakech",
+    "quartier": "Guéliz",
+    "zone_type": "centre_affaires",
+    "capacity": 20,
+    "lat": 31.610073,
+    "lon": -7.960964
+  },
+  {
+    "station_id": "S-MAR-059",
+    "name": "Amelkis 059",
+    "city": "Marrakech",
+    "quartier": "Amelkis",
+    "zone_type": "hopital",
+    "capacity": 18,
+    "lat": 31.591835,
+    "lon": -7.966375
+  },
+  {
+    "station_id": "S-MAR-060",
+    "name": "M'hamid 060",
+    "city": "Marrakech",
+    "quartier": "M'hamid",
+    "zone_type": "centre_affaires",
+    "capacity": 28,
+    "lat": 31.647363,
+    "lon": -7.990824
+  },
+  {
+    "station_id": "S-MAR-061",
+    "name": "Amelkis 061",
+    "city": "Marrakech",
+    "quartier": "Amelkis",
+    "zone_type": "residentiel",
+    "capacity": 12,
+    "lat": 31.612362,
+    "lon": -7.992199
+  },
+  {
+    "station_id": "S-MAR-062",
+    "name": "M'hamid 062",
+    "city": "Marrakech",
+    "quartier": "M'hamid",
+    "zone_type": "tourisme",
+    "capacity": 28,
+    "lat": 31.647755,
+    "lon": -7.94086
+  },
+  {
+    "station_id": "S-MAR-063",
+    "name": "Targa 063",
+    "city": "Marrakech",
+    "quartier": "Targa",
+    "zone_type": "universite",
+    "capacity": 28,
+    "lat": 31.622607,
+    "lon": -7.993535
+  },
+  {
+    "station_id": "S-MAR-064",
+    "name": "M'hamid 064",
+    "city": "Marrakech",
+    "quartier": "M'hamid",
+    "zone_type": "centre_affaires",
+    "capacity": 16,
+    "lat": 31.615256,
+    "lon": -7.957146
+  },
+  {
+    "station_id": "S-MAR-065",
+    "name": "Palmeraie 065",
+    "city": "Marrakech",
+    "quartier": "Palmeraie",
+    "zone_type": "universite",
+    "capacity": 16,
+    "lat": 31.598445,
+    "lon": -7.999479
+  },
+  {
+    "station_id": "S-MAR-066",
+    "name": "Guéliz 066",
+    "city": "Marrakech",
+    "quartier": "Guéliz",
+    "zone_type": "centre_affaires",
+    "capacity": 24,
+    "lat": 31.659661,
+    "lon": -7.946569
+  },
+  {
+    "station_id": "S-MAR-067",
+    "name": "Médina 067",
+    "city": "Marrakech",
+    "quartier": "Médina",
+    "zone_type": "tourisme",
+    "capacity": 32,
+    "lat": 31.640123,
+    "lon": -7.972348
+  },
+  {
+    "station_id": "S-MAR-068",
+    "name": "Hivernage 068",
+    "city": "Marrakech",
+    "quartier": "Hivernage",
+    "zone_type": "universite",
+    "capacity": 32,
+    "lat": 31.646856,
+    "lon": -7.969873
+  },
+  {
+    "station_id": "S-MAR-069",
+    "name": "Hivernage 069",
+    "city": "Marrakech",
+    "quartier": "Hivernage",
+    "zone_type": "residentiel",
+    "capacity": 12,
+    "lat": 31.621477,
+    "lon": -7.965227
+  },
+  {
+    "station_id": "S-MAR-070",
+    "name": "Palmeraie 070",
+    "city": "Marrakech",
+    "quartier": "Palmeraie",
+    "zone_type": "stade",
+    "capacity": 24,
+    "lat": 31.610144,
+    "lon": -7.958732
+  },
+  {
+    "station_id": "S-MAR-071",
+    "name": "Majorelle 071",
+    "city": "Marrakech",
+    "quartier": "Majorelle",
+    "zone_type": "centre_affaires",
+    "capacity": 16,
+    "lat": 31.612352,
+    "lon": -7.953324
+  },
+  {
+    "station_id": "S-MAR-072",
+    "name": "Majorelle 072",
+    "city": "Marrakech",
+    "quartier": "Majorelle",
+    "zone_type": "stade",
+    "capacity": 16,
+    "lat": 31.617606,
+    "lon": -7.940858
+  },
+  {
+    "station_id": "S-MAR-073",
+    "name": "Majorelle 073",
+    "city": "Marrakech",
+    "quartier": "Majorelle",
+    "zone_type": "tourisme",
+    "capacity": 18,
+    "lat": 31.654531,
+    "lon": -7.980838
+  },
+  {
+    "station_id": "S-MAR-074",
+    "name": "Daoudiate 074",
+    "city": "Marrakech",
+    "quartier": "Daoudiate",
+    "zone_type": "stade",
+    "capacity": 32,
+    "lat": 31.602473,
+    "lon": -7.97168
+  },
+  {
+    "station_id": "S-MAR-075",
+    "name": "Sidi Youssef 075",
+    "city": "Marrakech",
+    "quartier": "Sidi Youssef",
+    "zone_type": "gare",
+    "capacity": 20,
+    "lat": 31.663171,
+    "lon": -7.976191
+  },
+  {
+    "station_id": "S-MAR-076",
+    "name": "Guéliz 076",
+    "city": "Marrakech",
+    "quartier": "Guéliz",
+    "zone_type": "residentiel",
+    "capacity": 24,
+    "lat": 31.661105,
+    "lon": -8.000444
+  },
+  {
+    "station_id": "S-MAR-077",
+    "name": "Hivernage 077",
+    "city": "Marrakech",
+    "quartier": "Hivernage",
+    "zone_type": "plage",
+    "capacity": 24,
+    "lat": 31.597761,
+    "lon": -7.986727
+  },
+  {
+    "station_id": "S-MAR-078",
+    "name": "Palmeraie 078",
+    "city": "Marrakech",
+    "quartier": "Palmeraie",
+    "zone_type": "tourisme",
+    "capacity": 18,
+    "lat": 31.668242,
+    "lon": -7.988759
+  },
+  {
+    "station_id": "S-MAR-079",
+    "name": "Daoudiate 079",
+    "city": "Marrakech",
+    "quartier": "Daoudiate",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 31.619255,
+    "lon": -8.018756
+  },
+  {
+    "station_id": "S-MAR-080",
+    "name": "Palmeraie 080",
+    "city": "Marrakech",
+    "quartier": "Palmeraie",
+    "zone_type": "gare",
+    "capacity": 12,
+    "lat": 31.660026,
+    "lon": -7.967604
+  },
+  {
+    "station_id": "S-MAR-081",
+    "name": "Hivernage 081",
+    "city": "Marrakech",
+    "quartier": "Hivernage",
+    "zone_type": "universite",
+    "capacity": 18,
+    "lat": 31.667066,
+    "lon": -7.983579
+  },
+  {
+    "station_id": "S-MAR-082",
+    "name": "Hivernage 082",
+    "city": "Marrakech",
+    "quartier": "Hivernage",
+    "zone_type": "residentiel",
+    "capacity": 20,
+    "lat": 31.624874,
+    "lon": -8.025627
+  },
+  {
+    "station_id": "S-MAR-083",
+    "name": "Guéliz 083",
+    "city": "Marrakech",
+    "quartier": "Guéliz",
+    "zone_type": "gare",
+    "capacity": 16,
+    "lat": 31.659647,
+    "lon": -7.976708
+  },
+  {
+    "station_id": "S-MAR-084",
+    "name": "Amelkis 084",
+    "city": "Marrakech",
+    "quartier": "Amelkis",
+    "zone_type": "residentiel",
+    "capacity": 12,
+    "lat": 31.654356,
+    "lon": -8.004712
+  },
+  {
+    "station_id": "S-MAR-085",
+    "name": "Guéliz 085",
+    "city": "Marrakech",
+    "quartier": "Guéliz",
+    "zone_type": "gare",
+    "capacity": 20,
+    "lat": 31.642006,
+    "lon": -7.970047
+  },
+  {
+    "station_id": "S-MAR-086",
+    "name": "Guéliz 086",
+    "city": "Marrakech",
+    "quartier": "Guéliz",
+    "zone_type": "gare",
+    "capacity": 20,
+    "lat": 31.638207,
+    "lon": -8.024621
+  },
+  {
+    "station_id": "S-MAR-087",
+    "name": "Targa 087",
+    "city": "Marrakech",
+    "quartier": "Targa",
+    "zone_type": "residentiel",
+    "capacity": 28,
+    "lat": 31.597422,
+    "lon": -7.987468
+  },
+  {
+    "station_id": "S-MAR-088",
+    "name": "Amelkis 088",
+    "city": "Marrakech",
+    "quartier": "Amelkis",
+    "zone_type": "centre_affaires",
+    "capacity": 24,
+    "lat": 31.621991,
+    "lon": -7.966307
+  },
+  {
+    "station_id": "S-MAR-089",
+    "name": "Guéliz 089",
+    "city": "Marrakech",
+    "quartier": "Guéliz",
+    "zone_type": "centre_affaires",
+    "capacity": 18,
+    "lat": 31.590591,
+    "lon": -7.978755
+  },
+  {
+    "station_id": "S-MAR-090",
+    "name": "Targa 090",
+    "city": "Marrakech",
+    "quartier": "Targa",
+    "zone_type": "tourisme",
+    "capacity": 24,
+    "lat": 31.634374,
+    "lon": -7.990959
+  },
+  {
+    "station_id": "S-TAN-001",
+    "name": "Tanger-Ville",
+    "city": "Tanger",
+    "quartier": "Centre-ville",
+    "zone_type": "gare",
+    "capacity": 30,
+    "lat": 35.756812,
+    "lon": -5.82179
+  },
+  {
+    "station_id": "S-TAN-002",
+    "name": "Boubana 002",
+    "city": "Tanger",
+    "quartier": "Boubana",
+    "zone_type": "plage",
+    "capacity": 12,
+    "lat": 35.746638,
+    "lon": -5.87292
+  },
+  {
+    "station_id": "S-TAN-003",
+    "name": "Iberia 003",
+    "city": "Tanger",
+    "quartier": "Iberia",
+    "zone_type": "residentiel",
+    "capacity": 28,
+    "lat": 35.72383,
+    "lon": -5.826629
+  },
+  {
+    "station_id": "S-TAN-004",
+    "name": "Boubana 004",
+    "city": "Tanger",
+    "quartier": "Boubana",
+    "zone_type": "universite",
+    "capacity": 18,
+    "lat": 35.763641,
+    "lon": -5.805784
+  },
+  {
+    "station_id": "S-TAN-005",
+    "name": "Médina 005",
+    "city": "Tanger",
+    "quartier": "Médina",
+    "zone_type": "hopital",
+    "capacity": 28,
+    "lat": 35.756316,
+    "lon": -5.816415
+  },
+  {
+    "station_id": "S-TAN-006",
+    "name": "Médina 006",
+    "city": "Tanger",
+    "quartier": "Médina",
+    "zone_type": "tourisme",
+    "capacity": 12,
+    "lat": 35.778944,
+    "lon": -5.794076
+  },
+  {
+    "station_id": "S-TAN-007",
+    "name": "Malabata 007",
+    "city": "Tanger",
+    "quartier": "Malabata",
+    "zone_type": "plage",
+    "capacity": 12,
+    "lat": 35.7857,
+    "lon": -5.799279
+  },
+  {
+    "station_id": "S-TAN-008",
+    "name": "Boubana 008",
+    "city": "Tanger",
+    "quartier": "Boubana",
+    "zone_type": "hopital",
+    "capacity": 24,
+    "lat": 35.75034,
+    "lon": -5.805613
+  },
+  {
+    "station_id": "S-TAN-009",
+    "name": "Cap Spartel 009",
+    "city": "Tanger",
+    "quartier": "Cap Spartel",
+    "zone_type": "plage",
+    "capacity": 32,
+    "lat": 35.772721,
+    "lon": -5.85325
+  },
+  {
+    "station_id": "S-TAN-010",
+    "name": "Malabata 010",
+    "city": "Tanger",
+    "quartier": "Malabata",
+    "zone_type": "tourisme",
+    "capacity": 18,
+    "lat": 35.739089,
+    "lon": -5.807059
+  },
+  {
+    "station_id": "S-TAN-011",
+    "name": "Mesnana 011",
+    "city": "Tanger",
+    "quartier": "Mesnana",
+    "zone_type": "hopital",
+    "capacity": 28,
+    "lat": 35.754076,
+    "lon": -5.792917
+  },
+  {
+    "station_id": "S-TAN-012",
+    "name": "Boubana 012",
+    "city": "Tanger",
+    "quartier": "Boubana",
+    "zone_type": "stade",
+    "capacity": 20,
+    "lat": 35.776786,
+    "lon": -5.845939
+  },
+  {
+    "station_id": "S-TAN-013",
+    "name": "Dradeb 013",
+    "city": "Tanger",
+    "quartier": "Dradeb",
+    "zone_type": "plage",
+    "capacity": 12,
+    "lat": 35.779937,
+    "lon": -5.871897
+  },
+  {
+    "station_id": "S-TAN-014",
+    "name": "Marshan 014",
+    "city": "Tanger",
+    "quartier": "Marshan",
+    "zone_type": "stade",
+    "capacity": 16,
+    "lat": 35.763593,
+    "lon": -5.850091
+  },
+  {
+    "station_id": "S-TAN-015",
+    "name": "Centre-ville 015",
+    "city": "Tanger",
+    "quartier": "Centre-ville",
+    "zone_type": "plage",
+    "capacity": 18,
+    "lat": 35.742085,
+    "lon": -5.824764
+  },
+  {
+    "station_id": "S-TAN-016",
+    "name": "Mesnana 016",
+    "city": "Tanger",
+    "quartier": "Mesnana",
+    "zone_type": "universite",
+    "capacity": 20,
+    "lat": 35.746139,
+    "lon": -5.875188
+  },
+  {
+    "station_id": "S-TAN-017",
+    "name": "Boubana 017",
+    "city": "Tanger",
+    "quartier": "Boubana",
+    "zone_type": "residentiel",
+    "capacity": 20,
+    "lat": 35.73921,
+    "lon": -5.790798
+  },
+  {
+    "station_id": "S-TAN-018",
+    "name": "Malabata 018",
+    "city": "Tanger",
+    "quartier": "Malabata",
+    "zone_type": "universite",
+    "capacity": 28,
+    "lat": 35.751059,
+    "lon": -5.832822
+  },
+  {
+    "station_id": "S-TAN-019",
+    "name": "Médina 019",
+    "city": "Tanger",
+    "quartier": "Médina",
+    "zone_type": "stade",
+    "capacity": 16,
+    "lat": 35.79088,
+    "lon": -5.817972
+  },
+  {
+    "station_id": "S-TAN-020",
+    "name": "Cap Spartel 020",
+    "city": "Tanger",
+    "quartier": "Cap Spartel",
+    "zone_type": "gare",
+    "capacity": 12,
+    "lat": 35.73574,
+    "lon": -5.820935
+  },
+  {
+    "station_id": "S-TAN-021",
+    "name": "Boubana 021",
+    "city": "Tanger",
+    "quartier": "Boubana",
+    "zone_type": "centre_affaires",
+    "capacity": 24,
+    "lat": 35.717415,
+    "lon": -5.865191
+  },
+  {
+    "station_id": "S-TAN-022",
+    "name": "Cap Spartel 022",
+    "city": "Tanger",
+    "quartier": "Cap Spartel",
+    "zone_type": "stade",
+    "capacity": 18,
+    "lat": 35.754455,
+    "lon": -5.87208
+  },
+  {
+    "station_id": "S-TAN-023",
+    "name": "Médina 023",
+    "city": "Tanger",
+    "quartier": "Médina",
+    "zone_type": "tourisme",
+    "capacity": 20,
+    "lat": 35.742795,
+    "lon": -5.853918
+  },
+  {
+    "station_id": "S-TAN-024",
+    "name": "Centre-ville 024",
+    "city": "Tanger",
+    "quartier": "Centre-ville",
+    "zone_type": "gare",
+    "capacity": 16,
+    "lat": 35.759414,
+    "lon": -5.844171
+  },
+  {
+    "station_id": "S-TAN-025",
+    "name": "Dradeb 025",
+    "city": "Tanger",
+    "quartier": "Dradeb",
+    "zone_type": "universite",
+    "capacity": 32,
+    "lat": 35.737926,
+    "lon": -5.838835
+  },
+  {
+    "station_id": "S-TAN-026",
+    "name": "Marshan 026",
+    "city": "Tanger",
+    "quartier": "Marshan",
+    "zone_type": "plage",
+    "capacity": 20,
+    "lat": 35.732516,
+    "lon": -5.866784
+  },
+  {
+    "station_id": "S-TAN-027",
+    "name": "Centre-ville 027",
+    "city": "Tanger",
+    "quartier": "Centre-ville",
+    "zone_type": "centre_affaires",
+    "capacity": 28,
+    "lat": 35.75456,
+    "lon": -5.871099
+  },
+  {
+    "station_id": "S-TAN-028",
+    "name": "Boubana 028",
+    "city": "Tanger",
+    "quartier": "Boubana",
+    "zone_type": "residentiel",
+    "capacity": 28,
+    "lat": 35.720345,
+    "lon": -5.830205
+  },
+  {
+    "station_id": "S-TAN-029",
+    "name": "Californie 029",
+    "city": "Tanger",
+    "quartier": "Californie",
+    "zone_type": "tourisme",
+    "capacity": 28,
+    "lat": 35.778361,
+    "lon": -5.81598
+  },
+  {
+    "station_id": "S-TAN-030",
+    "name": "Médina 030",
+    "city": "Tanger",
+    "quartier": "Médina",
+    "zone_type": "tourisme",
+    "capacity": 24,
+    "lat": 35.734682,
+    "lon": -5.790338
+  },
+  {
+    "station_id": "S-TAN-031",
+    "name": "Médina 031",
+    "city": "Tanger",
+    "quartier": "Médina",
+    "zone_type": "centre_affaires",
+    "capacity": 20,
+    "lat": 35.716866,
+    "lon": -5.829138
+  },
+  {
+    "station_id": "S-TAN-032",
+    "name": "Boubana 032",
+    "city": "Tanger",
+    "quartier": "Boubana",
+    "zone_type": "residentiel",
+    "capacity": 24,
+    "lat": 35.726179,
+    "lon": -5.799418
+  },
+  {
+    "station_id": "S-TAN-033",
+    "name": "Centre-ville 033",
+    "city": "Tanger",
+    "quartier": "Centre-ville",
+    "zone_type": "plage",
+    "capacity": 28,
+    "lat": 35.779198,
+    "lon": -5.831687
+  },
+  {
+    "station_id": "S-TAN-034",
+    "name": "Mesnana 034",
+    "city": "Tanger",
+    "quartier": "Mesnana",
+    "zone_type": "tourisme",
+    "capacity": 12,
+    "lat": 35.725779,
+    "lon": -5.850468
+  },
+  {
+    "station_id": "S-TAN-035",
+    "name": "Centre-ville 035",
+    "city": "Tanger",
+    "quartier": "Centre-ville",
+    "zone_type": "centre_affaires",
+    "capacity": 28,
+    "lat": 35.761062,
+    "lon": -5.86745
+  },
+  {
+    "station_id": "S-TAN-036",
+    "name": "Dradeb 036",
+    "city": "Tanger",
+    "quartier": "Dradeb",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 35.7836,
+    "lon": -5.867387
+  },
+  {
+    "station_id": "S-TAN-037",
+    "name": "Dradeb 037",
+    "city": "Tanger",
+    "quartier": "Dradeb",
+    "zone_type": "hopital",
+    "capacity": 12,
+    "lat": 35.789325,
+    "lon": -5.832371
+  },
+  {
+    "station_id": "S-TAN-038",
+    "name": "Californie 038",
+    "city": "Tanger",
+    "quartier": "Californie",
+    "zone_type": "universite",
+    "capacity": 18,
+    "lat": 35.798626,
+    "lon": -5.858708
+  },
+  {
+    "station_id": "S-TAN-039",
+    "name": "Dradeb 039",
+    "city": "Tanger",
+    "quartier": "Dradeb",
+    "zone_type": "hopital",
+    "capacity": 32,
+    "lat": 35.721597,
+    "lon": -5.861333
+  },
+  {
+    "station_id": "S-TAN-040",
+    "name": "Dradeb 040",
+    "city": "Tanger",
+    "quartier": "Dradeb",
+    "zone_type": "plage",
+    "capacity": 28,
+    "lat": 35.741754,
+    "lon": -5.830987
+  },
+  {
+    "station_id": "S-TAN-041",
+    "name": "Dradeb 041",
+    "city": "Tanger",
+    "quartier": "Dradeb",
+    "zone_type": "residentiel",
+    "capacity": 24,
+    "lat": 35.799245,
+    "lon": -5.865123
+  },
+  {
+    "station_id": "S-TAN-042",
+    "name": "Marshan 042",
+    "city": "Tanger",
+    "quartier": "Marshan",
+    "zone_type": "residentiel",
+    "capacity": 24,
+    "lat": 35.744886,
+    "lon": -5.795846
+  },
+  {
+    "station_id": "S-TAN-043",
+    "name": "Malabata 043",
+    "city": "Tanger",
+    "quartier": "Malabata",
+    "zone_type": "tourisme",
+    "capacity": 12,
+    "lat": 35.72181,
+    "lon": -5.793631
+  },
+  {
+    "station_id": "S-TAN-044",
+    "name": "Marshan 044",
+    "city": "Tanger",
+    "quartier": "Marshan",
+    "zone_type": "plage",
+    "capacity": 16,
+    "lat": 35.783526,
+    "lon": -5.841507
+  },
+  {
+    "station_id": "S-TAN-045",
+    "name": "Malabata 045",
+    "city": "Tanger",
+    "quartier": "Malabata",
+    "zone_type": "centre_affaires",
+    "capacity": 28,
+    "lat": 35.763602,
+    "lon": -5.821228
+  },
+  {
+    "station_id": "S-TAN-046",
+    "name": "Californie 046",
+    "city": "Tanger",
+    "quartier": "Californie",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 35.787161,
+    "lon": -5.842452
+  },
+  {
+    "station_id": "S-TAN-047",
+    "name": "Cap Spartel 047",
+    "city": "Tanger",
+    "quartier": "Cap Spartel",
+    "zone_type": "universite",
+    "capacity": 12,
+    "lat": 35.728727,
+    "lon": -5.841594
+  },
+  {
+    "station_id": "S-TAN-048",
+    "name": "Cap Spartel 048",
+    "city": "Tanger",
+    "quartier": "Cap Spartel",
+    "zone_type": "plage",
+    "capacity": 24,
+    "lat": 35.72743,
+    "lon": -5.801466
+  },
+  {
+    "station_id": "S-TAN-049",
+    "name": "Boubana 049",
+    "city": "Tanger",
+    "quartier": "Boubana",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 35.745583,
+    "lon": -5.843116
+  },
+  {
+    "station_id": "S-TAN-050",
+    "name": "Boubana 050",
+    "city": "Tanger",
+    "quartier": "Boubana",
+    "zone_type": "residentiel",
+    "capacity": 12,
+    "lat": 35.74322,
+    "lon": -5.837017
+  },
+  {
+    "station_id": "S-TAN-051",
+    "name": "Californie 051",
+    "city": "Tanger",
+    "quartier": "Californie",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 35.723213,
+    "lon": -5.852881
+  },
+  {
+    "station_id": "S-TAN-052",
+    "name": "Mesnana 052",
+    "city": "Tanger",
+    "quartier": "Mesnana",
+    "zone_type": "hopital",
+    "capacity": 20,
+    "lat": 35.736844,
+    "lon": -5.801122
+  },
+  {
+    "station_id": "S-TAN-053",
+    "name": "Médina 053",
+    "city": "Tanger",
+    "quartier": "Médina",
+    "zone_type": "tourisme",
+    "capacity": 24,
+    "lat": 35.779402,
+    "lon": -5.861915
+  },
+  {
+    "station_id": "S-TAN-054",
+    "name": "Médina 054",
+    "city": "Tanger",
+    "quartier": "Médina",
+    "zone_type": "tourisme",
+    "capacity": 24,
+    "lat": 35.756513,
+    "lon": -5.799883
+  },
+  {
+    "station_id": "S-TAN-055",
+    "name": "Cap Spartel 055",
+    "city": "Tanger",
+    "quartier": "Cap Spartel",
+    "zone_type": "gare",
+    "capacity": 20,
+    "lat": 35.75999,
+    "lon": -5.791998
+  },
+  {
+    "station_id": "S-TAN-056",
+    "name": "Iberia 056",
+    "city": "Tanger",
+    "quartier": "Iberia",
+    "zone_type": "residentiel",
+    "capacity": 12,
+    "lat": 35.719049,
+    "lon": -5.83446
+  },
+  {
+    "station_id": "S-TAN-057",
+    "name": "Cap Spartel 057",
+    "city": "Tanger",
+    "quartier": "Cap Spartel",
+    "zone_type": "plage",
+    "capacity": 12,
+    "lat": 35.790746,
+    "lon": -5.840217
+  },
+  {
+    "station_id": "S-TAN-058",
+    "name": "Californie 058",
+    "city": "Tanger",
+    "quartier": "Californie",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 35.750793,
+    "lon": -5.874928
+  },
+  {
+    "station_id": "S-TAN-059",
+    "name": "Malabata 059",
+    "city": "Tanger",
+    "quartier": "Malabata",
+    "zone_type": "residentiel",
+    "capacity": 16,
+    "lat": 35.747127,
+    "lon": -5.853026
+  },
+  {
+    "station_id": "S-TAN-060",
+    "name": "Mesnana 060",
+    "city": "Tanger",
+    "quartier": "Mesnana",
+    "zone_type": "residentiel",
+    "capacity": 32,
+    "lat": 35.763987,
+    "lon": -5.804722
+  }
+]

@@ -1,0 +1,304 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[french]{babel}
+\usepackage[margin=1.7cm]{geometry}
+\usepackage{graphicx,verbatim,xcolor,booktabs,fancyhdr,enumitem,float,caption,tikz}
+\usepackage[hidelinks]{hyperref}
+\frenchsetup{AutoSpacePunctuation=false}
+\usetikzlibrary{arrows.meta,positioning}
+
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{Écosystème Big Data 2}\fancyhead[R]{Pedali.ma}\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}\setlength{\parskip}{0.35em}\setlength{\parindent}{0pt}
+\setlist{nosep,leftmargin=1.3em}
+\captionsetup{font=small,skip=4pt}
+\setlength{\textfloatsep}{8pt}\setlength{\intextsep}{7pt}
+\input{mesures.tex}
+\newcommand{\code}[1]{\texttt{\small #1}}
+
+\title{\vspace{-1.2cm}\textbf{Plateforme Big Data Pedali.ma}\\[0.2em]
+\large Suivi des trajets en temps réel et analyse du réseau de stations}
+\author{Aatoure Youness\\ 5\textsuperscript{e} année IIR, EMSI \quad \textit{Pr. Mohammed SALIHOUN}}
+\date{Année universitaire 2026--2027}
+
+\begin{document}
+\maketitle\thispagestyle{fancy}
+
+\begin{abstract}\noindent
+La plateforme calcule le volume, la durée, le chiffre d'affaires, les taux de panne et les déséquilibres de flotte
+de quatre villes, sans solliciter PostgreSQL. Son pipeline est vérifié par un audit qui justifie chaque message Kafka :
+sur \mApLus{} messages lus, malgré un arrêt brutal du driver, il ne trouve aucune perte inexpliquée.
+Tous les chiffres de ce rapport sont générés depuis les fichiers de mesures du dépôt.
+\end{abstract}
+
+\begin{figure}[H]\centering
+\begin{tikzpicture}[font=\footnotesize,>=Stealth,node distance=5mm and 7mm,
+  b/.style={draw,rounded corners=2pt,align=center,minimum height=8mm,inner sep=3pt}]
+\node[b](p){producer.py};\node[b,right=of p](k){Kafka \code{trips}\\3 partitions};
+\node[b,right=of k](q){Qualification\\jointure stations};\node[b,right=of q](s){Silver\\Parquet};
+\node[b,right=of s](g){Gold (Delta)\\3 fenêtrages};\node[b,right=of g](d){Tableau\\de bord};
+\node[b,below=of k](br){Bronze\\JSON bruts};\node[b,below=of q](qu){Quarantaine};
+\node[b,below=of s](h){Historique batch};\node[b,below=of g](gr){GraphFrames\\GraphX};
+\draw[->](p)--(k);\draw[->](k)--(q);\draw[->](q)--(s);\draw[->](s)--(g);\draw[->](g)--(d);
+\draw[->](k)--(br);\draw[->](q)--(qu);\draw[->](h)--(gr);\draw[->](gr)-|(d);
+\end{tikzpicture}
+\caption{Architecture. Le dédoublonnage est fait une seule fois, à l'entrée de Silver.}
+\end{figure}
+
+\section{Partie 1 : cluster et positionnement}
+Docker Compose déploie Kafka en mode KRaft, un Master Spark 3.5.3, deux Workers de 2 cœurs, MinIO et Jupyter.
+La session se connecte à \code{spark://spark-master:7077} ; \code{sc.defaultParallelism} vaut \mCoeurs.
+
+\begin{itemize}
+\item \textbf{Driver} : processus Python et sa JVM, lancés dans \code{spark-master} en mode client. Il construit le DAG et planifie les tâches.
+\item \textbf{Executors} : une JVM par Worker. Elles exécutent les tâches et gardent partitions et état du streaming.
+\item \textbf{Cluster Manager} : le Master standalone. Il attribue cœurs et mémoire, mais ne voit pas les données.
+\item \textbf{SparkContext} : la connexion du Driver au cluster, qui crée les RDD et demande les Executors.
+\end{itemize}
+
+\textbf{Deux limites de MapReduce corrigées par Spark.}
+(1)~MapReduce écrit sur disque entre chaque job. Le PageRank de la partie 6 relit le même graphe à chaque itération : Spark le garde en mémoire.
+(2)~MapReduce ne traite que des lots. Ici, les mêmes règles de qualité servent au flux Kafka et à l'audit batch, dans un seul moteur.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.72\textwidth]{../preuves/captures/spark_master_ui.png}
+\caption{Spark Master : deux Workers actifs.}
+\end{figure}
+
+\section{Partie 2 : SparkCore et RDD}
+L'historique compte 50\,000 événements, dont \mRddEvents{} \code{ENDED}. Le générateur injecte environ 2\,\% de doublons :
+\mRddDup{} trajets sont comptés deux fois, ce qui gonfle le chiffre d'affaires brut de \mCaEcart{} MAD (\mCaEcartPct\,\%).
+Les deux valeurs sont donc données.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{lrrrrrr}\toprule
+ & \multicolumn{2}{c}{Chiffre d'affaires (MAD)} & Trajets & \multicolumn{3}{c}{Durée moyenne (s)}\\
+Ville & brut & dédoublonné & distincts & BIKE & EBIKE & SCOOTER\\\midrule
+\mTableCa
+\bottomrule\end{tabular}
+\caption{Indicateurs par ville. La durée utilise un seul \code{reduceByKey} sur (somme, nombre).}
+\end{table}
+
+\textbf{Top 5 des départs} : \mTopDeparts. La station qui se vide et la boucle touristique ressortent déjà.
+
+\textbf{Lineage.} \code{textFile}, \code{map}, \code{filter}, \code{reduceByKey} et \code{mapValues} sont des transformations : rien n'est lu
+avant une action (\code{collect}, \code{count}, \code{takeOrdered}). \code{toDebugString} décrit le lineage sans lancer de job.
+
+\textbf{Shuffle.} Le job 0 a deux stages (figure~\ref{fig:dag2}). \code{reduceByKey} doit réunir les valeurs d'une même ville, réparties sur les partitions :
+c'est une dépendance large, qui coupe le DAG. L'agrégation locale avant l'échange réduit 15 Mio lus à quelques centaines d'octets transférés.
+
+\textbf{Tolérance aux pannes.} Un RDD connaît ses parents et sa fonction. Si un Executor tombe, Spark recalcule les seules partitions perdues,
+en reprenant les fichiers de shuffle encore disponibles ; il n'a pas besoin de répliquer les données intermédiaires.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.66\textwidth]{../preuves/captures/spark_partie2_dag.png}
+\caption{DAG du chiffre d'affaires par ville : deux stages séparés par le shuffle.}\label{fig:dag2}
+\end{figure}
+
+\section{Partie 3 : Spark SQL et DataFrames}
+Les fichiers sont lus avec un \code{StructType} explicite. L'API DataFrame et \code{spark.sql} donnent exactement le même chiffre d'affaires que les RDD ;
+le job s'arrête si elles divergent. La jointure avec le référentiel ajoute quartier et type de zone. Le résultat dédoublonné
+(\mRddTrips{} trajets) est écrit dans \code{silver/trips\_history/}, partitionné par \code{city}.
+
+\textbf{Plans de la jointure.} Le \emph{plan logique} filtre après avoir projeté toutes les colonnes.
+Le \emph{plan optimisé} descend le filtre \code{status = ENDED} jusqu'à la lecture, ajoute \code{isnotnull} et retire du référentiel les colonnes inutiles.
+Le \emph{plan physique} choisit un \code{BroadcastHashJoin} : 400 stations tiennent très en dessous du seuil de 10 Mio, donc elles sont diffusées
+et les trajets ne subissent aucun shuffle. Un \code{SortMergeJoin} trierait et échangerait les deux côtés.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\textwidth]{../preuves/captures/preuve_explain.png}
+\caption{Fin de \code{explain(True)} : plan optimisé et plan physique (lignes tronquées, texte complet dans \code{partie3\_explain.txt}).}
+\end{figure}
+
+\begin{table}[H]\centering\small
+\begin{tabular}{lr@{\qquad\qquad}lr}\toprule
+CA par ville (15 Mio de JSON) & médiane (s) & \code{trip\_band} & médiane (s)\\\midrule
+RDD & \mTRdd & UDF Python, 14\,750 lignes & \mTUdf\\
+DataFrame & \mTDf & \code{when/otherwise}, 14\,750 lignes & \mTNative\\
+Spark SQL & \mTSql & UDF Python, 5 millions de lignes & \mTUdfBig\\
+DataFrame sur Parquet & \mTParquet & \code{when/otherwise}, 5 millions de lignes & \mTNativeBig\\
+\bottomrule\end{tabular}
+\caption{Temps d'exécution : médiane de 5 tours alternés, après un tour de chauffe.}
+\end{table}
+
+\begin{minipage}[c]{0.63\textwidth}\setlength{\parskip}{0.5em}
+\textbf{DAG de la jointure (figure~\ref{fig:dag3}).} L'écriture de Silver se fait en trois jobs : la diffusion des stations, le dédoublonnage, puis la jointure et l'écriture.
+Le seul \code{Exchange} vient du dédoublonnage ; la jointure elle-même n'en ajoute aucun.
+
+\textbf{UDF.} Sur l'historique, la lecture du JSON masque la différence. Sur 5 millions de lignes, l'UDF est \mUdfRatio{} fois plus lente :
+chaque valeur est sérialisée vers un processus Python puis relue, et Catalyst ne peut ni l'analyser ni la compiler.
+\code{when/otherwise} reste du code JVM généré par Tungsten. Les effectifs sont identiques : \mBandCourt{} courts, \mBandMoyen{} moyens, \mBandLong{} longs.
+
+\textbf{RDD, DataFrame, Dataset.} Le RDD manipule des objets opaques : pas de schéma, pas d'optimiseur. Le DataFrame a un schéma vérifié à l'exécution
+et profite de Catalyst et de Tungsten. Le Dataset ajoute le typage à la compilation, mais n'existe qu'en Scala et Java, et ses lambdas échappent en partie à Catalyst.
+Sur un fichier de 15 Mio, les écarts restent faibles ; ils grandissent avec le volume.
+\end{minipage}\hfill
+\begin{minipage}[c]{0.33\textwidth}\centering
+\includegraphics[width=\textwidth,trim=60 1590 960 1790,clip]{../preuves/captures/spark_partie3_dag_join.png}
+\captionof{figure}{Jointure par diffusion dans Spark UI.}\label{fig:dag3}
+\end{minipage}
+
+\section{Partie 4 : Structured Streaming}
+\textbf{Modèle.} Le topic est vu comme une table infinie : une \emph{source} ajoute des lignes, une \emph{transformation} s'écrit comme en batch,
+un \emph{sink} reçoit le résultat de chaque déclenchement. Cinq requêtes tournent en parallèle : console brute, Bronze JSON avec checkpoint dédié,
+comptage par ville et statut, fenêtres avec watermark, et événements très en retard.
+
+\begin{itemize}
+\item \textbf{Modes de sortie.} \code{append} émet les lignes définitives (flux brut), \code{update} les lignes modifiées (fenêtres), \code{complete} tout l'agrégat (comptage).
+\item \textbf{Déclenchement.} \code{processingTime} regroupe les messages en micro-batches, avec exactly-once et agrégations.
+\code{continuous} vise la milliseconde, mais en at-least-once et sans agrégation : il ne convient pas à ces indicateurs.
+\end{itemize}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.86\textwidth]{../preuves/captures/preuve_microbatches.png}
+\caption{Sink console : trois micro-batches successifs, avec le retard de chaque événement.}
+\end{figure}
+
+\textbf{Un événement en retard de 15 minutes.} Le watermark vaut le plus grand \code{event\_time} vu, moins 10 minutes. Son effet dépend de l'opérateur :
+\begin{itemize}
+\item \textbf{Dédoublonnage} : l'événement est écarté dès que son \code{event\_time} passe sous le watermark. Exemple de nos journaux :
+\code{\mLateTrip} a eu lieu à \mLateEvent, arrive à \mLateKafka{} (\mLateMin{} min de retard) alors que le watermark est à \mLateWm.
+Il reste dans Bronze, qui garde tout le topic, mais n'entre pas dans Silver.
+\item \textbf{Fenêtre} : l'événement n'est écarté que si sa fenêtre \emph{entière} est fermée. Dans la partie 4, un événement de 16:53:11 reçu à 17:05:45
+est encore compté : sa fenêtre finit à 17:00 et le watermark n'est qu'à 16:55.
+\end{itemize}
+
+\section{Partie 5 : pipeline de production}
+\textbf{Qualification.} Chaque message est joint au référentiel puis contrôlé : JSON illisible, statut, véhicule ou station inconnus, mesures manquantes, date future.
+Les rejets vont en quarantaine avec leur motif. Une date future est rejetée \emph{avant} le watermark, sinon une seule borne mal réglée ferait écarter tous les événements suivants.
+
+\textbf{Silver.} Watermark et \code{dropDuplicates(["trip\_id","status"])}, puis \code{trip\_band} et écriture Parquet par ville et date.
+
+\textbf{Gold.} Trois tables Delta lisent Silver en streaming : fenêtre \emph{tumbling} de 10 min (trajets, chiffre d'affaires, durée),
+\emph{sliding} de 10 min toutes les 5 min (taux de panne et d'annulation) et \emph{session} par usager avec 5 min d'inactivité.
+
+\textbf{Exactly-once.} Trois conditions sont réunies : Kafka est \emph{rejouable} ; le \emph{checkpoint} enregistre les offsets avant le traitement et le commit après ;
+les sinks sont \emph{idempotents} (journal de fichiers Parquet) ou \emph{transactionnels} (Delta retient le dernier numéro de batch). Un batch rejoué ne s'écrit donc pas deux fois.
+Le sink console n'a ni journal ni transaction : il réaffiche les lignes d'un batch rejoué.
+
+\textbf{Preuve de reprise.} Compter les doublons ne prouve pas l'absence de perte. L'audit relit donc Kafka jusqu'au dernier offset validé et classe chaque message.
+Un absent n'est un « retard » que s'il est sous le watermark de son batch, relu dans le checkpoint. Protocole : \code{kill -9} du driver, deux minutes de production sans Spark, redémarrage.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{lrrrrrrr}\toprule
+ & batch & lus & Silver & doublons & retards & quarantaine & inexpliqués\\\midrule
+Après \code{kill -9} & \mAvBatch & \mAvLus & \mAvSilver & \mAvDoublon & \mAvRetard & \mAvQuarantaine & \textbf{\mAvPerte}\\
+Après reprise & \mApBatch & \mApLus & \mApSilver & \mApDoublon & \mApRetard & \mApQuarantaine & \textbf{\mApPerte}\\
+\bottomrule\end{tabular}
+\caption{Devenir de chaque message Kafka. Les \mApFenetres{} fenêtres Gold retrouvent exactement les trajets de Silver.}
+\end{table}
+
+\textbf{Offsets.} Spark ne valide pas ses offsets dans Kafka : \code{kafka-consumer-groups.sh} n'afficherait rien. Le pipeline recopie donc
+ceux du checkpoint dans le groupe \code{pedali-silver-monitor}, ce qui rend le retard visible (figure~\ref{fig:cg}). La reprise ne dépend que du checkpoint, dont voici le contenu :
+{\small\verbatiminput{../preuves/logs/checkpoint_offsets.txt}}
+Le batch qui suit le crash repart des offsets du dernier batch écrit avant lui, ceux que \code{kafka-consumer-groups.sh} affiche pendant la pause.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.8\textwidth]{../preuves/captures/preuve_consumer_group.png}
+\caption{Le retard (LAG) grandit pendant la pause, puis se résorbe après la reprise.}\label{fig:cg}
+\end{figure}
+\begin{figure}[H]\centering
+\includegraphics[width=0.98\textwidth]{../preuves/captures/preuve_describe_history.png}
+\caption{\code{DESCRIBE HISTORY} de \code{gold/kpi\_city\_10min}.}
+\end{figure}
+
+\textbf{Performances} (4 cœurs, un seul poste) : micro-batch Silver médian de \mBatchMed{} s, débit maximal de \mDebitMax{} messages/s,
+rattrapage du retard compris.
+Sur les cinq derniers batches, la latence entre Kafka et Silver est de \mLatP{} s en médiane et \mLatPP{} s au 95\textsuperscript{e} centile.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{lrr@{\qquad}lrr}\toprule
+Dossier & objets & Mio & Dossier & objets & Mio\\\midrule
+\mTableLake
+\bottomrule\end{tabular}
+\caption{Contenu du lake, d'après \code{mc ls -{}-recursive local/lake/} (liste complète : \code{mc\_ls\_recursive.txt}).}
+\end{table}
+
+\section{Partie 6 : GraphFrames et GraphX}
+\textbf{Modèle.} Sommet \code{station}(\code{id, name, city, quartier, zone\_type, capacity, lat, lon}) ; arête orientée
+\code{TRIP}(\code{src, dst, period, trip\_count, avg\_duration\_s, avg\_distance\_km}).
+Le graphe a \mGSommets{} sommets, \mGAretes{} arêtes, aucune arête orpheline et \mGComposantes{} composantes connexes, une par ville.
+Les \mGBoucles{} trajets revenus à leur station de départ sont traités à part.
+
+\textbf{Motifs.} \code{find()} trouve \mGAllerRetour{} paires aller-retour et \mGTriangles{} boucles de trois stations avec au moins 3 trajets par arête.
+La première est la boucle touristique \code{S-MAR-001} $\rightarrow$ \code{002} $\rightarrow$ \code{003} (\mGLoop{} trajets). \mGCorridors{} corridors atteignent 10 trajets.
+
+\begin{minipage}[t]{0.46\textwidth}\centering\small
+\begin{tabular}[t]{lrrrr}\toprule
+\code{S-CAS-008} & arr. & dép. & solde & ratio\\\midrule
+\mTableDrain
+\bottomrule\end{tabular}
+\captionof{table}{La station injectée se vide à toute heure.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.5\textwidth}\centering\small
+\begin{tabular}[t]{lrr}\toprule
+Flux pendulaires & matin & soir\\\midrule
+résidentiel $\rightarrow$ affaires & \mPMatinAller & \mPSoirAller\\
+affaires $\rightarrow$ résidentiel & \mPMatinRetour & \mPSoirRetour\\
+\bottomrule\end{tabular}
+\captionof{table}{Le sens dominant s'inverse entre matin et soir.}
+\end{minipage}
+
+\begin{table}[H]\centering\small
+\begin{tabular}{lcrrr}\toprule
+Station & degré GF / GX & PageRank GF & PageRank GX & pondéré GX (rang)\\\midrule
+\mTableCmp
+\bottomrule\end{tabular}
+\caption{GraphFrames (GF) et GraphX (GX) sur le même graphe, avec le même critère d'arrêt de 0,001.}
+\end{table}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.56\textwidth,trim=0 660 800 445,clip]{../preuves/captures/preuve_graphframes.png}
+\caption{Sortie GraphFrames : PageRank, paires aller-retour et boucles de trois stations.}
+\end{figure}
+\begin{figure}[H]\centering
+\includegraphics[width=\textwidth,trim=0 922 0 0,clip]{../preuves/captures/preuve_graphx.png}
+\caption{Sortie GraphX : degrés, PageRank et PageRank pondéré par les trajets.}
+\end{figure}
+
+\textbf{Comparaison.} Les degrés coïncident (\mCmpDegres{} écart). L'écart moyen de PageRank vaut \mCmpMoy{} et la corrélation des rangs \mCmpRang.
+Les deux scores sont identiques, car GraphFrames délègue ce calcul à GraphX.
+Il prend \mTGfPr{} s avec GraphFrames et \mTGxPr{} s avec GraphX. C'est une seule mesure par API : l'écart peut venir de la conversion des DataFrames comme de la charge du poste.
+GraphFrames apporte la recherche de motifs et l'intégration à Spark SQL. GraphX demande des \code{VertexId} numériques et plus de code, mais permet d'écrire ses propres algorithmes.
+
+\textbf{Centralité et limites.} Une station a un PageRank élevé si elle reçoit des trajets de stations elles-mêmes fréquentées : c'est une mesure d'attractivité et de correspondance.
+Le PageRank standard ignore toutefois le nombre de trajets. Le PageRank pondéré, écrit avec \code{aggregateMessages}, corrige ce point en \mTGxWpr{} s :
+\mMover{} passe du rang \mMoverDe{} au rang \mMoverA. Aucun des deux ne dit si une station manque de véhicules, d'où le croisement avec le solde net.
+\code{ShortestPaths} vers les gares compte des sauts, pas des kilomètres.
+
+\textbf{Rééquilibrage.} Seuils : $|\mathrm{solde}|/\mathrm{capacité}\ge 0{,}35$ sur les 7 jours ; urgence majorée de 25\,\% si le PageRank dépasse 1,4 fois la moyenne de la ville ;
+corridor signalé à partir de 10 trajets. Le camion charge à la station qui sature et livre celle qui se vide, au plus proche, 12 véhicules au maximum.
+Un véhicule excédentaire n'est promis qu'une fois. \mGMissions{} missions sont proposées.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{llllrrr}\toprule
+Ville & période & charger à & livrer à & véhicules & km & urgence\\\midrule
+\mTableMissions
+\bottomrule\end{tabular}
+\caption{Extrait des missions les plus urgentes.}
+\end{table}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.74\textwidth]{../preuves/captures/reseau_marrakech.png}
+\caption{Réseau de Marrakech. La boucle touristique domine les flux.}
+\end{figure}
+
+\textbf{Versions.} Spark 3.5.3, Scala 2.12.18, GraphFrames 0.8.4-spark3.5-s\_2.12 : la version doit suivre celle de Spark et de Scala.
+Le JAR est copié dans l'image (équivalent de \code{-{}-packages}). GraphX est compilé par \code{scripts/compile\_graphx.sh}, puis lancé par \code{submit.sh -{}-graphx}.
+
+\section{Tableau de bord et conclusion}
+Le tableau de bord affiche les indicateurs par ville, les taux de panne, le réseau, les missions et la qualité du pipeline.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.7\textwidth]{../preuves/captures/dashboard_quality.png}
+\caption{Vue « Qualité et flux » : devenir des messages, contrôles et durée des micro-batches.}
+\end{figure}
+
+Les données restent simulées, sur un seul broker et un seul nœud de stockage : la reprise est prouvée pour le driver, pas pour la perte d'un disque.
+Les soldes cumulent 7 jours sans intervention ; en exploitation, ils devraient partir du stock réel de chaque borne.
+La suite logique serait un cluster Kafka répliqué et un rééquilibrage calculé sur le flux.
+
+\end{document}

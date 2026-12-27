@@ -1,0 +1,25 @@
+=== Pedali · audit de complétude (apres_reprise) ===
+dernier batch validé : 45  offsets {'2': 92904, '1': 92367, '0': 93116}
+messages Kafka lus   : 278387
+  silver         272055
+  doublon          5374
+  retard            356
+  quarantaine       602
+  inexplique          0
+quarantaine          : {'json_invalide': 202, 'statut_inconnu': 202, 'station_inconnue': 198}
+Gold tumbling        : {'windows': 96, 'mismatches': 0, 'trips': 76638}
+latence (5 derniers batches) : p50=7.6s p95=32.3s p99=35.3s
+
+Exemples d'événements écartés par le watermark
+  T-6b2ff284-00096351 ENDED     event=2026-12-26 19:56:14 kafka=20:11:17 retard=15.1 min  watermark=2026-12-26 20:00:41 batch=28
+  T-6b2ff284-00062945 ENDED     event=2026-12-26 18:00:44 kafka=18:15:44 retard=15.0 min  watermark=2026-12-26 18:04:52 batch=16
+  T-6b2ff284-00067922 RESERVED  event=2026-12-26 17:48:34 kafka=18:03:33 retard=15.0 min  watermark=2026-12-26 17:51:58 batch=8
+  T-6b2ff284-00063293 ENDED     event=2026-12-26 18:04:44 kafka=18:19:44 retard=15.0 min  watermark=2026-12-26 18:06:47 batch=20
+  T-6b2ff284-00073224 RESERVED  event=2026-12-26 18:01:37 kafka=18:16:36 retard=15.0 min  watermark=2026-12-26 18:05:54 batch=18
+
+  [OK] tous_les_messages_classes
+  [OK] aucune_perte_inexpliquee
+  [OK] silver_retrouve_dans_kafka
+  [OK] aucun_doublon_silver
+  [OK] quarantaine_complete
+  [OK] gold_egal_silver

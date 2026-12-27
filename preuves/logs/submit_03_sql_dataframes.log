@@ -1,0 +1,141 @@
+26/12/26 20:53:11 INFO SparkContext: Running Spark version 3.5.3
+26/12/26 20:53:11 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/12/26 20:53:11 INFO SparkContext: Java version 17.0.12
+26/12/26 20:53:11 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/26 20:53:11 INFO ResourceUtils: ==============================================================
+26/12/26 20:53:11 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/26 20:53:11 INFO ResourceUtils: ==============================================================
+26/12/26 20:53:11 INFO SparkContext: Submitted application: pedali-partie3-sql
+26/12/26 20:53:11 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/26 20:53:11 INFO ResourceProfile: Limiting resource is cpu
+26/12/26 20:53:11 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/26 20:53:11 INFO SecurityManager: Changing view acls to: root
+26/12/26 20:53:11 INFO SecurityManager: Changing modify acls to: root
+26/12/26 20:53:11 INFO SecurityManager: Changing view acls groups to: 
+26/12/26 20:53:11 INFO SecurityManager: Changing modify acls groups to: 
+26/12/26 20:53:11 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/12/26 20:53:12 INFO Utils: Successfully started service 'sparkDriver' on port 42025.
+26/12/26 20:53:12 INFO SparkEnv: Registering MapOutputTracker
+26/12/26 20:53:12 INFO SparkEnv: Registering BlockManagerMaster
+26/12/26 20:53:12 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/26 20:53:12 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/26 20:53:12 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/26 20:53:12 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-695e481a-431b-487c-b23f-5f3af3fe8949
+26/12/26 20:53:12 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/26 20:53:12 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/26 20:53:12 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/26 20:53:12 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/26 20:53:12 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/26 20:53:12 INFO TransportClientFactory: Successfully created connection to spark-master/192.168.16.4:7077 after 37 ms (0 ms spent in bootstraps)
+26/12/26 20:53:12 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261226205312-0029
+26/12/26 20:53:12 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261226205312-0029/0 on worker-20261226165915-spark-worker-2-36047 (spark-worker-2:36047) with 2 core(s)
+26/12/26 20:53:12 INFO StandaloneSchedulerBackend: Granted executor ID app-20261226205312-0029/0 on hostPort spark-worker-2:36047 with 2 core(s), 1024.0 MiB RAM
+26/12/26 20:53:12 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261226205312-0029/1 on worker-20261226165916-spark-worker-1-38339 (spark-worker-1:38339) with 2 core(s)
+26/12/26 20:53:12 INFO StandaloneSchedulerBackend: Granted executor ID app-20261226205312-0029/1 on hostPort spark-worker-1:38339 with 2 core(s), 1024.0 MiB RAM
+26/12/26 20:53:12 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 33291.
+26/12/26 20:53:12 INFO NettyBlockTransferService: Server created on spark-master 0.0.0.0:33291
+26/12/26 20:53:13 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/26 20:53:13 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, spark-master, 33291, None)
+26/12/26 20:53:13 INFO BlockManagerMasterEndpoint: Registering block manager spark-master:33291 with 434.4 MiB RAM, BlockManagerId(driver, spark-master, 33291, None)
+26/12/26 20:53:13 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, spark-master, 33291, None)
+26/12/26 20:53:13 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, spark-master, 33291, None)
+26/12/26 20:53:13 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261226205312-0029/0 is now RUNNING
+26/12/26 20:53:13 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261226205312-0029/1 is now RUNNING
+26/12/26 20:53:13 INFO SingleEventLogFileWriter: Logging events to file:/opt/spark/events/app-20261226205312-0029.inprogress
+26/12/26 20:53:14 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+26/12/26 20:53:19 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+=== explain(True) jointure trajets x stations ===
+== Parsed Logical Plan ==
+'Join UsingJoin(LeftOuter, [start_station])
+:- Filter (status#7 = ENDED)
+:  +- Project [trip_id#0, user_id#1, vehicle_id#2, vehicle_type#3, start_station#4, end_station#5, city#6, status#7, duration_s#8, distance_km#9, battery_pct#10, price_mad#11, event_time#12, to_timestamp(event_time#12, None, TimestampType, Some(UTC), false) AS event_ts#26]
+:     +- Relation [trip_id#0,user_id#1,vehicle_id#2,vehicle_type#3,start_station#4,end_station#5,city#6,status#7,duration_s#8,distance_km#9,battery_pct#10,price_mad#11,event_time#12] json
++- Project [station_id#42 AS start_station#58, name#43 AS start_name#59, quartier#45 AS start_quartier#60, zone_type#46 AS start_zone#61, capacity#47 AS start_capacity#62]
+   +- Relation [station_id#42,name#43,city#44,quartier#45,zone_type#46,capacity#47,lat#48,lon#49] json
+
+== Analyzed Logical Plan ==
+start_station: string, trip_id: string, user_id: string, vehicle_id: string, vehicle_type: string, end_station: string, city: string, status: string, duration_s: int, distance_km: double, battery_pct: int, price_mad: double, event_time: string, event_ts: timestamp, start_name: string, start_quartier: string, start_zone: string, start_capacity: int
+Project [start_station#4, trip_id#0, user_id#1, vehicle_id#2, vehicle_type#3, end_station#5, city#6, status#7, duration_s#8, distance_km#9, battery_pct#10, price_mad#11, event_time#12, event_ts#26, start_name#59, start_quartier#60, start_zone#61, start_capacity#62]
++- Join LeftOuter, (start_station#4 = start_station#58)
+   :- Filter (status#7 = ENDED)
+   :  +- Project [trip_id#0, user_id#1, vehicle_id#2, vehicle_type#3, start_station#4, end_station#5, city#6, status#7, duration_s#8, distance_km#9, battery_pct#10, price_mad#11, event_time#12, to_timestamp(event_time#12, None, TimestampType, Some(UTC), false) AS event_ts#26]
+   :     +- Relation [trip_id#0,user_id#1,vehicle_id#2,vehicle_type#3,start_station#4,end_station#5,city#6,status#7,duration_s#8,distance_km#9,battery_pct#10,price_mad#11,event_time#12] json
+   +- Project [station_id#42 AS start_station#58, name#43 AS start_name#59, quartier#45 AS start_quartier#60, zone_type#46 AS start_zone#61, capacity#47 AS start_capacity#62]
+      +- Relation [station_id#42,name#43,city#44,quartier#45,zone_type#46,capacity#47,lat#48,lon#49] json
+
+== Optimized Logical Plan ==
+Project [start_station#4, trip_id#0, user_id#1, vehicle_id#2, vehicle_type#3, end_station#5, city#6, status#7, duration_s#8, distance_km#9, battery_pct#10, price_mad#11, event_time#12, event_ts#26, start_name#59, start_quartier#60, start_zone#61, start_capacity#62]
++- Join LeftOuter, (start_station#4 = start_station#58)
+   :- Project [trip_id#0, user_id#1, vehicle_id#2, vehicle_type#3, start_station#4, end_station#5, city#6, status#7, duration_s#8, distance_km#9, battery_pct#10, price_mad#11, event_time#12, cast(event_time#12 as timestamp) AS event_ts#26]
+   :  +- Filter (isnotnull(status#7) AND (status#7 = ENDED))
+   :     +- Relation [trip_id#0,user_id#1,vehicle_id#2,vehicle_type#3,start_station#4,end_station#5,city#6,status#7,duration_s#8,distance_km#9,battery_pct#10,price_mad#11,event_time#12] json
+   +- Project [station_id#42 AS start_station#58, name#43 AS start_name#59, quartier#45 AS start_quartier#60, zone_type#46 AS start_zone#61, capacity#47 AS start_capacity#62]
+      +- Filter isnotnull(station_id#42)
+         +- Relation [station_id#42,name#43,city#44,quartier#45,zone_type#46,capacity#47,lat#48,lon#49] json
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- Project [start_station#4, trip_id#0, user_id#1, vehicle_id#2, vehicle_type#3, end_station#5, city#6, status#7, duration_s#8, distance_km#9, battery_pct#10, price_mad#11, event_time#12, event_ts#26, start_name#59, start_quartier#60, start_zone#61, start_capacity#62]
+   +- BroadcastHashJoin [start_station#4], [start_station#58], LeftOuter, BuildRight, false
+      :- Project [trip_id#0, user_id#1, vehicle_id#2, vehicle_type#3, start_station#4, end_station#5, city#6, status#7, duration_s#8, distance_km#9, battery_pct#10, price_mad#11, event_time#12, cast(event_time#12 as timestamp) AS event_ts#26]
+      :  +- Filter (isnotnull(status#7) AND (status#7 = ENDED))
+      :     +- FileScan json [trip_id#0,user_id#1,vehicle_id#2,vehicle_type#3,start_station#4,end_station#5,city#6,status#7,duration_s#8,distance_km#9,battery_pct#10,price_mad#11,event_time#12] Batched: false, DataFilters: [isnotnull(status#7), (status#7 = ENDED)], Format: JSON, Location: InMemoryFileIndex(1 paths)[s3a://lake/bronze/history/trips_history.jsonl], PartitionFilters: [], PushedFilters: [IsNotNull(status), EqualTo(status,ENDED)], ReadSchema: struct<trip_id:string,user_id:string,vehicle_id:string,vehicle_type:string,start_station:string,e...
+      +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=27]
+         +- Project [station_id#42 AS start_station#58, name#43 AS start_name#59, quartier#45 AS start_quartier#60, zone_type#46 AS start_zone#61, capacity#47 AS start_capacity#62]
+            +- Filter isnotnull(station_id#42)
+               +- FileScan json [station_id#42,name#43,quartier#45,zone_type#46,capacity#47] Batched: false, DataFilters: [isnotnull(station_id#42)], Format: JSON, Location: InMemoryFileIndex(1 paths)[s3a://lake/bronze/stations/stations.json], PartitionFilters: [], PushedFilters: [IsNotNull(station_id)], ReadSchema: struct<station_id:string,name:string,quartier:string,zone_type:string,capacity:int>
+
+=== Pedali · Partie 3 · Spark SQL / DataFrames ===
+CA par ville : brut (DataFrame = SQL), puis Silver dédoublonné
+  Casablanca     141,558.02 MAD   6020 |   139,197.82 MAD   5917 trajets
+  Marrakech       81,244.55 MAD   3594 |    79,674.25 MAD   3522 trajets
+  Rabat           72,878.98 MAD   3082 |    71,562.07 MAD   3025 trajets
+  Tanger          48,331.75 MAD   2054 |    47,244.55 MAD   2012 trajets
+
+Trajets et CA par ville x type de zone (Silver)
+  Casablanca   centre_affaires    1294    30,010.06
+  Casablanca   gare                211     4,833.03
+  Casablanca   hopital             386     8,960.06
+  Casablanca   plage               916    22,391.22
+  Casablanca   residentiel        2016    47,402.30
+  Casablanca   stade               285     6,592.66
+  Casablanca   tourisme            295     7,037.35
+  Casablanca   universite          514    11,971.14
+  Marrakech    centre_affaires     863    20,645.77
+  Marrakech    gare                214     4,826.36
+  Marrakech    hopital              71     1,836.98
+  Marrakech    plage                54     1,143.01
+  Marrakech    residentiel         868    20,678.83
+  Marrakech    stade               101     2,317.64
+  Marrakech    tourisme           1190    24,469.37
+  Marrakech    universite          161     3,756.29
+  Rabat        centre_affaires     842    19,650.24
+  Rabat        gare                249     6,023.66
+  Rabat        hopital             169     4,006.33
+  Rabat        plage               139     3,096.74
+  Rabat        residentiel        1033    25,189.36
+  Rabat        stade               195     4,412.22
+  Rabat        tourisme            181     4,043.89
+  Rabat        universite          217     5,139.63
+  Tanger       centre_affaires     422     9,813.58
+  Tanger       gare                 83     1,852.08
+  Tanger       hopital             130     3,022.52
+  Tanger       plage               260     6,029.44
+  Tanger       residentiel         679    16,088.50
+  Tanger       stade                89     2,075.87
+  Tanger       tourisme            210     5,046.65
+  Tanger       universite          139     3,315.91
+
+trip_band : [('court', 1344), ('long', 9008), ('moyen', 4398)]
+
+Temps d'exécution : médiane de 5 tours alternés, après chauffe
+  ca_rdd           1.264 s   [0.819 ; 1.502]
+  ca_dataframe     1.136 s   [0.818 ; 1.772]
+  ca_sql           1.458 s   [0.815 ; 1.991]
+  ca_parquet       0.754 s   [0.567 ; 1.029]
+  band_udf         0.907 s   [0.77 ; 1.579]
+  band_native      0.867 s   [0.535 ; 1.063]
+  udf_5M          10.771 s   [8.166 ; 14.48]
+  native_5M        0.339 s   [0.299 ; 0.486]
+
+Silver history : 14476 lignes, partitions city=['Casablanca', 'Marrakech', 'Rabat', 'Tanger']

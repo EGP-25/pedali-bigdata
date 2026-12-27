@@ -1,0 +1,4 @@
+Partie 4 démarrée : micro-batches de 10 s et 15 s.
+- bronze : s3a://lake/bronze/trips_raw
+- watermark : 10 minutes sur event_time
+événements écartés par le watermark dans p4_watermark : 0

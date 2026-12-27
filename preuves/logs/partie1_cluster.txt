@@ -1,0 +1,14 @@
+=== Pedali · Partie 1 · Cluster Spark ===
+version              : 3.5.3
+master               : spark://spark-master:7077
+appName              : pedali-partie1-cluster
+applicationId        : app-20261226211325-0035
+executors            : 2
+defaultParallelism   : 4
+Spark UI             : http://spark-master:4040
+
+Rôles dans ce déploiement :
+- Driver        : processus qui construit le DAG et pilote l'application (spark-submit).
+- Executors     : JVM sur les Workers, exécutent les tâches et stockent les partitions.
+- Cluster Mgr   : Spark Standalone Master (spark://spark-master:7077).
+- SparkContext  : point d'entrée bas niveau, crée les RDD et négocie les ressources.

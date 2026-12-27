@@ -1,0 +1,121 @@
+{
+  "ended_events": 14750,
+  "ended_trips": 14476,
+  "timings_s": {
+    "revenue": 9.559,
+    "duration": 9.806,
+    "top5": 1.367,
+    "count": 1.448,
+    "dedup_revenue": 1.845
+  },
+  "revenue_by_city": [
+    {
+      "city": "Casablanca",
+      "raw_mad": 141558.02,
+      "clean_mad": 139197.82,
+      "trips": 5917
+    },
+    {
+      "city": "Marrakech",
+      "raw_mad": 81244.55,
+      "clean_mad": 79674.25,
+      "trips": 3522
+    },
+    {
+      "city": "Rabat",
+      "raw_mad": 72878.98,
+      "clean_mad": 71562.07,
+      "trips": 3025
+    },
+    {
+      "city": "Tanger",
+      "raw_mad": 48331.75,
+      "clean_mad": 47244.55,
+      "trips": 2012
+    }
+  ],
+  "avg_duration": [
+    {
+      "city": "Casablanca",
+      "vehicle_type": "BIKE",
+      "avg_duration_s": 2235.6
+    },
+    {
+      "city": "Casablanca",
+      "vehicle_type": "EBIKE",
+      "avg_duration_s": 2233.7
+    },
+    {
+      "city": "Casablanca",
+      "vehicle_type": "SCOOTER",
+      "avg_duration_s": 2235.5
+    },
+    {
+      "city": "Marrakech",
+      "vehicle_type": "BIKE",
+      "avg_duration_s": 2188.8
+    },
+    {
+      "city": "Marrakech",
+      "vehicle_type": "EBIKE",
+      "avg_duration_s": 2250.7
+    },
+    {
+      "city": "Marrakech",
+      "vehicle_type": "SCOOTER",
+      "avg_duration_s": 2264.0
+    },
+    {
+      "city": "Rabat",
+      "vehicle_type": "BIKE",
+      "avg_duration_s": 2162.2
+    },
+    {
+      "city": "Rabat",
+      "vehicle_type": "EBIKE",
+      "avg_duration_s": 2234.0
+    },
+    {
+      "city": "Rabat",
+      "vehicle_type": "SCOOTER",
+      "avg_duration_s": 2315.2
+    },
+    {
+      "city": "Tanger",
+      "vehicle_type": "BIKE",
+      "avg_duration_s": 2241.1
+    },
+    {
+      "city": "Tanger",
+      "vehicle_type": "EBIKE",
+      "avg_duration_s": 2198.2
+    },
+    {
+      "city": "Tanger",
+      "vehicle_type": "SCOOTER",
+      "avg_duration_s": 2306.2
+    }
+  ],
+  "top_start_stations": [
+    {
+      "station_id": "S-CAS-008",
+      "trips": 618
+    },
+    {
+      "station_id": "S-MAR-001",
+      "trips": 202
+    },
+    {
+      "station_id": "S-MAR-002",
+      "trips": 195
+    },
+    {
+      "station_id": "S-MAR-003",
+      "trips": 191
+    },
+    {
+      "station_id": "S-TAN-035",
+      "trips": 98
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "label": "apres_reprise",
+  "last_batch": 45,
+  "offsets": {
+    "2": 92904,
+    "1": 92367,
+    "0": 93116
+  },
+  "consumed": 278387,
+  "fate": {
+    "doublon": 5374,
+    "quarantaine": 602,
+    "silver": 272055,
+    "retard": 356
+  },
+  "silver_rows": 272055,
+  "quarantine_reasons": {
+    "json_invalide": 202,
+    "statut_inconnu": 202,
+    "station_inconnue": 198
+  },
+  "gold": {
+    "windows": 96,
+    "mismatches": 0,
+    "trips": 76638
+  },
+  "latency_s": {
+    "p50": 7.6,
+    "p95": 32.3,
+    "p99": 35.3
+  },
+  "late_examples": [
+    {
+      "trip_id": "T-6b2ff284-00096351",
+      "status": "ENDED",
+      "event_ts": "2026-12-26 19:56:14",
+      "kafka_ts": "2026-12-26 20:11:17",
+      "batch_id": 28,
+      "watermark": "2026-12-26 20:00:41",
+      "retard_min": 15.1,
+      "kafka_partition": 1,
+      "kafka_offset": 87894
+    },
+    {
+      "trip_id": "T-6b2ff284-00062945",
+      "status": "ENDED",
+      "event_ts": "2026-12-26 18:00:44",
+      "kafka_ts": "2026-12-26 18:15:44.040000",
+      "batch_id": 16,
+      "watermark": "2026-12-26 18:04:52",
+      "retard_min": 15.0,
+      "kafka_partition": 0,
+      "kafka_offset": 42771
+    },
+    {
+      "trip_id": "T-6b2ff284-00067922",
+      "status": "RESERVED",
+      "event_ts": "2026-12-26 17:48:34",
+      "kafka_ts": "2026-12-26 18:03:33.003000",
+      "batch_id": 8,
+      "watermark": "2026-12-26 17:51:58",
+      "retard_min": 15.0,
+      "kafka_partition": 2,
+      "kafka_offset": 37593
+    },
+    {
+      "trip_id": "T-6b2ff284-00063293",
+      "status": "ENDED",
+      "event_ts": "2026-12-26 18:04:44",
+      "kafka_ts": "2026-12-26 18:19:44.001000",
+      "batch_id": 20,
+      "watermark": "2026-12-26 18:06:47",
+      "retard_min": 15.0,
+      "kafka_partition": 0,
+      "kafka_offset": 44364
+    },
+    {
+      "trip_id": "T-6b2ff284-00073224",
+      "status": "RESERVED",
+      "event_ts": "2026-12-26 18:01:37",
+      "kafka_ts": "2026-12-26 18:16:36.002000",
+      "batch_id": 18,
+      "watermark": "2026-12-26 18:05:54",
+      "retard_min": 15.0,
+      "kafka_partition": 2,
+      "kafka_offset": 42907
+    }
+  ],
+  "checks": {
+    "tous_les_messages_classes": true,
+    "aucune_perte_inexpliquee": true,
+    "silver_retrouve_dans_kafka": true,
+    "aucun_doublon_silver": true,
+    "quarantaine_complete": true,
+    "gold_egal_silver": true
+  }
+}

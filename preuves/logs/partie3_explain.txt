@@ -1,0 +1,39 @@
+== Parsed Logical Plan ==
+'Join UsingJoin(LeftOuter, [start_station])
+:- Filter (status#7 = ENDED)
+:  +- Project [trip_id#0, user_id#1, vehicle_id#2, vehicle_type#3, start_station#4, end_station#5, city#6, status#7, duration_s#8, distance_km#9, battery_pct#10, price_mad#11, event_time#12, to_timestamp(event_time#12, None, TimestampType, Some(UTC), false) AS event_ts#26]
+:     +- Relation [trip_id#0,user_id#1,vehicle_id#2,vehicle_type#3,start_station#4,end_station#5,city#6,status#7,duration_s#8,distance_km#9,battery_pct#10,price_mad#11,event_time#12] json
++- Project [station_id#42 AS start_station#58, name#43 AS start_name#59, quartier#45 AS start_quartier#60, zone_type#46 AS start_zone#61, capacity#47 AS start_capacity#62]
+   +- Relation [station_id#42,name#43,city#44,quartier#45,zone_type#46,capacity#47,lat#48,lon#49] json
+
+== Analyzed Logical Plan ==
+start_station: string, trip_id: string, user_id: string, vehicle_id: string, vehicle_type: string, end_station: string, city: string, status: string, duration_s: int, distance_km: double, battery_pct: int, price_mad: double, event_time: string, event_ts: timestamp, start_name: string, start_quartier: string, start_zone: string, start_capacity: int
+Project [start_station#4, trip_id#0, user_id#1, vehicle_id#2, vehicle_type#3, end_station#5, city#6, status#7, duration_s#8, distance_km#9, battery_pct#10, price_mad#11, event_time#12, event_ts#26, start_name#59, start_quartier#60, start_zone#61, start_capacity#62]
++- Join LeftOuter, (start_station#4 = start_station#58)
+   :- Filter (status#7 = ENDED)
+   :  +- Project [trip_id#0, user_id#1, vehicle_id#2, vehicle_type#3, start_station#4, end_station#5, city#6, status#7, duration_s#8, distance_km#9, battery_pct#10, price_mad#11, event_time#12, to_timestamp(event_time#12, None, TimestampType, Some(UTC), false) AS event_ts#26]
+   :     +- Relation [trip_id#0,user_id#1,vehicle_id#2,vehicle_type#3,start_station#4,end_station#5,city#6,status#7,duration_s#8,distance_km#9,battery_pct#10,price_mad#11,event_time#12] json
+   +- Project [station_id#42 AS start_station#58, name#43 AS start_name#59, quartier#45 AS start_quartier#60, zone_type#46 AS start_zone#61, capacity#47 AS start_capacity#62]
+      +- Relation [station_id#42,name#43,city#44,quartier#45,zone_type#46,capacity#47,lat#48,lon#49] json
+
+== Optimized Logical Plan ==
+Project [start_station#4, trip_id#0, user_id#1, vehicle_id#2, vehicle_type#3, end_station#5, city#6, status#7, duration_s#8, distance_km#9, battery_pct#10, price_mad#11, event_time#12, event_ts#26, start_name#59, start_quartier#60, start_zone#61, start_capacity#62]
++- Join LeftOuter, (start_station#4 = start_station#58)
+   :- Project [trip_id#0, user_id#1, vehicle_id#2, vehicle_type#3, start_station#4, end_station#5, city#6, status#7, duration_s#8, distance_km#9, battery_pct#10, price_mad#11, event_time#12, cast(event_time#12 as timestamp) AS event_ts#26]
+   :  +- Filter (isnotnull(status#7) AND (status#7 = ENDED))
+   :     +- Relation [trip_id#0,user_id#1,vehicle_id#2,vehicle_type#3,start_station#4,end_station#5,city#6,status#7,duration_s#8,distance_km#9,battery_pct#10,price_mad#11,event_time#12] json
+   +- Project [station_id#42 AS start_station#58, name#43 AS start_name#59, quartier#45 AS start_quartier#60, zone_type#46 AS start_zone#61, capacity#47 AS start_capacity#62]
+      +- Filter isnotnull(station_id#42)
+         +- Relation [station_id#42,name#43,city#44,quartier#45,zone_type#46,capacity#47,lat#48,lon#49] json
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- Project [start_station#4, trip_id#0, user_id#1, vehicle_id#2, vehicle_type#3, end_station#5, city#6, status#7, duration_s#8, distance_km#9, battery_pct#10, price_mad#11, event_time#12, event_ts#26, start_name#59, start_quartier#60, start_zone#61, start_capacity#62]
+   +- BroadcastHashJoin [start_station#4], [start_station#58], LeftOuter, BuildRight, false
+      :- Project [trip_id#0, user_id#1, vehicle_id#2, vehicle_type#3, start_station#4, end_station#5, city#6, status#7, duration_s#8, distance_km#9, battery_pct#10, price_mad#11, event_time#12, cast(event_time#12 as timestamp) AS event_ts#26]
+      :  +- Filter (isnotnull(status#7) AND (status#7 = ENDED))
+      :     +- FileScan json [trip_id#0,user_id#1,vehicle_id#2,vehicle_type#3,start_station#4,end_station#5,city#6,status#7,duration_s#8,distance_km#9,battery_pct#10,price_mad#11,event_time#12] Batched: false, DataFilters: [isnotnull(status#7), (status#7 = ENDED)], Format: JSON, Location: InMemoryFileIndex(1 paths)[s3a://lake/bronze/history/trips_history.jsonl], PartitionFilters: [], PushedFilters: [IsNotNull(status), EqualTo(status,ENDED)], ReadSchema: struct<trip_id:string,user_id:string,vehicle_id:string,vehicle_type:string,start_station:string,e...
+      +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, true]),false), [plan_id=27]
+         +- Project [station_id#42 AS start_station#58, name#43 AS start_name#59, quartier#45 AS start_quartier#60, zone_type#46 AS start_zone#61, capacity#47 AS start_capacity#62]
+            +- Filter isnotnull(station_id#42)
+               +- FileScan json [station_id#42,name#43,quartier#45,zone_type#46,capacity#47] Batched: false, DataFilters: [isnotnull(station_id#42)], Format: JSON, Location: InMemoryFileIndex(1 paths)[s3a://lake/bronze/stations/stations.json], PartitionFilters: [], PushedFilters: [IsNotNull(station_id)], ReadSchema: struct<station_id:string,name:string,quartier:string,zone_type:string,capacity:int>

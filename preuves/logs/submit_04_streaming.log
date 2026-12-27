@@ -1,0 +1,539 @@
+26/12/26 17:05:13 INFO SparkContext: Running Spark version 3.5.3
+26/12/26 17:05:13 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/12/26 17:05:13 INFO SparkContext: Java version 17.0.12
+26/12/26 17:05:13 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/26 17:05:13 INFO ResourceUtils: ==============================================================
+26/12/26 17:05:13 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/26 17:05:13 INFO ResourceUtils: ==============================================================
+26/12/26 17:05:13 INFO SparkContext: Submitted application: pedali-partie4-streaming
+26/12/26 17:05:14 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/26 17:05:14 INFO ResourceProfile: Limiting resource is cpu
+26/12/26 17:05:14 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/26 17:05:14 INFO SecurityManager: Changing view acls to: root
+26/12/26 17:05:14 INFO SecurityManager: Changing modify acls to: root
+26/12/26 17:05:14 INFO SecurityManager: Changing view acls groups to: 
+26/12/26 17:05:14 INFO SecurityManager: Changing modify acls groups to: 
+26/12/26 17:05:14 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/12/26 17:05:15 INFO Utils: Successfully started service 'sparkDriver' on port 42899.
+26/12/26 17:05:15 INFO SparkEnv: Registering MapOutputTracker
+26/12/26 17:05:15 INFO SparkEnv: Registering BlockManagerMaster
+26/12/26 17:05:15 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/26 17:05:15 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/26 17:05:15 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/26 17:05:15 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-98dabff5-3fd9-4089-85e7-644814f35466
+26/12/26 17:05:15 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/26 17:05:15 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/26 17:05:16 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/26 17:05:16 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/26 17:05:16 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/26 17:05:16 INFO TransportClientFactory: Successfully created connection to spark-master/192.168.16.4:7077 after 55 ms (0 ms spent in bootstraps)
+26/12/26 17:05:16 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261226170516-0003
+26/12/26 17:05:16 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261226170516-0003/0 on worker-20261226165915-spark-worker-2-36047 (spark-worker-2:36047) with 2 core(s)
+26/12/26 17:05:16 INFO StandaloneSchedulerBackend: Granted executor ID app-20261226170516-0003/0 on hostPort spark-worker-2:36047 with 2 core(s), 1024.0 MiB RAM
+26/12/26 17:05:16 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261226170516-0003/1 on worker-20261226165916-spark-worker-1-38339 (spark-worker-1:38339) with 2 core(s)
+26/12/26 17:05:16 INFO StandaloneSchedulerBackend: Granted executor ID app-20261226170516-0003/1 on hostPort spark-worker-1:38339 with 2 core(s), 1024.0 MiB RAM
+26/12/26 17:05:16 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 37295.
+26/12/26 17:05:16 INFO NettyBlockTransferService: Server created on spark-master 0.0.0.0:37295
+26/12/26 17:05:16 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/26 17:05:16 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, spark-master, 37295, None)
+26/12/26 17:05:16 INFO BlockManagerMasterEndpoint: Registering block manager spark-master:37295 with 434.4 MiB RAM, BlockManagerId(driver, spark-master, 37295, None)
+26/12/26 17:05:16 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, spark-master, 37295, None)
+26/12/26 17:05:16 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, spark-master, 37295, None)
+26/12/26 17:05:17 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261226170516-0003/0 is now RUNNING
+26/12/26 17:05:17 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261226170516-0003/1 is now RUNNING
+26/12/26 17:05:17 INFO SingleEventLogFileWriter: Logging events to file:/opt/spark/events/app-20261226170516-0003.inprogress
+26/12/26 17:05:18 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/12/26 17:05:31 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+26/12/26 17:05:38 WARN ResolveWriteToStream: Temporary checkpoint location created which is deleted normally when the query didn't fail: /tmp/temporary-0f038ad5-cb90-4587-96f9-94d3efd94162. If it's required to delete it under any circumstances, please set spark.sql.streaming.forceDeleteTempCheckpointLocation to true. Important to know deleting temp checkpoint folder is best effort.
+26/12/26 17:05:38 WARN ResolveWriteToStream: Temporary checkpoint location created which is deleted normally when the query didn't fail: /tmp/temporary-13b03e66-64c1-452f-96bc-6256344bfd9c. If it's required to delete it under any circumstances, please set spark.sql.streaming.forceDeleteTempCheckpointLocation to true. Important to know deleting temp checkpoint folder is best effort.
+26/12/26 17:05:39 WARN ResolveWriteToStream: Temporary checkpoint location created which is deleted normally when the query didn't fail: /tmp/temporary-8e959a55-2f7c-4f7c-90a6-9e3782755398. If it's required to delete it under any circumstances, please set spark.sql.streaming.forceDeleteTempCheckpointLocation to true. Important to know deleting temp checkpoint folder is best effort.
+26/12/26 17:05:39 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/12/26 17:05:39 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/12/26 17:05:39 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/12/26 17:05:39 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/12/26 17:05:40 WARN ResolveWriteToStream: Temporary checkpoint location created which is deleted normally when the query didn't fail: /tmp/temporary-b8eac39a-6b85-404f-b3bb-64d12ae38ec6. If it's required to delete it under any circumstances, please set spark.sql.streaming.forceDeleteTempCheckpointLocation to true. Important to know deleting temp checkpoint folder is best effort.
+Partie 4 démarrée : micro-batches de 10 s et 15 s.
+- bronze : s3a://lake/bronze/trips_raw
+- watermark : 10 minutes sur event_time
+
+26/12/26 17:05:41 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++-------+----+------+----------+--------+----------+---------------+------------+
+|trip_id|city|status|event_time|kafka_ts|retard_min|kafka_partition|kafka_offset|
++-------+----+------+----------+--------+----------+---------------+------------+
++-------+----+------+----------+--------+----------+---------------+------------+
+
+26/12/26 17:06:04 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 23949 milliseconds
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++-------------------+----------+--------------+--------------------+-----------------------+----------+---------------+------------+
+|trip_id            |city      |status        |event_time          |kafka_ts               |retard_min|kafka_partition|kafka_offset|
++-------------------+----------+--------------+--------------------+-----------------------+----------+---------------+------------+
+|T-6b2ff284-00030414|Rabat     |ENDED         |2026-12-26T17:05:42Z|2026-12-26 17:05:42    |0.0       |0              |14432       |
+|T-6b2ff284-00033800|Marrakech |ENDED         |2026-12-26T17:05:42Z|2026-12-26 17:05:42.001|0.0       |0              |14433       |
+|T-6b2ff284-00049479|Casablanca|UNLOCKED      |2026-12-26T17:03:42Z|2026-12-26 17:05:42.003|2.0       |0              |14434       |
+|T-6b2ff284-00050044|Tanger    |CANCELLED     |2026-12-26T17:05:42Z|2026-12-26 17:05:42.004|0.0       |0              |14435       |
+|T-6b2ff284-00050607|Casablanca|UNLOCKED      |2026-12-26T17:05:42Z|2026-12-26 17:05:42.004|0.0       |0              |14436       |
+|T-6b2ff284-00050777|Casablanca|RESERVED      |2026-12-26T17:05:42Z|2026-12-26 17:05:42.005|0.0       |0              |14437       |
+|T-6b2ff284-00043829|Tanger    |ENDED         |2026-12-26T17:05:42Z|2026-12-26 17:05:42.002|0.0       |2              |14649       |
+|T-6b2ff284-00049246|Tanger    |FAULT_REPORTED|2026-12-26T17:05:42Z|2026-12-26 17:05:42.003|0.0       |2              |14650       |
+|T-6b2ff284-00050775|Marrakech |RESERVED      |2026-12-26T17:05:42Z|2026-12-26 17:05:42.005|0.0       |2              |14651       |
+|T-6b2ff284-00042735|Marrakech |ENDED         |2026-12-26T17:05:42Z|2026-12-26 17:05:42.001|0.0       |1              |14272       |
+|T-6b2ff284-00043096|Marrakech |ENDED         |2026-12-26T17:03:37Z|2026-12-26 17:05:42.002|2.1       |1              |14273       |
+|T-6b2ff284-00046673|Rabat     |UNLOCKED      |2026-12-26T16:56:03Z|2026-12-26 17:05:42.003|9.7       |1              |14274       |
++-------------------+----------+--------------+--------------------+-----------------------+----------+---------------+------------+
+only showing top 12 rows
+
+26/12/26 17:06:18 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 40391 milliseconds
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++------------------------------------------+----------+------+
+|window                                    |city      |events|
++------------------------------------------+----------+------+
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Rabat     |1     |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Marrakech |5     |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Casablanca|3     |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Tanger    |5     |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Rabat     |1     |
++------------------------------------------+----------+------+
+
+26/12/26 17:06:26 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 47295 milliseconds
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++-------------------+----------+--------------+--------------------+-----------------------+----------+---------------+------------+
+|trip_id            |city      |status        |event_time          |kafka_ts               |retard_min|kafka_partition|kafka_offset|
++-------------------+----------+--------------+--------------------+-----------------------+----------+---------------+------------+
+|T-6b2ff284-00044075|Tanger    |FAULT_REPORTED|2026-12-26T16:53:11Z|2026-12-26 17:05:45.006|12.6      |0              |14446       |
+|T-6b2ff284-00044725|Rabat     |UNLOCKED      |2026-12-26T16:51:09Z|2026-12-26 17:05:51.016|14.7      |0              |14489       |
+|T-6b2ff284-00044808|Marrakech |UNLOCKED      |2026-12-26T16:52:33Z|2026-12-26 17:05:53.014|13.3      |0              |14506       |
+|T-6b2ff284-00045007|Marrakech |UNLOCKED      |2026-12-26T16:52:27Z|2026-12-26 17:05:56.013|13.5      |0              |14530       |
+|T-6b2ff284-00046025|Casablanca|RESERVED      |2026-12-26T16:54:01Z|2026-12-26 17:06:03.101|12.0      |2              |14784       |
+|T-6b2ff284-00024180|Rabat     |ENDED         |2026-12-26T16:51:29Z|2026-12-26 17:05:57.002|14.5      |1              |14376       |
++-------------------+----------+--------------+--------------------+-----------------------+----------+---------------+------------+
+
+26/12/26 17:06:31 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 26789 milliseconds
+26/12/26 17:06:33 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 56168 milliseconds
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++-------------------+----------+--------------+--------------------+-----------------------+----------+---------------+------------+
+|trip_id            |city      |status        |event_time          |kafka_ts               |retard_min|kafka_partition|kafka_offset|
++-------------------+----------+--------------+--------------------+-----------------------+----------+---------------+------------+
+|T-6b2ff284-00031243|Rabat     |ENDED         |2026-12-26T17:05:43Z|2026-12-26 17:05:43.001|0.0       |0              |14438       |
+|T-6b2ff284-00047511|Marrakech |ENDED         |2026-12-26T17:05:43Z|2026-12-26 17:05:43.008|0.0       |0              |14439       |
+|T-6b2ff284-00050778|Casablanca|RESERVED      |2026-12-26T17:05:43Z|2026-12-26 17:05:43.01 |0.0       |0              |14440       |
+|T-6b2ff284-00050779|Rabat     |RESERVED      |2026-12-26T17:05:43Z|2026-12-26 17:05:43.01 |0.0       |0              |14441       |
+|T-6b2ff284-00050781|Marrakech |RESERVED      |2026-12-26T17:05:43Z|2026-12-26 17:05:43.011|0.0       |0              |14442       |
+|T-6b2ff284-00050785|Casablanca|RESERVED      |2026-12-26T17:05:44Z|2026-12-26 17:05:44.013|0.0       |0              |14443       |
+|T-6b2ff284-00050786|Rabat     |RESERVED      |2026-12-26T17:05:44Z|2026-12-26 17:05:44.014|0.0       |0              |14444       |
+|T-6b2ff284-00040595|Casablanca|ENDED         |2026-12-26T17:05:45Z|2026-12-26 17:05:45.005|0.0       |0              |14445       |
+|T-6b2ff284-00044075|Tanger    |FAULT_REPORTED|2026-12-26T16:53:11Z|2026-12-26 17:05:45.006|12.6      |0              |14446       |
+|T-6b2ff284-00044290|Rabat     |ENDED         |2026-12-26T17:05:45Z|2026-12-26 17:05:45.013|0.0       |0              |14447       |
+|T-6b2ff284-00047944|Rabat     |FAULT_REPORTED|2026-12-26T17:05:45Z|2026-12-26 17:05:45.025|0.0       |0              |14448       |
+|T-6b2ff284-00050091|Casablanca|CANCELLED     |2026-12-26T17:05:45Z|2026-12-26 17:05:45.026|0.0       |0              |14449       |
++-------------------+----------+--------------+--------------------+-----------------------+----------+---------------+------------+
+only showing top 12 rows
+
+26/12/26 17:06:35 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 17367 milliseconds
+-------------------------------------------
+Batch: 2
+-------------------------------------------
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+|trip_id            |city      |status  |event_time          |kafka_ts               |retard_min|kafka_partition|kafka_offset|
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+|T-6b2ff284-00045100|Tanger    |UNLOCKED|2026-12-26T16:53:09Z|2026-12-26 17:06:14.012|13.1      |0              |14660       |
+|T-6b2ff284-00044934|Marrakech |UNLOCKED|2026-12-26T16:51:37Z|2026-12-26 17:06:28.004|14.9      |0              |14746       |
+|T-6b2ff284-00040862|Casablanca|ENDED   |2026-12-26T16:56:21Z|2026-12-26 17:06:32.001|10.2      |0              |14777       |
+|T-6b2ff284-00046405|Tanger    |RESERVED|2026-12-26T16:55:00Z|2026-12-26 17:06:06.01 |11.1      |2              |14811       |
+|T-6b2ff284-00037134|Casablanca|ENDED   |2026-12-26T16:54:05Z|2026-12-26 17:06:12.001|12.1      |2              |14857       |
+|T-6b2ff284-00045168|Tanger    |RESERVED|2026-12-26T16:51:53Z|2026-12-26 17:06:24.01 |14.5      |2              |14936       |
+|T-6b2ff284-00045768|Marrakech |UNLOCKED|2026-12-26T16:53:39Z|2026-12-26 17:06:25.002|12.8      |2              |14942       |
+|T-6b2ff284-00037160|Casablanca|ENDED   |2026-12-26T16:51:18Z|2026-12-26 17:06:14.01 |14.9      |1              |14488       |
+|T-6b2ff284-00033690|Casablanca|ENDED   |2026-12-26T16:55:41Z|2026-12-26 17:06:19.016|10.6      |1              |14527       |
+|T-6b2ff284-00045984|Tanger    |RESERVED|2026-12-26T16:53:55Z|2026-12-26 17:06:29.016|12.6      |1              |14599       |
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+
+-------------------------------------------
+Batch: 1
+-------------------------------------------
+-------------------------------------------
+Batch: 2
+-------------------------------------------
++------------------------------------------+----------+------+
+|window                                    |city      |events|
++------------------------------------------+----------+------+
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Rabat     |205   |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Marrakech |210   |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Casablanca|9     |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Casablanca|354   |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Tanger    |6     |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Tanger    |119   |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Marrakech |6     |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Rabat     |5     |
++------------------------------------------+----------+------+
+
+26/12/26 17:06:42 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 15364 milliseconds
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+|trip_id            |city      |status  |event_time          |kafka_ts               |retard_min|kafka_partition|kafka_offset|
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+|T-6b2ff284-00030325|Casablanca|ENDED   |2026-12-26T17:06:19Z|2026-12-26 17:06:19.01 |0.0       |0              |14683       |
+|T-6b2ff284-00036720|Casablanca|ENDED   |2026-12-26T17:06:19Z|2026-12-26 17:06:19.019|0.0       |0              |14684       |
+|T-6b2ff284-00037000|Marrakech |ENDED   |2026-12-26T17:06:19Z|2026-12-26 17:06:19.023|0.0       |0              |14685       |
+|T-6b2ff284-00045321|Casablanca|ENDED   |2026-12-26T17:06:19Z|2026-12-26 17:06:19.025|0.0       |0              |14686       |
+|T-6b2ff284-00048446|Casablanca|ENDED   |2026-12-26T17:06:19Z|2026-12-26 17:06:19.026|0.0       |0              |14687       |
+|T-6b2ff284-00049930|Tanger    |RESERVED|2026-12-26T17:03:42Z|2026-12-26 17:06:19.027|2.6       |0              |14688       |
+|T-6b2ff284-00050452|Casablanca|UNLOCKED|2026-12-26T17:06:19Z|2026-12-26 17:06:19.027|0.0       |0              |14689       |
+|T-6b2ff284-00050748|Tanger    |UNLOCKED|2026-12-26T17:06:19Z|2026-12-26 17:06:19.073|0.0       |0              |14690       |
+|T-6b2ff284-00050832|Casablanca|RESERVED|2026-12-26T17:05:51Z|2026-12-26 17:06:19.074|0.5       |0              |14691       |
+|T-6b2ff284-00051006|Casablanca|RESERVED|2026-12-26T17:06:19Z|2026-12-26 17:06:19.077|0.0       |0              |14692       |
+|T-6b2ff284-00051007|Tanger    |RESERVED|2026-12-26T17:06:19Z|2026-12-26 17:06:19.077|0.0       |0              |14693       |
+|T-6b2ff284-00022872|Casablanca|ENDED   |2026-12-26T17:06:20Z|2026-12-26 17:06:20.006|0.0       |0              |14694       |
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+only showing top 12 rows
+
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++----------+--------------+------+
+|city      |status        |events|
++----------+--------------+------+
+|Casablanca|RESERVED      |1     |
+|Casablanca|UNLOCKED      |2     |
+|Marrakech |ENDED         |3     |
+|Marrakech |RESERVED      |2     |
+|Rabat     |ENDED         |1     |
+|Rabat     |UNLOCKED      |1     |
+|Tanger    |CANCELLED     |1     |
+|Tanger    |ENDED         |1     |
+|Tanger    |FAULT_REPORTED|1     |
+|Tanger    |RESERVED      |1     |
+|Tanger    |UNLOCKED      |1     |
++----------+--------------+------+
+
+26/12/26 17:06:44 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 15000 milliseconds, but spent 65207 milliseconds
+-------------------------------------------
+Batch: 3
+-------------------------------------------
++-------------------+----------+---------+--------------------+-----------------------+----------+---------------+------------+
+|trip_id            |city      |status   |event_time          |kafka_ts               |retard_min|kafka_partition|kafka_offset|
++-------------------+----------+---------+--------------------+-----------------------+----------+---------------+------------+
+|T-6b2ff284-00023324|Rabat     |ENDED    |2026-12-26T17:06:36Z|2026-12-26 17:06:36.006|0.0       |0              |14798       |
+|T-6b2ff284-00051111|Marrakech |RESERVED |2026-12-26T17:06:36Z|2026-12-26 17:06:36.027|0.0       |0              |14799       |
+|T-6b2ff284-00033802|Marrakech |ENDED    |2026-12-26T17:06:37Z|2026-12-26 17:06:37.005|0.0       |0              |14800       |
+|T-6b2ff284-00040488|Casablanca|ENDED    |2026-12-26T17:06:37Z|2026-12-26 17:06:37.005|0.0       |0              |14801       |
+|T-6b2ff284-00050660|Marrakech |UNLOCKED |2026-12-26T17:06:37Z|2026-12-26 17:06:37.007|0.0       |0              |14802       |
+|T-6b2ff284-00050713|Marrakech |UNLOCKED |2026-12-26T17:06:37Z|2026-12-26 17:06:37.007|0.0       |0              |14803       |
+|T-6b2ff284-00050788|Casablanca|UNLOCKED |2026-12-26T17:06:37Z|2026-12-26 17:06:37.007|0.0       |0              |14804       |
+|T-6b2ff284-00046367|Rabat     |ENDED    |2026-12-26T17:06:38Z|2026-12-26 17:06:38.009|0.0       |0              |14805       |
+|T-6b2ff284-00050729|Marrakech |UNLOCKED |2026-12-26T17:06:38Z|2026-12-26 17:06:38.012|0.0       |0              |14806       |
+|T-6b2ff284-00050814|Marrakech |CANCELLED|2026-12-26T17:06:38Z|2026-12-26 17:06:38.013|0.0       |0              |14807       |
+|T-6b2ff284-00050909|Casablanca|UNLOCKED |2026-12-26T17:06:38Z|2026-12-26 17:06:38.014|0.0       |0              |14808       |
+|T-6b2ff284-00050943|Rabat     |UNLOCKED |2026-12-26T17:06:38Z|2026-12-26 17:06:38.014|0.0       |0              |14809       |
++-------------------+----------+---------+--------------------+-----------------------+----------+---------------+------------+
+only showing top 12 rows
+
+-------------------------------------------
+Batch: 3
+-------------------------------------------
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+|trip_id            |city      |status  |event_time          |kafka_ts               |retard_min|kafka_partition|kafka_offset|
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+|T-6b2ff284-00030330|Marrakech |ENDED   |2026-12-26T16:56:30Z|2026-12-26 17:06:44.002|10.2      |0              |14840       |
+|T-6b2ff284-00046249|Casablanca|RESERVED|2026-12-26T16:54:37Z|2026-12-26 17:06:34.004|12.0      |2              |14988       |
+|T-6b2ff284-00046684|Casablanca|UNLOCKED|2026-12-26T16:56:08Z|2026-12-26 17:06:41.01 |10.6      |2              |15035       |
+|T-6b2ff284-00027965|Casablanca|ENDED   |2026-12-26T16:55:05Z|2026-12-26 17:06:39.007|11.6      |1              |14654       |
+|T-6b2ff284-00046444|Casablanca|UNLOCKED|2026-12-26T16:55:33Z|2026-12-26 17:06:45.018|11.2      |1              |14702       |
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+
+-------------------------------------------
+Batch: 2
+-------------------------------------------
++------------------------------------------+----------+------+
+|window                                    |city      |events|
++------------------------------------------+----------+------+
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Marrakech |298   |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Rabat     |255   |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Casablanca|14    |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Tanger    |162   |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Casablanca|466   |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Tanger    |8     |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Marrakech |7     |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Rabat     |7     |
++------------------------------------------+----------+------+
+
+-------------------------------------------
+Batch: 4
+-------------------------------------------
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+|trip_id            |city      |status  |event_time          |kafka_ts               |retard_min|kafka_partition|kafka_offset|
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+|T-6b2ff284-00049333|Marrakech |RESERVED|2026-12-26T17:02:13Z|2026-12-26 17:06:43.001|4.5       |0              |14837       |
+|T-6b2ff284-00050593|Rabat     |UNLOCKED|2026-12-26T17:06:43Z|2026-12-26 17:06:43.002|0.0       |0              |14838       |
+|T-6b2ff284-00051164|Casablanca|RESERVED|2026-12-26T17:06:43Z|2026-12-26 17:06:43.003|0.0       |0              |14839       |
+|T-6b2ff284-00030330|Marrakech |ENDED   |2026-12-26T16:56:30Z|2026-12-26 17:06:44.002|10.2      |0              |14840       |
+|T-6b2ff284-00036228|Casablanca|ENDED   |2026-12-26T17:06:44Z|2026-12-26 17:06:44.007|0.0       |0              |14841       |
+|T-6b2ff284-00047139|Casablanca|UNLOCKED|2026-12-26T16:58:14Z|2026-12-26 17:06:44.011|8.5       |0              |14842       |
+|T-6b2ff284-00050756|Rabat     |UNLOCKED|2026-12-26T17:06:44Z|2026-12-26 17:06:44.012|0.0       |0              |14843       |
+|T-6b2ff284-00050878|Rabat     |UNLOCKED|2026-12-26T17:06:44Z|2026-12-26 17:06:44.012|0.0       |0              |14844       |
+|T-6b2ff284-00050881|Marrakech |UNLOCKED|2026-12-26T17:06:44Z|2026-12-26 17:06:44.012|0.0       |0              |14845       |
+|T-6b2ff284-00051165|Marrakech |RESERVED|2026-12-26T17:06:44Z|2026-12-26 17:06:44.013|0.0       |0              |14846       |
+|T-6b2ff284-00051166|Marrakech |RESERVED|2026-12-26T17:06:44Z|2026-12-26 17:06:44.013|0.0       |0              |14847       |
+|T-6b2ff284-00051171|Marrakech |RESERVED|2026-12-26T17:06:44Z|2026-12-26 17:06:44.022|0.0       |0              |14848       |
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+only showing top 12 rows
+
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++----------+--------------+------+
+|city      |status        |events|
++----------+--------------+------+
+|Casablanca|CANCELLED     |11    |
+|Casablanca|ENDED         |156   |
+|Casablanca|FAULT_REPORTED|11    |
+|Casablanca|RESERVED      |159   |
+|Casablanca|UNLOCKED      |155   |
+|Marrakech |CANCELLED     |14    |
+|Marrakech |ENDED         |85    |
+|Marrakech |FAULT_REPORTED|6     |
+|Marrakech |RESERVED      |107   |
+|Marrakech |UNKNOWN       |1     |
+|Marrakech |UNLOCKED      |104   |
+|Rabat     |CANCELLED     |6     |
+|Rabat     |ENDED         |83    |
+|Rabat     |FAULT_REPORTED|5     |
+|Rabat     |RESERVED      |86    |
+|Rabat     |UNLOCKED      |90    |
+|Tanger    |CANCELLED     |7     |
+|Tanger    |ENDED         |60    |
+|Tanger    |FAULT_REPORTED|4     |
+|Tanger    |RESERVED      |55    |
+|Tanger    |UNLOCKED      |47    |
++----------+--------------+------+
+
+-------------------------------------------
+Batch: 3
+-------------------------------------------
++------------------------------------------+----------+------+
+|window                                    |city      |events|
++------------------------------------------+----------+------+
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Marrakech |341   |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Rabat     |290   |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Casablanca|18    |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Tanger    |184   |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Casablanca|530   |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Marrakech |9     |
++------------------------------------------+----------+------+
+
+-------------------------------------------
+Batch: 2
+-------------------------------------------
++----------+--------------+------+
+|city      |status        |events|
++----------+--------------+------+
+|Casablanca|CANCELLED     |14    |
+|Casablanca|ENDED         |187   |
+|Casablanca|FAULT_REPORTED|12    |
+|Casablanca|RESERVED      |190   |
+|Casablanca|UNLOCKED      |181   |
+|Marrakech |CANCELLED     |16    |
+|Marrakech |ENDED         |99    |
+|Marrakech |FAULT_REPORTED|7     |
+|Marrakech |RESERVED      |127   |
+|Marrakech |UNKNOWN       |1     |
+|Marrakech |UNLOCKED      |119   |
+|Rabat     |CANCELLED     |6     |
+|Rabat     |ENDED         |95    |
+|Rabat     |FAULT_REPORTED|6     |
+|Rabat     |RESERVED      |103   |
+|Rabat     |UNLOCKED      |104   |
+|Tanger    |CANCELLED     |8     |
+|Tanger    |ENDED         |68    |
+|Tanger    |FAULT_REPORTED|4     |
+|Tanger    |RESERVED      |63    |
+|Tanger    |UNLOCKED      |58    |
++----------+--------------+------+
+
+-------------------------------------------
+Batch: 5
+-------------------------------------------
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+|trip_id            |city      |status  |event_time          |kafka_ts               |retard_min|kafka_partition|kafka_offset|
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+|T-6b2ff284-00031219|Casablanca|ENDED   |2026-12-26T17:06:51Z|2026-12-26 17:06:51.004|0.0       |0              |14891       |
+|T-6b2ff284-00034039|Rabat     |ENDED   |2026-12-26T17:06:51Z|2026-12-26 17:06:51.009|0.0       |0              |14892       |
+|T-6b2ff284-00045980|Casablanca|UNLOCKED|2026-12-26T16:55:21Z|2026-12-26 17:06:51.009|11.5      |0              |14893       |
+|T-6b2ff284-00050895|Tanger    |UNLOCKED|2026-12-26T17:06:47Z|2026-12-26 17:06:51.016|0.1       |0              |14894       |
+|T-6b2ff284-00051212|Marrakech |RESERVED|2026-12-26T17:06:51Z|2026-12-26 17:06:51.017|0.0       |0              |14895       |
+|T-6b2ff284-00051214|Casablanca|RESERVED|2026-12-26T17:06:51Z|2026-12-26 17:06:51.017|0.0       |0              |14896       |
+|T-6b2ff284-00051219|Marrakech |RESERVED|2026-12-26T17:06:51Z|2026-12-26 17:06:51.018|0.0       |0              |14897       |
+|T-6b2ff284-00027021|Casablanca|ENDED   |2026-12-26T17:06:24Z|2026-12-26 17:06:52.013|0.5       |0              |14898       |
+|T-6b2ff284-00031821|Rabat     |ENDED   |2026-12-26T17:06:52Z|2026-12-26 17:06:52.013|0.0       |0              |14899       |
+|T-6b2ff284-00038097|Marrakech |ENDED   |2026-12-26T17:06:52Z|2026-12-26 17:06:52.013|0.0       |0              |14900       |
+|T-6b2ff284-00043944|Casablanca|ENDED   |2026-12-26T17:06:52Z|2026-12-26 17:06:52.014|0.0       |0              |14901       |
+|T-6b2ff284-00046024|Rabat     |RESERVED|2026-12-26T16:54:01Z|2026-12-26 17:06:52.015|12.9      |0              |14902       |
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+only showing top 12 rows
+
+-------------------------------------------
+Batch: 4
+-------------------------------------------
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+|trip_id            |city      |status  |event_time          |kafka_ts               |retard_min|kafka_partition|kafka_offset|
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+|T-6b2ff284-00042942|Casablanca|ENDED   |2026-12-26T16:52:46Z|2026-12-26 17:06:48.004|14.0      |0              |14873       |
+|T-6b2ff284-00045980|Casablanca|UNLOCKED|2026-12-26T16:55:21Z|2026-12-26 17:06:51.009|11.5      |0              |14893       |
+|T-6b2ff284-00046024|Rabat     |RESERVED|2026-12-26T16:54:01Z|2026-12-26 17:06:52.015|12.9      |0              |14902       |
+|T-6b2ff284-00045956|Casablanca|UNLOCKED|2026-12-26T16:54:38Z|2026-12-26 17:06:59.001|12.4      |0              |14956       |
+|T-6b2ff284-00032458|Marrakech |ENDED   |2026-12-26T16:53:52Z|2026-12-26 17:06:46.008|12.9      |2              |15059       |
+|T-6b2ff284-00045906|Casablanca|RESERVED|2026-12-26T16:53:46Z|2026-12-26 17:06:55.001|13.2      |2              |15117       |
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+
+-------------------------------------------
+Batch: 4
+-------------------------------------------
++------------------------------------------+----------+------+
+|window                                    |city      |events|
++------------------------------------------+----------+------+
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Rabat     |324   |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Marrakech |382   |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Casablanca|21    |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Casablanca|603   |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Tanger    |204   |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Tanger    |9     |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Rabat     |9     |
++------------------------------------------+----------+------+
+
+-------------------------------------------
+Batch: 3
+-------------------------------------------
++----------+--------------+------+
+|city      |status        |events|
++----------+--------------+------+
+|Casablanca|CANCELLED     |15    |
+|Casablanca|ENDED         |203   |
+|Casablanca|FAULT_REPORTED|13    |
+|Casablanca|RESERVED      |201   |
+|Casablanca|UNLOCKED      |192   |
+|Marrakech |CANCELLED     |17    |
+|Marrakech |ENDED         |108   |
+|Marrakech |FAULT_REPORTED|7     |
+|Marrakech |RESERVED      |134   |
+|Marrakech |UNKNOWN       |1     |
+|Marrakech |UNLOCKED      |124   |
+|Rabat     |CANCELLED     |6     |
+|Rabat     |ENDED         |102   |
+|Rabat     |FAULT_REPORTED|6     |
+|Rabat     |RESERVED      |107   |
+|Rabat     |UNLOCKED      |112   |
+|Tanger    |CANCELLED     |8     |
+|Tanger    |ENDED         |71    |
+|Tanger    |FAULT_REPORTED|4     |
+|Tanger    |RESERVED      |66    |
+|Tanger    |UNLOCKED      |64    |
++----------+--------------+------+
+
+-------------------------------------------
+Batch: 6
+-------------------------------------------
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+|trip_id            |city      |status  |event_time          |kafka_ts               |retard_min|kafka_partition|kafka_offset|
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+|T-6b2ff284-00029307|Casablanca|ENDED   |2026-12-26T17:07:00Z|2026-12-26 17:07:00.001|0.0       |0              |14961       |
+|T-6b2ff284-00048404|Casablanca|ENDED   |2026-12-26T17:07:00Z|2026-12-26 17:07:00.004|0.0       |0              |14962       |
+|T-6b2ff284-00050993|Tanger    |UNLOCKED|2026-12-26T17:07:00Z|2026-12-26 17:07:00.004|0.0       |0              |14963       |
+|T-6b2ff284-00050839|Casablanca|UNLOCKED|2026-12-26T17:07:01Z|2026-12-26 17:07:01.002|0.0       |0              |14964       |
+|T-6b2ff284-00051012|Rabat     |UNLOCKED|2026-12-26T17:07:01Z|2026-12-26 17:07:01.003|0.0       |0              |14965       |
+|T-6b2ff284-00051286|Tanger    |RESERVED|2026-12-26T17:07:01Z|2026-12-26 17:07:01.004|0.0       |0              |14966       |
+|T-6b2ff284-00048804|Marrakech |UNLOCKED|2026-12-26T17:02:13Z|2026-12-26 17:07:02.003|4.8       |0              |14967       |
+|T-6b2ff284-00050899|Casablanca|UNLOCKED|2026-12-26T17:07:02Z|2026-12-26 17:07:02.003|0.0       |0              |14968       |
+|T-6b2ff284-00051291|Tanger    |RESERVED|2026-12-26T17:07:02Z|2026-12-26 17:07:02.008|0.0       |0              |14969       |
+|T-6b2ff284-00051292|Marrakech |RESERVED|2026-12-26T17:07:02Z|2026-12-26 17:07:02.008|0.0       |0              |14970       |
+|T-6b2ff284-00037030|Casablanca|ENDED   |2026-12-26T17:07:03Z|2026-12-26 17:07:03.003|0.0       |0              |14971       |
+|T-6b2ff284-00037121|Marrakech |ENDED   |2026-12-26T17:07:03Z|2026-12-26 17:07:03.004|0.0       |0              |14972       |
++-------------------+----------+--------+--------------------+-----------------------+----------+---------------+------------+
+only showing top 12 rows
+
+-------------------------------------------
+Batch: 5
+-------------------------------------------
++-------------------+----------+---------+--------------------+-----------------------+----------+---------------+------------+
+|trip_id            |city      |status   |event_time          |kafka_ts               |retard_min|kafka_partition|kafka_offset|
++-------------------+----------+---------+--------------------+-----------------------+----------+---------------+------------+
+|T-6b2ff284-00045837|Tanger    |CANCELLED|2026-12-26T16:55:11Z|2026-12-26 17:07:05.011|11.9      |2              |15193       |
+|T-6b2ff284-00046900|Casablanca|UNLOCKED |2026-12-26T16:56:33Z|2026-12-26 17:07:09.001|10.6      |1              |14866       |
+|T-6b2ff284-00039535|Rabat     |ENDED    |2026-12-26T16:55:30Z|2026-12-26 17:07:12.001|11.7      |1              |14882       |
+|T-6b2ff284-00046266|Casablanca|UNLOCKED |2026-12-26T16:55:07Z|2026-12-26 17:07:14.003|12.1      |1              |14898       |
++-------------------+----------+---------+--------------------+-----------------------+----------+---------------+------------+
+
+-------------------------------------------
+Batch: 5
+-------------------------------------------
++------------------------------------------+----------+------+
+|window                                    |city      |events|
++------------------------------------------+----------+------+
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Rabat     |383   |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Marrakech |461   |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Casablanca|23    |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Casablanca|721   |
+|{2026-12-26 17:00:00, 2026-12-26 17:10:00}|Tanger    |242   |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Tanger    |10    |
+|{2026-12-26 16:50:00, 2026-12-26 17:00:00}|Rabat     |11    |
++------------------------------------------+----------+------+
+
+-------------------------------------------
+Batch: 4
+-------------------------------------------
++----------+--------------+------+
+|city      |status        |events|
++----------+--------------+------+
+|Casablanca|CANCELLED     |18    |
+|Casablanca|ENDED         |251   |
+|Casablanca|FAULT_REPORTED|15    |
+|Casablanca|RESERVED      |236   |
+|Casablanca|UNLOCKED      |230   |
+|Marrakech |CANCELLED     |18    |
+|Marrakech |ENDED         |134   |
+|Marrakech |FAULT_REPORTED|9     |
+|Marrakech |RESERVED      |168   |
+|Marrakech |UNKNOWN       |1     |
+|Marrakech |UNLOCKED      |144   |
+|Rabat     |CANCELLED     |8     |
+|Rabat     |ENDED         |121   |
+|Rabat     |FAULT_REPORTED|9     |
+|Rabat     |RESERVED      |129   |
+|Rabat     |UNLOCKED      |134   |
+|Tanger    |CANCELLED     |12    |
+|Tanger    |ENDED         |84    |
+|Tanger    |FAULT_REPORTED|4     |
+|Tanger    |RESERVED      |77    |
+|Tanger    |UNLOCKED      |76    |
++----------+--------------+------+
+
+-------------------------------------------
+Batch: 7
+-------------------------------------------
++-------------------+----------+---------+--------------------+-----------------------+----------+---------------+------------+
+|trip_id            |city      |status   |event_time          |kafka_ts               |retard_min|kafka_partition|kafka_offset|
++-------------------+----------+---------+--------------------+-----------------------+----------+---------------+------------+
+|T-6b2ff284-00031009|Casablanca|ENDED    |2026-12-26T17:07:10Z|2026-12-26 17:07:10.002|0.0       |0              |15025       |
+|T-6b2ff284-00044645|Rabat     |ENDED    |2026-12-26T17:07:10Z|2026-12-26 17:07:10.003|0.0       |0              |15026       |
+|T-6b2ff284-00050995|Marrakech |UNLOCKED |2026-12-26T17:07:10Z|2026-12-26 17:07:10.008|0.0       |0              |15027       |
+|T-6b2ff284-00051220|Marrakech |UNLOCKED |2026-12-26T17:07:10Z|2026-12-26 17:07:10.009|0.0       |0              |15028       |
+|T-6b2ff284-00051350|Casablanca|RESERVED |2026-12-26T17:07:10Z|2026-12-26 17:07:10.009|0.0       |0              |15029       |
+|T-6b2ff284-00023616|Casablanca|ENDED    |2026-12-26T17:07:11Z|2026-12-26 17:07:11.001|0.0       |0              |15030       |
+|T-6b2ff284-00033779|Marrakech |ENDED    |2026-12-26T17:07:11Z|2026-12-26 17:07:11.001|0.0       |0              |15031       |
+|T-6b2ff284-00035901|Rabat     |ENDED    |2026-12-26T17:07:11Z|2026-12-26 17:07:11.001|0.0       |0              |15032       |
+|T-6b2ff284-00039832|Rabat     |ENDED    |2026-12-26T17:07:11Z|2026-12-26 17:07:11.004|0.0       |0              |15033       |
+|T-6b2ff284-00043640|Tanger    |ENDED    |2026-12-26T17:07:11Z|2026-12-26 17:07:11.005|0.0       |0              |15034       |
+|T-6b2ff284-00050344|Tanger    |CANCELLED|2026-12-26T17:07:11Z|2026-12-26 17:07:11.011|0.0       |0              |15035       |
+|T-6b2ff284-00051351|Casablanca|RESERVED |2026-12-26T17:07:11Z|2026-12-26 17:07:11.012|0.0       |0              |15036       |
++-------------------+----------+---------+--------------------+-----------------------+----------+---------------+------------+
+only showing top 12 rows
+
+événements écartés par le watermark dans p4_watermark : 0

@@ -1,0 +1,89 @@
+26/12/26 17:00:57 INFO SparkContext: Running Spark version 3.5.3
+26/12/26 17:00:57 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/12/26 17:00:57 INFO SparkContext: Java version 17.0.12
+26/12/26 17:00:57 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/26 17:00:57 INFO ResourceUtils: ==============================================================
+26/12/26 17:00:57 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/26 17:00:57 INFO ResourceUtils: ==============================================================
+26/12/26 17:00:57 INFO SparkContext: Submitted application: pedali-partie2-rdd
+26/12/26 17:00:58 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/26 17:00:58 INFO ResourceProfile: Limiting resource is cpu
+26/12/26 17:00:58 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/26 17:00:58 INFO SecurityManager: Changing view acls to: root
+26/12/26 17:00:58 INFO SecurityManager: Changing modify acls to: root
+26/12/26 17:00:58 INFO SecurityManager: Changing view acls groups to: 
+26/12/26 17:00:58 INFO SecurityManager: Changing modify acls groups to: 
+26/12/26 17:00:58 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/12/26 17:00:59 INFO Utils: Successfully started service 'sparkDriver' on port 38251.
+26/12/26 17:00:59 INFO SparkEnv: Registering MapOutputTracker
+26/12/26 17:00:59 INFO SparkEnv: Registering BlockManagerMaster
+26/12/26 17:00:59 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/26 17:00:59 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/26 17:00:59 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/26 17:00:59 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-1d3c7019-c2be-454f-85e9-0d402501014e
+26/12/26 17:00:59 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/26 17:00:59 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/26 17:01:00 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/26 17:01:00 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/26 17:01:00 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/26 17:01:00 INFO TransportClientFactory: Successfully created connection to spark-master/192.168.16.4:7077 after 42 ms (0 ms spent in bootstraps)
+26/12/26 17:01:00 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261226170100-0001
+26/12/26 17:01:00 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261226170100-0001/0 on worker-20261226165915-spark-worker-2-36047 (spark-worker-2:36047) with 2 core(s)
+26/12/26 17:01:00 INFO StandaloneSchedulerBackend: Granted executor ID app-20261226170100-0001/0 on hostPort spark-worker-2:36047 with 2 core(s), 1024.0 MiB RAM
+26/12/26 17:01:00 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261226170100-0001/1 on worker-20261226165916-spark-worker-1-38339 (spark-worker-1:38339) with 2 core(s)
+26/12/26 17:01:00 INFO StandaloneSchedulerBackend: Granted executor ID app-20261226170100-0001/1 on hostPort spark-worker-1:38339 with 2 core(s), 1024.0 MiB RAM
+26/12/26 17:01:00 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 37111.
+26/12/26 17:01:00 INFO NettyBlockTransferService: Server created on spark-master 0.0.0.0:37111
+26/12/26 17:01:00 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/26 17:01:00 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, spark-master, 37111, None)
+26/12/26 17:01:00 INFO BlockManagerMasterEndpoint: Registering block manager spark-master:37111 with 434.4 MiB RAM, BlockManagerId(driver, spark-master, 37111, None)
+26/12/26 17:01:00 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, spark-master, 37111, None)
+26/12/26 17:01:00 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, spark-master, 37111, None)
+26/12/26 17:01:00 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261226170100-0001/0 is now RUNNING
+26/12/26 17:01:00 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261226170100-0001/1 is now RUNNING
+26/12/26 17:01:01 INFO SingleEventLogFileWriter: Logging events to file:/opt/spark/events/app-20261226170100-0001.inprogress
+26/12/26 17:01:02 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/12/26 17:01:06 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+=== Pedali · Partie 2 · SparkCore RDD ===
+trajets ENDED : 14750 événements, 14476 trajets distincts (274 doublons)
+temps (s)     : {'revenue': 9.559, 'duration': 9.806, 'top5': 1.367, 'count': 1.448, 'dedup_revenue': 1.845}
+
+Chiffre d'affaires par ville (MAD)      brut   dédoublonné
+  Casablanca                       141,558.02    139,197.82
+  Marrakech                         81,244.55     79,674.25
+  Rabat                             72,878.98     71,562.07
+  Tanger                            48,331.75     47,244.55
+
+Durée moyenne (s) par ville et type de véhicule
+  Casablanca     BIKE       2235.6
+  Casablanca     EBIKE      2233.7
+  Casablanca     SCOOTER    2235.5
+  Marrakech      BIKE       2188.8
+  Marrakech      EBIKE      2250.7
+  Marrakech      SCOOTER    2264.0
+  Rabat          BIKE       2162.2
+  Rabat          EBIKE      2234.0
+  Rabat          SCOOTER    2315.2
+  Tanger         BIKE       2241.1
+  Tanger         EBIKE      2198.2
+  Tanger         SCOOTER    2306.2
+
+Top 5 stations de départ
+  S-CAS-008  618
+  S-MAR-001  202
+  S-MAR-002  195
+  S-MAR-003  191
+  S-TAN-035  98
+
+Lineage revenue.toDebugString()
+(2) PythonRDD[6] at RDD at PythonRDD.scala:53 []
+ |  MapPartitionsRDD[5] at mapPartitions at PythonRDD.scala:160 []
+ |  ShuffledRDD[4] at partitionBy at NativeMethodAccessorImpl.java:0 []
+ +-(2) PairwiseRDD[3] at reduceByKey at /opt/pedali/jobs/02_rdd_batch.py:39 []
+    |  PythonRDD[2] at reduceByKey at /opt/pedali/jobs/02_rdd_batch.py:39 []
+    |  s3a://lake/bronze/history/trips_history.jsonl MapPartitionsRDD[1] at textFile at NativeMethodAccessorImpl.java:0 []
+    |  s3a://lake/bronze/history/trips_history.jsonl HadoopRDD[0] at textFile at NativeMethodAccessorImpl.java:0 []
+
+Transformations (lazy) : textFile, map, filter, reduceByKey, mapValues, values
+Actions                : collect, count, takeOrdered
+toDebugString n'est ni l'une ni l'autre : il décrit le lineage sans lancer de job.

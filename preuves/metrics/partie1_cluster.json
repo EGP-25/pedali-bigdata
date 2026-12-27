@@ -1,0 +1,10 @@
+{
+  "spark_version": "3.5.3",
+  "master": "spark://spark-master:7077",
+  "app_name": "pedali-partie1-cluster",
+  "app_id": "app-20261226211325-0035",
+  "executors": 2,
+  "default_parallelism": 4,
+  "driver_host": "spark-master",
+  "ui": "http://spark-master:4040"
+}

@@ -1,0 +1,6 @@
+# checkpoints/p5_silver_clean/offsets/30
+{"trips":{"2":88670,"1":88181,"0":88886}}
+# checkpoints/p5_silver_clean/offsets/31
+{"trips":{"2":88750,"1":88265,"0":88977}}
+# checkpoints/p5_silver_clean/offsets/45
+{"trips":{"2":92904,"1":92367,"0":93116}}

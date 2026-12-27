@@ -1,0 +1,127 @@
+26/12/26 21:00:10 INFO SparkContext: Running Spark version 3.5.3
+26/12/26 21:00:10 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/12/26 21:00:10 INFO SparkContext: Java version 17.0.12
+26/12/26 21:00:10 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/26 21:00:11 INFO ResourceUtils: ==============================================================
+26/12/26 21:00:11 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/26 21:00:11 INFO ResourceUtils: ==============================================================
+26/12/26 21:00:11 INFO SparkContext: Submitted application: pedali-partie6-graphframes
+26/12/26 21:00:11 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/26 21:00:11 INFO ResourceProfile: Limiting resource is cpu
+26/12/26 21:00:11 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/26 21:00:11 INFO SecurityManager: Changing view acls to: root
+26/12/26 21:00:11 INFO SecurityManager: Changing modify acls to: root
+26/12/26 21:00:11 INFO SecurityManager: Changing view acls groups to: 
+26/12/26 21:00:11 INFO SecurityManager: Changing modify acls groups to: 
+26/12/26 21:00:11 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/12/26 21:00:13 INFO Utils: Successfully started service 'sparkDriver' on port 41575.
+26/12/26 21:00:13 INFO SparkEnv: Registering MapOutputTracker
+26/12/26 21:00:13 INFO SparkEnv: Registering BlockManagerMaster
+26/12/26 21:00:13 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/26 21:00:13 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/26 21:00:13 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/26 21:00:13 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-cbadee1f-d14b-485a-8f76-db87d2b238dd
+26/12/26 21:00:13 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/26 21:00:13 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/26 21:00:14 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/26 21:00:14 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/26 21:00:15 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/26 21:00:15 INFO TransportClientFactory: Successfully created connection to spark-master/192.168.16.4:7077 after 100 ms (0 ms spent in bootstraps)
+26/12/26 21:00:15 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261226210015-0030
+26/12/26 21:00:15 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261226210015-0030/0 on worker-20261226165915-spark-worker-2-36047 (spark-worker-2:36047) with 2 core(s)
+26/12/26 21:00:15 INFO StandaloneSchedulerBackend: Granted executor ID app-20261226210015-0030/0 on hostPort spark-worker-2:36047 with 2 core(s), 1024.0 MiB RAM
+26/12/26 21:00:15 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261226210015-0030/1 on worker-20261226165916-spark-worker-1-38339 (spark-worker-1:38339) with 2 core(s)
+26/12/26 21:00:15 INFO StandaloneSchedulerBackend: Granted executor ID app-20261226210015-0030/1 on hostPort spark-worker-1:38339 with 2 core(s), 1024.0 MiB RAM
+26/12/26 21:00:15 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 39793.
+26/12/26 21:00:15 INFO NettyBlockTransferService: Server created on spark-master 0.0.0.0:39793
+26/12/26 21:00:15 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/26 21:00:15 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, spark-master, 39793, None)
+26/12/26 21:00:16 INFO BlockManagerMasterEndpoint: Registering block manager spark-master:39793 with 434.4 MiB RAM, BlockManagerId(driver, spark-master, 39793, None)
+26/12/26 21:00:16 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, spark-master, 39793, None)
+26/12/26 21:00:16 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, spark-master, 39793, None)
+26/12/26 21:00:16 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261226210015-0030/0 is now RUNNING
+26/12/26 21:00:16 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261226210015-0030/1 is now RUNNING
+26/12/26 21:00:17 INFO SingleEventLogFileWriter: Logging events to file:/opt/spark/events/app-20261226210015-0030.inprogress
+26/12/26 21:00:18 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+26/12/26 21:00:23 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+/opt/spark/python/lib/pyspark.zip/pyspark/sql/dataframe.py:168: UserWarning: DataFrame.sql_ctx is an internal property, and will be removed in future releases. Use DataFrame.sparkSession instead.
+  warnings.warn(
+/opt/spark/python/lib/pyspark.zip/pyspark/sql/dataframe.py:147: UserWarning: DataFrame constructor is internal. Do not directly use it.
+  warnings.warn("DataFrame constructor is internal. Do not directly use it.")
+motif_aller_retour : 1.93 s
+motif_triangle : 2.04 s
+/opt/spark/python/lib/pyspark.zip/pyspark/sql/dataframe.py:147: UserWarning: DataFrame constructor is internal. Do not directly use it.
+  warnings.warn("DataFrame constructor is internal. Do not directly use it.")
+/opt/spark/python/lib/pyspark.zip/pyspark/sql/dataframe.py:168: UserWarning: DataFrame.sql_ctx is an internal property, and will be removed in future releases. Use DataFrame.sparkSession instead.
+  warnings.warn(
+pagerank : 47.88 s
+composantes : 2.64 s
+ecriture_gold : 23.43 s
+=== Pedali · Partie 6 · GraphFrames ===
+sommets / arêtes   : 400 / 9602   composantes : 4
+trajets orphelins  : 0   boucles départ = arrivée (à part) : 542
+temps (s)          : {'motif_aller_retour': 1.93, 'motif_triangle': 2.04, 'pagerank': 47.88, 'composantes': 2.64, 'ecriture_gold': 23.43, 'total': 188.09}
+
+Schéma des sommets : id:string, name:string, city:string, quartier:string, zone_type:string, capacity:int, lat:double, lon:double
+Schéma des arêtes  : src:string, dst:string, city:string, period:string, trip_count:bigint, avg_duration_s:double, avg_distance_km:double, relationship:string
+
+  Casablanca   V=160  E=4248   trajets=5704
+  Marrakech    V=90   E=2051   trajets=3375
+  Rabat        V=90   E=2140   trajets=2913
+  Tanger       V=60   E=1163   trajets=1942
+
+Top PageRank
+  S-CAS-126  Hay Hassani 126        Casablanca   1.9468  x1.95
+  S-CAS-052  Sidi Bernoussi 052     Casablanca   1.8133  x1.81
+  S-CAS-002  Sidi Maarouf 002       Casablanca   1.8112  x1.81
+  S-CAS-111  Habous 111             Casablanca   1.8014  x1.80
+  S-CAS-075  Sidi Bernoussi 075     Casablanca   1.7754  x1.78
+  S-CAS-099  Ain Diab 099           Casablanca   1.7172  x1.72
+  S-CAS-014  Sidi Bernoussi 014     Casablanca   1.6797  x1.68
+  S-CAS-020  Californie 020         Casablanca   1.6753  x1.68
+  S-CAS-076  Sidi Maarouf 076       Casablanca   1.6674  x1.67
+  S-CAS-114  Sidi Maarouf 114       Casablanca   1.6659  x1.67
+
+Aller-retour (a)->(b);(b)->(a) : 1658 paires, les plus équilibrées
+  S-TAN-031 <-> S-TAN-042  9/10
+  S-TAN-045 <-> S-TAN-050  8/8
+  S-TAN-003 <-> S-TAN-031  8/7
+  S-TAN-035 <-> S-TAN-051  10/7
+  S-TAN-003 <-> S-TAN-021  7/6
+  S-TAN-021 <-> S-TAN-032  6/10
+Boucles (a)->(b)->(c)->(a) : 8 avec 3 trajets ou plus par arête
+  S-MAR-001 -> S-MAR-002 -> S-MAR-003  159/159/152
+  S-TAN-027 -> S-TAN-049 -> S-TAN-028  5/3/6
+  S-TAN-028 -> S-TAN-035 -> S-TAN-049  6/5/3
+  S-TAN-031 -> S-TAN-058 -> S-TAN-049  4/3/3
+  S-TAN-045 -> S-TAN-058 -> S-TAN-049  6/3/3
+  S-TAN-027 -> S-TAN-058 -> S-TAN-049  4/3/3
+
+Station S-CAS-008
+  journee  arrivées=8 départs=291 solde=-283 ratio=-10.107 source
+  matin    arrivées=5 départs=146 solde=-141 ratio=-5.036 source
+  soir     arrivées=4 départs=167 solde=-163 ratio=-5.821 source
+
+Flux pendulaires
+  journee  centre_affaires -> residentiel : 392
+  journee  residentiel -> centre_affaires : 544
+  matin    centre_affaires -> residentiel : 40
+  matin    residentiel -> centre_affaires : 1987
+  soir     centre_affaires -> residentiel : 2112
+  soir     residentiel -> centre_affaires : 57
+
+Missions camion : 392 (puits -> station qui se vide), les plus urgentes
+  Casablanca  journee  S-CAS-052 -> S-CAS-008  12 véh.  1.07 km  urgence=10.107
+  Casablanca  journee  S-CAS-039 -> S-CAS-008  6 véh.  2.41 km  urgence=10.107
+  Casablanca  journee  S-CAS-124 -> S-CAS-008  5 véh.  2.77 km  urgence=10.107
+  Casablanca  journee  S-CAS-031 -> S-CAS-008  5 véh.  2.87 km  urgence=10.107
+  Casablanca  soir     S-CAS-127 -> S-CAS-008  12 véh.  0.65 km  urgence=5.821
+  Casablanca  soir     S-CAS-040 -> S-CAS-008  12 véh.  1.29 km  urgence=5.821
+  Casablanca  soir     S-CAS-158 -> S-CAS-008  4 véh.  1.76 km  urgence=5.821
+  Casablanca  matin    S-CAS-114 -> S-CAS-008  12 véh.  0.47 km  urgence=5.036
+  Casablanca  matin    S-CAS-075 -> S-CAS-008  12 véh.  0.61 km  urgence=5.036
+  Casablanca  matin    S-CAS-152 -> S-CAS-008  4 véh.  1.02 km  urgence=5.036
+
+  [OK] scénario station_qui_se_vide
+  [OK] scénario boucle_touristique
+  [OK] scénario flux_pendulaires

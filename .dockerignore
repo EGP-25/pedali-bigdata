@@ -1,0 +1,16 @@
+.git
+.gitignore
+preuves
+rapport
+notebooks/.ipynb_checkpoints
+**/__pycache__
+**/*.pyc
+data/trips_history.jsonl
+jobs/scala/target
+dashboard/web/node_modules
+dashboard/web/dist
+*.pdf
+*.aux
+*.log
+
+code (4)/

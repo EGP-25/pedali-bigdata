@@ -1,0 +1,287 @@
+{
+  "revenue_raw": [
+    {
+      "city": "Casablanca",
+      "revenue_mad": 141558.02,
+      "trips": 6020
+    },
+    {
+      "city": "Marrakech",
+      "revenue_mad": 81244.55,
+      "trips": 3594
+    },
+    {
+      "city": "Rabat",
+      "revenue_mad": 72878.98,
+      "trips": 3082
+    },
+    {
+      "city": "Tanger",
+      "revenue_mad": 48331.75,
+      "trips": 2054
+    }
+  ],
+  "revenue_clean": [
+    {
+      "city": "Casablanca",
+      "revenue_mad": 139197.82,
+      "trips": 5917
+    },
+    {
+      "city": "Marrakech",
+      "revenue_mad": 79674.25,
+      "trips": 3522
+    },
+    {
+      "city": "Rabat",
+      "revenue_mad": 71562.07,
+      "trips": 3025
+    },
+    {
+      "city": "Tanger",
+      "revenue_mad": 47244.55,
+      "trips": 2012
+    }
+  ],
+  "by_zone": [
+    {
+      "city": "Casablanca",
+      "start_zone": "centre_affaires",
+      "trips": 1294,
+      "revenue_mad": 30010.06
+    },
+    {
+      "city": "Casablanca",
+      "start_zone": "gare",
+      "trips": 211,
+      "revenue_mad": 4833.03
+    },
+    {
+      "city": "Casablanca",
+      "start_zone": "hopital",
+      "trips": 386,
+      "revenue_mad": 8960.06
+    },
+    {
+      "city": "Casablanca",
+      "start_zone": "plage",
+      "trips": 916,
+      "revenue_mad": 22391.22
+    },
+    {
+      "city": "Casablanca",
+      "start_zone": "residentiel",
+      "trips": 2016,
+      "revenue_mad": 47402.3
+    },
+    {
+      "city": "Casablanca",
+      "start_zone": "stade",
+      "trips": 285,
+      "revenue_mad": 6592.66
+    },
+    {
+      "city": "Casablanca",
+      "start_zone": "tourisme",
+      "trips": 295,
+      "revenue_mad": 7037.35
+    },
+    {
+      "city": "Casablanca",
+      "start_zone": "universite",
+      "trips": 514,
+      "revenue_mad": 11971.14
+    },
+    {
+      "city": "Marrakech",
+      "start_zone": "centre_affaires",
+      "trips": 863,
+      "revenue_mad": 20645.77
+    },
+    {
+      "city": "Marrakech",
+      "start_zone": "gare",
+      "trips": 214,
+      "revenue_mad": 4826.36
+    },
+    {
+      "city": "Marrakech",
+      "start_zone": "hopital",
+      "trips": 71,
+      "revenue_mad": 1836.98
+    },
+    {
+      "city": "Marrakech",
+      "start_zone": "plage",
+      "trips": 54,
+      "revenue_mad": 1143.01
+    },
+    {
+      "city": "Marrakech",
+      "start_zone": "residentiel",
+      "trips": 868,
+      "revenue_mad": 20678.83
+    },
+    {
+      "city": "Marrakech",
+      "start_zone": "stade",
+      "trips": 101,
+      "revenue_mad": 2317.64
+    },
+    {
+      "city": "Marrakech",
+      "start_zone": "tourisme",
+      "trips": 1190,
+      "revenue_mad": 24469.37
+    },
+    {
+      "city": "Marrakech",
+      "start_zone": "universite",
+      "trips": 161,
+      "revenue_mad": 3756.29
+    },
+    {
+      "city": "Rabat",
+      "start_zone": "centre_affaires",
+      "trips": 842,
+      "revenue_mad": 19650.24
+    },
+    {
+      "city": "Rabat",
+      "start_zone": "gare",
+      "trips": 249,
+      "revenue_mad": 6023.66
+    },
+    {
+      "city": "Rabat",
+      "start_zone": "hopital",
+      "trips": 169,
+      "revenue_mad": 4006.33
+    },
+    {
+      "city": "Rabat",
+      "start_zone": "plage",
+      "trips": 139,
+      "revenue_mad": 3096.74
+    },
+    {
+      "city": "Rabat",
+      "start_zone": "residentiel",
+      "trips": 1033,
+      "revenue_mad": 25189.36
+    },
+    {
+      "city": "Rabat",
+      "start_zone": "stade",
+      "trips": 195,
+      "revenue_mad": 4412.22
+    },
+    {
+      "city": "Rabat",
+      "start_zone": "tourisme",
+      "trips": 181,
+      "revenue_mad": 4043.89
+    },
+    {
+      "city": "Rabat",
+      "start_zone": "universite",
+      "trips": 217,
+      "revenue_mad": 5139.63
+    },
+    {
+      "city": "Tanger",
+      "start_zone": "centre_affaires",
+      "trips": 422,
+      "revenue_mad": 9813.58
+    },
+    {
+      "city": "Tanger",
+      "start_zone": "gare",
+      "trips": 83,
+      "revenue_mad": 1852.08
+    },
+    {
+      "city": "Tanger",
+      "start_zone": "hopital",
+      "trips": 130,
+      "revenue_mad": 3022.52
+    },
+    {
+      "city": "Tanger",
+      "start_zone": "plage",
+      "trips": 260,
+      "revenue_mad": 6029.44
+    },
+    {
+      "city": "Tanger",
+      "start_zone": "residentiel",
+      "trips": 679,
+      "revenue_mad": 16088.5
+    },
+    {
+      "city": "Tanger",
+      "start_zone": "stade",
+      "trips": 89,
+      "revenue_mad": 2075.87
+    },
+    {
+      "city": "Tanger",
+      "start_zone": "tourisme",
+      "trips": 210,
+      "revenue_mad": 5046.65
+    },
+    {
+      "city": "Tanger",
+      "start_zone": "universite",
+      "trips": 139,
+      "revenue_mad": 3315.91
+    }
+  ],
+  "timings": {
+    "ca_rdd": {
+      "median_s": 1.264,
+      "min_s": 0.819,
+      "max_s": 1.502
+    },
+    "ca_dataframe": {
+      "median_s": 1.136,
+      "min_s": 0.818,
+      "max_s": 1.772
+    },
+    "ca_sql": {
+      "median_s": 1.458,
+      "min_s": 0.815,
+      "max_s": 1.991
+    },
+    "ca_parquet": {
+      "median_s": 0.754,
+      "min_s": 0.567,
+      "max_s": 1.029
+    },
+    "band_udf": {
+      "median_s": 0.907,
+      "min_s": 0.77,
+      "max_s": 1.579
+    },
+    "band_native": {
+      "median_s": 0.867,
+      "min_s": 0.535,
+      "max_s": 1.063
+    },
+    "udf_5M": {
+      "median_s": 10.771,
+      "min_s": 8.166,
+      "max_s": 14.48
+    },
+    "native_5M": {
+      "median_s": 0.339,
+      "min_s": 0.299,
+      "max_s": 0.486
+    }
+  },
+  "bands": {
+    "court": 1344,
+    "long": 9008,
+    "moyen": 4398
+  }
+}

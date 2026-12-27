@@ -1,0 +1,27 @@
+=== Comparaison GraphFrames / GraphX ===
+critère d'arrêt commun     : 0.001
+stations                   : 400
+degree_mismatches          : 0
+avg_abs_pr_delta           : 0.000000
+max_abs_pr_delta           : 0.000000
+rank_corr_gf_gx            : 1.000000
+rank_corr_structural_weighted: 0.931823
+
+Station      degré GF/GX   PageRank GF   PageRank GX   pondéré (rang)
+S-CAS-126    104/104         1.9468        1.9468    2.3322 (7)
+S-CAS-052     89/89          1.8133        1.8133    1.9912 (14)
+S-CAS-002     99/99          1.8112        1.8112    2.1875 (8)
+S-CAS-111    107/107         1.8014        1.8014    1.9350 (17)
+S-CAS-075    103/103         1.7754        1.7754    2.1480 (9)
+S-CAS-099     99/99          1.7172        1.7172    1.7670 (23)
+S-CAS-014     99/99          1.6797        1.6797    2.0050 (13)
+S-CAS-020    100/100         1.6753        1.6753    2.0611 (10)
+S-CAS-076     93/93          1.6674        1.6674    1.8925 (18)
+S-CAS-114     91/91          1.6659        1.6659    1.8472 (19)
+
+Stations sous-estimées par le PageRank non pondéré
+S-TAN-032  Boubana 032            rang 338 -> 120
+S-TAN-027  Centre-ville 027       rang 169 -> 16
+S-MAR-002  Koutoubia              rang 146 -> 3
+S-MAR-001  Jemaa el-Fna           rang 136 -> 1
+S-MAR-076  Guéliz 076             rang 286 -> 165

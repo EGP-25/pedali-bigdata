@@ -1,0 +1,98 @@
+26/12/26 21:07:04 INFO SparkContext: Running Spark version 3.5.3
+26/12/26 21:07:04 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/12/26 21:07:04 INFO SparkContext: Java version 17.0.12
+26/12/26 21:07:04 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/26 21:07:05 INFO ResourceUtils: ==============================================================
+26/12/26 21:07:05 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/26 21:07:05 INFO ResourceUtils: ==============================================================
+26/12/26 21:07:05 INFO SparkContext: Submitted application: pedali-partie6-compare
+26/12/26 21:07:05 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/26 21:07:05 INFO ResourceProfile: Limiting resource is cpu
+26/12/26 21:07:05 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/26 21:07:05 INFO SecurityManager: Changing view acls to: root
+26/12/26 21:07:05 INFO SecurityManager: Changing modify acls to: root
+26/12/26 21:07:05 INFO SecurityManager: Changing view acls groups to: 
+26/12/26 21:07:05 INFO SecurityManager: Changing modify acls groups to: 
+26/12/26 21:07:05 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/12/26 21:07:07 INFO Utils: Successfully started service 'sparkDriver' on port 36683.
+26/12/26 21:07:07 INFO SparkEnv: Registering MapOutputTracker
+26/12/26 21:07:07 INFO SparkEnv: Registering BlockManagerMaster
+26/12/26 21:07:07 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/26 21:07:07 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/26 21:07:07 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/26 21:07:07 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-c17d278d-ed7f-49cf-9561-1703f2b5b89b
+26/12/26 21:07:07 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/26 21:07:07 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/26 21:07:08 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/26 21:07:08 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/26 21:07:09 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/26 21:07:09 INFO TransportClientFactory: Successfully created connection to spark-master/192.168.16.4:7077 after 173 ms (0 ms spent in bootstraps)
+26/12/26 21:07:10 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261226210710-0032
+26/12/26 21:07:10 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261226210710-0032/0 on worker-20261226165915-spark-worker-2-36047 (spark-worker-2:36047) with 2 core(s)
+26/12/26 21:07:10 INFO StandaloneSchedulerBackend: Granted executor ID app-20261226210710-0032/0 on hostPort spark-worker-2:36047 with 2 core(s), 1024.0 MiB RAM
+26/12/26 21:07:10 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 45505.
+26/12/26 21:07:10 INFO NettyBlockTransferService: Server created on spark-master 0.0.0.0:45505
+26/12/26 21:07:10 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/26 21:07:10 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, spark-master, 45505, None)
+26/12/26 21:07:10 INFO BlockManagerMasterEndpoint: Registering block manager spark-master:45505 with 434.4 MiB RAM, BlockManagerId(driver, spark-master, 45505, None)
+26/12/26 21:07:10 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261226210710-0032/1 on worker-20261226165916-spark-worker-1-38339 (spark-worker-1:38339) with 2 core(s)
+26/12/26 21:07:10 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, spark-master, 45505, None)
+26/12/26 21:07:10 INFO StandaloneSchedulerBackend: Granted executor ID app-20261226210710-0032/1 on hostPort spark-worker-1:38339 with 2 core(s), 1024.0 MiB RAM
+26/12/26 21:07:10 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, spark-master, 45505, None)
+26/12/26 21:07:10 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261226210710-0032/0 is now RUNNING
+26/12/26 21:07:11 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261226210710-0032/1 is now RUNNING
+26/12/26 21:07:12 INFO SingleEventLogFileWriter: Logging events to file:/opt/spark/events/app-20261226210710-0032.inprogress
+26/12/26 21:07:13 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 1.0
+26/12/26 21:07:19 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+26/12/26 21:07:36 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:36 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:37 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:37 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:37 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:37 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:37 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:44 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:44 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:44 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:44 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:44 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:44 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:50 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:50 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:50 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:50 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:50 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:50 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:52 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:52 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:52 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:52 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:52 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+26/12/26 21:07:52 WARN WindowExec: No Partition Defined for Window operation! Moving all data to a single partition, this can cause serious performance degradation.
+=== Comparaison GraphFrames / GraphX ===
+critère d'arrêt commun     : 0.001
+stations                   : 400
+degree_mismatches          : 0
+avg_abs_pr_delta           : 0.000000
+max_abs_pr_delta           : 0.000000
+rank_corr_gf_gx            : 1.000000
+rank_corr_structural_weighted: 0.931823
+
+Station      degré GF/GX   PageRank GF   PageRank GX   pondéré (rang)
+S-CAS-126    104/104         1.9468        1.9468    2.3322 (7)
+S-CAS-052     89/89          1.8133        1.8133    1.9912 (14)
+S-CAS-002     99/99          1.8112        1.8112    2.1875 (8)
+S-CAS-111    107/107         1.8014        1.8014    1.9350 (17)
+S-CAS-075    103/103         1.7754        1.7754    2.1480 (9)
+S-CAS-099     99/99          1.7172        1.7172    1.7670 (23)
+S-CAS-014     99/99          1.6797        1.6797    2.0050 (13)
+S-CAS-020    100/100         1.6753        1.6753    2.0611 (10)
+S-CAS-076     93/93          1.6674        1.6674    1.8925 (18)
+S-CAS-114     91/91          1.6659        1.6659    1.8472 (19)
+
+Stations sous-estimées par le PageRank non pondéré
+S-TAN-032  Boubana 032            rang 338 -> 120
+S-TAN-027  Centre-ville 027       rang 169 -> 16
+S-MAR-002  Koutoubia              rang 146 -> 3
+S-MAR-001  Jemaa el-Fna           rang 136 -> 1
+S-MAR-076  Guéliz 076             rang 286 -> 165

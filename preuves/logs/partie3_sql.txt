@@ -1,0 +1,54 @@
+=== Pedali · Partie 3 · Spark SQL / DataFrames ===
+CA par ville : brut (DataFrame = SQL), puis Silver dédoublonné
+  Casablanca     141,558.02 MAD   6020 |   139,197.82 MAD   5917 trajets
+  Marrakech       81,244.55 MAD   3594 |    79,674.25 MAD   3522 trajets
+  Rabat           72,878.98 MAD   3082 |    71,562.07 MAD   3025 trajets
+  Tanger          48,331.75 MAD   2054 |    47,244.55 MAD   2012 trajets
+
+Trajets et CA par ville x type de zone (Silver)
+  Casablanca   centre_affaires    1294    30,010.06
+  Casablanca   gare                211     4,833.03
+  Casablanca   hopital             386     8,960.06
+  Casablanca   plage               916    22,391.22
+  Casablanca   residentiel        2016    47,402.30
+  Casablanca   stade               285     6,592.66
+  Casablanca   tourisme            295     7,037.35
+  Casablanca   universite          514    11,971.14
+  Marrakech    centre_affaires     863    20,645.77
+  Marrakech    gare                214     4,826.36
+  Marrakech    hopital              71     1,836.98
+  Marrakech    plage                54     1,143.01
+  Marrakech    residentiel         868    20,678.83
+  Marrakech    stade               101     2,317.64
+  Marrakech    tourisme           1190    24,469.37
+  Marrakech    universite          161     3,756.29
+  Rabat        centre_affaires     842    19,650.24
+  Rabat        gare                249     6,023.66
+  Rabat        hopital             169     4,006.33
+  Rabat        plage               139     3,096.74
+  Rabat        residentiel        1033    25,189.36
+  Rabat        stade               195     4,412.22
+  Rabat        tourisme            181     4,043.89
+  Rabat        universite          217     5,139.63
+  Tanger       centre_affaires     422     9,813.58
+  Tanger       gare                 83     1,852.08
+  Tanger       hopital             130     3,022.52
+  Tanger       plage               260     6,029.44
+  Tanger       residentiel         679    16,088.50
+  Tanger       stade                89     2,075.87
+  Tanger       tourisme            210     5,046.65
+  Tanger       universite          139     3,315.91
+
+trip_band : [('court', 1344), ('long', 9008), ('moyen', 4398)]
+
+Temps d'exécution : médiane de 5 tours alternés, après chauffe
+  ca_rdd           1.264 s   [0.819 ; 1.502]
+  ca_dataframe     1.136 s   [0.818 ; 1.772]
+  ca_sql           1.458 s   [0.815 ; 1.991]
+  ca_parquet       0.754 s   [0.567 ; 1.029]
+  band_udf         0.907 s   [0.77 ; 1.579]
+  band_native      0.867 s   [0.535 ; 1.063]
+  udf_5M          10.771 s   [8.166 ; 14.48]
+  native_5M        0.339 s   [0.299 ; 0.486]
+
+Silver history : 14476 lignes, partitions city=['Casablanca', 'Marrakech', 'Rabat', 'Tanger']

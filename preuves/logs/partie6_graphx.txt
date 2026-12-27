@@ -1,0 +1,67 @@
+GraphX vertices=400 edges=9602
+=== Top PageRank GraphX ===
++---------+------------------+----------+---------------+--------+---------+------+---------+----------+------------------+---------+------------------+
+|id       |name              |city      |zone_type      |capacity|vertex_id|degree|in_degree|out_degree|pagerank          |component|weighted_pagerank |
++---------+------------------+----------+---------------+--------+---------+------+---------+----------+------------------+---------+------------------+
+|S-CAS-126|Hay Hassani 126   |Casablanca|centre_affaires|32      |126      |104   |55       |49        |1.9468319774693505|1        |2.3321759896975207|
+|S-CAS-052|Sidi Bernoussi 052|Casablanca|centre_affaires|12      |52       |89    |52       |37        |1.8132726079225316|1        |1.9911651077116692|
+|S-CAS-002|Sidi Maarouf 002  |Casablanca|centre_affaires|16      |2        |99    |52       |47        |1.8112335304498643|1        |2.1875429375178483|
+|S-CAS-111|Habous 111        |Casablanca|centre_affaires|32      |111      |107   |53       |54        |1.8013767826223448|1        |1.9350269280181087|
+|S-CAS-075|Sidi Bernoussi 075|Casablanca|centre_affaires|24      |75       |103   |48       |55        |1.7753910777706623|1        |2.1479897897722524|
+|S-CAS-099|Ain Diab 099      |Casablanca|centre_affaires|32      |99       |99    |49       |50        |1.7171821522721373|1        |1.7669792781761184|
+|S-CAS-014|Sidi Bernoussi 014|Casablanca|centre_affaires|18      |14       |99    |50       |49        |1.6796627028060025|1        |2.005016203703987 |
+|S-CAS-020|Californie 020    |Casablanca|centre_affaires|28      |20       |100   |47       |53        |1.6753195224330495|1        |2.0611015344536106|
+|S-CAS-076|Sidi Maarouf 076  |Casablanca|centre_affaires|32      |76       |93    |47       |46        |1.6673538705715563|1        |1.8925128541234235|
+|S-CAS-114|Sidi Maarouf 114  |Casablanca|centre_affaires|24      |114      |91    |48       |43        |1.6659211424385858|1        |1.8472462835343206|
++---------+------------------+----------+---------------+--------+---------+------+---------+----------+------------------+---------+------------------+
+only showing top 10 rows
+
+=== Top PageRank pondéré par les trajets ===
++---------+------------------+----------+------------------+------------------+
+|id       |name              |city      |weighted_pagerank |pagerank          |
++---------+------------------+----------+------------------+------------------+
+|S-MAR-001|Jemaa el-Fna      |Marrakech |3.2648875843223437|1.0888698920089166|
+|S-MAR-003|Jardin Majorelle  |Marrakech |3.214464256727768 |1.11541608299357  |
+|S-MAR-002|Koutoubia         |Marrakech |3.161895599113036 |1.0669185110368407|
+|S-TAN-021|Boubana 021       |Tanger    |2.7609053135442614|1.6403571436575028|
+|S-TAN-045|Malabata 045      |Tanger    |2.7376763352946396|1.5989362840903445|
+|S-TAN-035|Centre-ville 035  |Tanger    |2.5265496484548096|1.4772609829009022|
+|S-CAS-126|Hay Hassani 126   |Casablanca|2.3321759896975207|1.9468319774693505|
+|S-CAS-002|Sidi Maarouf 002  |Casablanca|2.1875429375178483|1.8112335304498643|
+|S-CAS-075|Sidi Bernoussi 075|Casablanca|2.1479897897722524|1.7753910777706623|
+|S-CAS-020|Californie 020    |Casablanca|2.0611015344536106|1.6753195224330495|
++---------+------------------+----------+------------------+------------------+
+only showing top 10 rows
+
+=== Composantes connexes ===
++----------+---------+-----+
+|city      |component|count|
++----------+---------+-----+
+|Casablanca|1        |160  |
+|Marrakech |161      |90   |
+|Rabat     |251      |90   |
+|Tanger    |341      |60   |
++----------+---------+-----+
+
+=== Plus courts chemins vers la gare (extrait) ===
++----------+--------------+--------+-----+
+|city      |landmark_name |distance|count|
++----------+--------------+--------+-----+
+|Casablanca|Casa-Voyageurs|0       |1    |
+|Casablanca|Casa-Voyageurs|1       |19   |
+|Casablanca|Casa-Voyageurs|2       |127  |
+|Casablanca|Casa-Voyageurs|3       |13   |
+|Marrakech |Marrakech-Gare|0       |1    |
+|Marrakech |Marrakech-Gare|1       |14   |
+|Marrakech |Marrakech-Gare|2       |75   |
+|Rabat     |Rabat-Ville   |0       |1    |
+|Rabat     |Rabat-Ville   |1       |22   |
+|Rabat     |Rabat-Ville   |2       |67   |
+|Tanger    |Tanger-Ville  |0       |1    |
+|Tanger    |Tanger-Ville  |1       |17   |
+|Tanger    |Tanger-Ville  |2       |42   |
++----------+--------------+--------+-----+
+
+PageRank GraphX : 34.771 s
+PageRank pondéré : 11.585 s (19 itérations)
+Temps total     : 171.348 s

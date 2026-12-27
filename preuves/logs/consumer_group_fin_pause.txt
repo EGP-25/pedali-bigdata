@@ -1,0 +1,4 @@
+GROUP                 TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+pedali-silver-monitor trips           2          88670           90919           2249            -               -               -
+pedali-silver-monitor trips           1          88181           90422           2241            -               -               -
+pedali-silver-monitor trips           0          88886           91153           2267            -               -               -
